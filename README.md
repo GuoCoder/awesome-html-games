@@ -4,7 +4,7 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：127 款（本地离线归档 23 款，其余为在线演示或源码链接） · 数据快照：2026-11-28
+**收录**：131 款（本地离线归档 24 款，其余为在线演示或源码链接） · 数据快照：2026-11-29
 
 ## 离线运行说明
 
@@ -1801,6 +1801,54 @@
 [在线试玩](https://fable52.games/play/grand-tel-aviv-6) ｜ [作者演示站](https://grand-tel-aviv-6.web.app) ｜ [源码](https://github.com/LorelDev/grand-tel-aviv-6)
 
 *感谢作者 **@LorelDev** 的开源分享！*
+
+### 129 · Jet Arm
+
+![Jet Arm](screenshots/129.jpg)
+
+**EN**: Fly a fighter jet low over lakes and snow-capped peaks: roll, light the afterburner, and put a missile into the water. Free in your browser, no download.
+
+<sub>技术：原生 JS · 语言：JavaScript · 游玩量：1</sub>
+
+[在线试玩](https://fable52.games/play/jet-arm) ｜ [作者演示站](https://last-light-arcade.2020124002.workers.dev/jet-arm/) ｜ [源码](https://github.com/LeeHongji/last-light-arcade)
+
+*感谢作者 **@LeeHongji** 的开源分享！*
+
+### 130 · Knee Down
+
+![Knee Down](screenshots/130.jpg)
+
+**EN**: Lean a bike, hold the throttle and slide it through the wet: a coast-road sprint, a mountain time trial and a desert run. Free in your browser, no download.
+
+<sub>类别：竞速 · 技术：原生 JS · 语言：JavaScript · 游玩量：9</sub>
+
+[在线试玩](https://fable52.games/play/knee-down) ｜ [作者演示站](https://last-light-arcade.2020124002.workers.dev/knee-down/) ｜ [源码](https://github.com/LeeHongji/last-light-arcade)
+
+*感谢作者 **@LeeHongji** 的开源分享！*
+
+### 131 · LAST WATCH
+
+![LAST WATCH](screenshots/131.jpg)
+
+**EN**: Hold a fog-lit crossroads alone as soldiers, armour and drones come wave after wave, with six guns and a knife. Free in your browser, no download.
+
+<sub>类别：FPS · 技术：three.js · 语言：HTML · 体量：3.1 MB · 游玩量：19</sub>
+
+[离线归档](games/131/) ｜ [在线试玩](https://fable52.games/play/last-watch-0fbngp)
+
+*感谢作者 **Pop!** 的分享！*
+
+### 132 · Dusk Depths
+
+![Dusk Depths](screenshots/132.jpg)
+
+**EN**: Command a submarine against a zig-zagging carrier group: hide under the layer, wait for a solution and ride the torpedo in. Free in your browser, no download.
+
+<sub>技术：原生 JS · 语言：JavaScript · 游玩量：14</sub>
+
+[在线试玩](https://fable52.games/play/dusk-depths) ｜ [作者演示站](https://last-light-arcade.2020124002.workers.dev/dusk-depths/) ｜ [源码](https://github.com/LeeHongji/last-light-arcade)
+
+*感谢作者 **@LeeHongji** 的开源分享！*
 
 ## 归档与来源说明
 
