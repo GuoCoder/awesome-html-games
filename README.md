@@ -1806,6 +1806,8 @@
 
 ![Jet Arm](screenshots/129.jpg)
 
+**中文**：战机低空飞行射击：驾驶战斗机掠过湖泊与雪顶，翻滚机动、点燃加力，朝水面射出一枚导弹。源码已开源。
+
 **EN**: Fly a fighter jet low over lakes and snow-capped peaks: roll, light the afterburner, and put a missile into the water. Free in your browser, no download.
 
 <sub>技术：原生 JS · 语言：JavaScript · 游玩量：1</sub>
@@ -1817,6 +1819,8 @@
 ### 130 · Knee Down
 
 ![Knee Down](screenshots/130.jpg)
+
+**中文**：摩托压弯竞速：倾斜车身、稳住油门在湿滑路面滑行，含海岸公路冲刺、山地计时与沙漠跑段。源码已开源。
 
 **EN**: Lean a bike, hold the throttle and slide it through the wet: a coast-road sprint, a mountain time trial and a desert run. Free in your browser, no download.
 
@@ -1830,6 +1834,8 @@
 
 ![LAST WATCH](screenshots/131.jpg)
 
+**中文**：雾夜路口独守：士兵、装甲与无人机一波波来袭，用六把枪和一把匕首顶住攻势。three.js 单文件，已离线归档。
+
 **EN**: Hold a fog-lit crossroads alone as soldiers, armour and drones come wave after wave, with six guns and a knife. Free in your browser, no download.
 
 <sub>类别：FPS · 技术：three.js · 语言：HTML · 体量：3.1 MB · 游玩量：19</sub>
@@ -1841,6 +1847,8 @@
 ### 132 · Dusk Depths
 
 ![Dusk Depths](screenshots/132.jpg)
+
+**中文**：潜艇猎杀：指挥潜艇尾随迂回的航母编队，藏入温跃层之下，等待射击解算后驾鱼雷突进。源码已开源。
 
 **EN**: Command a submarine against a zig-zagging carrier group: hide under the layer, wait for a solution and ride the torpedo in. Free in your browser, no download.
 
@@ -1854,6 +1862,8 @@
 
 ![Zoomie Dash Grand Prix](screenshots/133.jpg)
 
+**中文**：十分钟写成的卡丁车竞速：攒漂移氮气、捡金币冲极速，再把追踪炮弹打向领跑者。源码已开源。
+
 **EN**: A kart racer written in ten minutes: charge a drift turbo, grab coins for top speed, and put a homing shell into the leader. Free in your browser, no download.
 
 <sub>类别：竞速 · 技术：原生 WebGL · 语言：JavaScript · 游玩量：9</sub>
@@ -1865,6 +1875,8 @@
 ### 134 · Dusk Rotor
 
 ![Dusk Rotor](screenshots/134.jpg)
+
+**中文**：黄昏港城炮艇：驾驶武装炮艇在点亮的塔楼间悬停，扎进街道峡谷，沿长街发射火箭。源码已开源。
 
 **EN**: Hover a gunship between the lit towers of a harbour city at dusk, drop into the street canyons and send rockets down the avenue. Play free, no download.
 
