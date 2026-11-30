@@ -4,7 +4,7 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：131 款（本地离线归档 24 款，其余为在线演示或源码链接） · 数据快照：2026-11-29
+**收录**：133 款（本地离线归档 24 款，其余为在线演示或源码链接） · 数据快照：2026-11-30
 
 ## 离线运行说明
 
@@ -1847,6 +1847,30 @@
 <sub>技术：原生 JS · 语言：JavaScript · 游玩量：14</sub>
 
 [在线试玩](https://fable52.games/play/dusk-depths) ｜ [作者演示站](https://last-light-arcade.2020124002.workers.dev/dusk-depths/) ｜ [源码](https://github.com/LeeHongji/last-light-arcade)
+
+*感谢作者 **@LeeHongji** 的开源分享！*
+
+### 133 · Zoomie Dash Grand Prix
+
+![Zoomie Dash Grand Prix](screenshots/133.jpg)
+
+**EN**: A kart racer written in ten minutes: charge a drift turbo, grab coins for top speed, and put a homing shell into the leader. Free in your browser, no download.
+
+<sub>类别：竞速 · 技术：原生 WebGL · 语言：JavaScript · 游玩量：9</sub>
+
+[在线试玩](https://fable52.games/play/zoomie-dash-grand-prix) ｜ [作者演示站](https://modelbehavioryt.github.io/claude-ai-kart-racer/10-minutes/) ｜ [源码](https://github.com/ModelBehaviorYT/claude-ai-kart-racer)
+
+*感谢作者 **@ModelBehaviorYT** 的开源分享！*
+
+### 134 · Dusk Rotor
+
+![Dusk Rotor](screenshots/134.jpg)
+
+**EN**: Hover a gunship between the lit towers of a harbour city at dusk, drop into the street canyons and send rockets down the avenue. Play free, no download.
+
+<sub>技术：原生 JS · 语言：JavaScript · 游玩量：20</sub>
+
+[在线试玩](https://fable52.games/play/dusk-rotor) ｜ [作者演示站](https://last-light-arcade.2020124002.workers.dev/dusk-rotor/) ｜ [源码](https://github.com/LeeHongji/last-light-arcade)
 
 *感谢作者 **@LeeHongji** 的开源分享！*
 

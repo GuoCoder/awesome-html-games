@@ -130,3 +130,5 @@ id,name,repo,play_url,author_demo,render,build,delivery,language,stars,category,
 130,Knee Down,LeeHongji/last-light-arcade,https://fable52.games/play/knee-down,https://last-light-arcade.2020124002.workers.dev/knee-down/,原生 JS,,源码仓库,JavaScript,0,竞速,2026-11-29
 131,LAST WATCH,,https://fable52.games/play/last-watch-0fbngp,,three.js,,单文件 HTML,HTML,0,FPS,2026-11-29
 132,Dusk Depths,LeeHongji/last-light-arcade,https://fable52.games/play/dusk-depths,https://last-light-arcade.2020124002.workers.dev/dusk-depths/,原生 JS,,源码仓库,JavaScript,0,,2026-11-29
+133,Zoomie Dash Grand Prix,ModelBehaviorYT/claude-ai-kart-racer,https://fable52.games/play/zoomie-dash-grand-prix,https://modelbehavioryt.github.io/claude-ai-kart-racer/10-minutes/,原生 WebGL,,源码仓库,JavaScript,0,竞速,2026-11-30
+134,Dusk Rotor,LeeHongji/last-light-arcade,https://fable52.games/play/dusk-rotor,https://last-light-arcade.2020124002.workers.dev/dusk-rotor/,原生 JS,,源码仓库,JavaScript,0,,2026-11-30
