@@ -4,10 +4,10 @@
 
 ### 多款 AI 编程模型生成、可直接在浏览器打开的网页小游戏合集
 
-[![收录 136](https://img.shields.io/badge/收录-136-6b4eff)](#toc)
+[![收录 137](https://img.shields.io/badge/收录-137-6b4eff)](#toc)
 [![离线归档 24](https://img.shields.io/badge/离线归档-24-2ea44f)]()
-[![附源码 116](https://img.shields.io/badge/附源码-116-ff7a59)]()
-[![快照 2026-12-01](https://img.shields.io/badge/快照-2026--12--01-8b949e)]()
+[![附源码 117](https://img.shields.io/badge/附源码-117-ff7a59)]()
+[![快照 2026-12-02](https://img.shields.io/badge/快照-2026--12--02-8b949e)]()
 
 </div>
 
@@ -15,12 +15,12 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：136 款（本地离线归档 24 款，其余为在线演示或源码链接） · 数据快照：2026-12-01
+**收录**：137 款（本地离线归档 24 款，其余为在线演示或源码链接） · 数据快照：2026-12-02
 
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（15）](#fps) · [动作（15）](#action) · [射击（1）](#shooter) · [竞速（12）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（3）](#platform) · [跑酷（4）](#runner) · [RPG（4）](#rpg) · [策略（9）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（9）](#puzzle) · [休闲（9）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（3）](#exploration) · [冒险（1）](#adventure) · [恐怖（1）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（27）](#misc)
+[FPS（15）](#fps) · [动作（16）](#action) · [射击（1）](#shooter) · [竞速（12）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（3）](#platform) · [跑酷（4）](#runner) · [RPG（4）](#rpg) · [策略（9）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（9）](#puzzle) · [休闲（9）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（3）](#exploration) · [冒险（1）](#adventure) · [恐怖（1）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（27）](#misc)
 
 <a id="fps"></a>
 ## FPS（15）
@@ -156,7 +156,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="action"></a>
-## 动作（15）
+## 动作（16）
 
 <table>
 <tr>
@@ -288,6 +288,18 @@
 <sub><a href="https://fable52.games/play/red-clay-chase">在线试玩</a> · <a href="https://noclipepe.com/chase/">作者演示站</a> · <a href="https://github.com/noclipepe/red-clay-chase">源码</a></sub><br>
 <sub>感谢作者 @noclipepe 的开源分享</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/cogspire"><img src="screenshots/138.jpg" width="100%" alt="Cogspire"></a><br>
+<b><a href="https://fable52.games/play/cogspire">Cogspire</a></b><br>
+<sub>类别：动作 · 技术：three.js · 语言：JavaScript · 游玩量：2</sub><br>
+<sub>Climb a stopped clocktower with a wind-up key for a sword, read five clockwork guardians' wind-ups, and roll through their blows. Play free, no download.</sub><br>
+<sub><a href="https://fable52.games/play/cogspire">在线试玩</a> · <a href="https://games.gradedprompts.com/cogspire/">作者演示站</a> · <a href="https://github.com/gradedprompts/cogspire">源码</a></sub><br>
+<sub>感谢作者 @gradedprompts 的开源分享</sub>
+</td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
