@@ -284,7 +284,7 @@
 <a href="https://fable52.games/play/red-clay-chase"><img src="screenshots/136.jpg" width="100%" alt="Red Clay Chase"></a><br>
 <b><a href="https://fable52.games/play/red-clay-chase">Red Clay Chase</a></b><br>
 <sub>类别：动作 · 技术：three.js · 语言：JavaScript · 游玩量：30</sub><br>
-<sub>Hold 60 mph through the red clay banks, bait four cruisers into the guardrail, and last sixty seconds at five stars until they give up. Play free, no download.</sub><br>
+<sub>红土赛道飙车追逐：压住 60 英里时速，把四辆警车诱进护栏，顶着五星热度撑过六十秒直到追兵放弃。源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/red-clay-chase">在线试玩</a> · <a href="https://noclipepe.com/chase/">作者演示站</a> · <a href="https://github.com/noclipepe/red-clay-chase">源码</a></sub><br>
 <sub>感谢作者 @noclipepe 的开源分享</sub>
 </td>
@@ -294,7 +294,7 @@
 <a href="https://fable52.games/play/cogspire"><img src="screenshots/138.jpg" width="100%" alt="Cogspire"></a><br>
 <b><a href="https://fable52.games/play/cogspire">Cogspire</a></b><br>
 <sub>类别：动作 · 技术：three.js · 语言：JavaScript · 游玩量：2</sub><br>
-<sub>Climb a stopped clocktower with a wind-up key for a sword, read five clockwork guardians' wind-ups, and roll through their blows. Play free, no download.</sub><br>
+<sub>攀登停摆的钟楼：把发条钥匙当剑，看穿五名发条守卫的上弦节奏，滚身躲过他们的攻击。源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/cogspire">在线试玩</a> · <a href="https://games.gradedprompts.com/cogspire/">作者演示站</a> · <a href="https://github.com/gradedprompts/cogspire">源码</a></sub><br>
 <sub>感谢作者 @gradedprompts 的开源分享</sub>
 </td>
@@ -428,7 +428,7 @@
 <a href="https://fable52.games/play/turbo-critters"><img src="screenshots/135.jpg" width="100%" alt="Turbo Critters"></a><br>
 <b><a href="https://fable52.games/play/turbo-critters">Turbo Critters</a></b><br>
 <sub>类别：竞速 · 技术：Canvas 2D · 语言：JavaScript · 游玩量：14</sub><br>
-<sub>Eight karts, three laps and a one-minute build: charge a drift boost, spend three mushrooms, and beat seven rivals home. Free in your browser, no download.</sub><br>
+<sub>八辆卡丁车三圈竞速：攒漂移氮气、吃掉三朵蘑菇，抢在七名对手之前冲线；一分钟搭成，浏览器免费玩。源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/turbo-critters">在线试玩</a> · <a href="https://modelbehavioryt.github.io/claude-ai-kart-racer/1-minute/">作者演示站</a> · <a href="https://github.com/ModelBehaviorYT/claude-ai-kart-racer">源码</a></sub><br>
 <sub>感谢作者 @ModelBehaviorYT 的开源分享</sub>
 </td>
@@ -526,7 +526,7 @@
 <a href="https://fable52.games/play/rolling-rob"><img src="screenshots/139.jpg" width="100%" alt="Rolling Rob 3D"></a><br>
 <b><a href="https://fable52.games/play/rolling-rob">Rolling Rob 3D</a></b><br>
 <sub>类别：平台 · 技术：three.js · 语言：JavaScript · 游玩量：12</sub><br>
-<sub>Roll a helmeted ball down ten mountains, launching off the slope and jumping slimes, mines and UFO beams before the goal line. Play free, no download.</sub><br>
+<sub>戴头盔的圆球滚下十座山：冲坡起跳，躲开史莱姆、地雷与 UFO 光束，抵达终点线。源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/rolling-rob">在线试玩</a> · <a href="https://advies-ruit.github.io/rolling-rob-fable/high/">作者演示站</a> · <a href="https://github.com/advies-ruit/rolling-rob-fable">源码</a></sub><br>
 <sub>感谢作者 @advies-ruit 的开源分享</sub>
 </td>
@@ -1082,7 +1082,7 @@
 <a href="https://fable52.games/play/firefly-jar"><img src="screenshots/140.jpg" width="100%" alt="Firefly Jar"></a><br>
 <b><a href="https://fable52.games/play/firefly-jar">Firefly Jar</a></b><br>
 <sub>类别：探索 · 技术：three.js · 语言：JavaScript · 游玩量：16</sub><br>
-<sub>Wade into a golden-hour meadow with a glass jar, coax twenty fireflies into it before dark, then open the lid and let them go. Play free, no download.</sub><br>
+<sub>黄昏提玻璃罐走进草地，趁天黑前诱捕二十只萤火虫装进罐里，再开盖放走。源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/firefly-jar">在线试玩</a> · <a href="https://starknightt.github.io/firefly-jar/">作者演示站</a> · <a href="https://github.com/StarKnightt/firefly-jar">源码</a></sub><br>
 <sub>感谢作者 @StarKnightt 的开源分享</sub>
 </td>
@@ -1090,7 +1090,7 @@
 <a href="https://fable52.games/play/flight-of-the-fenghuang"><img src="screenshots/141.jpg" width="100%" alt="Flight of the Fenghuang"></a><br>
 <b><a href="https://fable52.games/play/flight-of-the-fenghuang">Flight of the Fenghuang</a></b><br>
 <sub>类别：探索 · 技术：原生 WebGL · 语言：JavaScript · 游玩量：19</sub><br>
-<sub>Fly a phoenix through thirty-one fire rings over misty karst pillars, light the beacons and burst through Heaven's Gate to a storm sea. Play free, no download.</sub><br>
+<sub>驾凤凰穿过雾中喀斯特峰林间的三十一道火环，点亮信标，冲破天门飞入风暴之海。源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/flight-of-the-fenghuang">在线试玩</a> · <a href="https://yc-e.github.io/flight-of-the-fenghuang/">作者演示站</a> · <a href="https://github.com/yc-e/flight-of-the-fenghuang">源码</a></sub><br>
 <sub>感谢作者 @yc-e 的开源分享</sub>
 </td>
@@ -1478,7 +1478,7 @@
 <a href="https://fable52.games/play/game-twpolz"><img src="screenshots/137.jpg" width="100%" alt="我們的小小星球"></a><br>
 <b><a href="https://fable52.games/play/game-twpolz">我們的小小星球</a></b><br>
 <sub>技术：原生 JS · 语言：JavaScript · 游玩量：22</sub><br>
-<sub>Move into a small planet with a friend: plant a field, fish the pond, furnish a cottage, then play the night market. Free in your browser, no download.</sub><br>
+<sub>与朋友搬上一颗小星球：种一片田、钓池塘里的鱼、布置小屋，再去逛夜市。作者站点在线游玩。</sub><br>
 <sub><a href="https://fable52.games/play/game-twpolz">在线试玩</a> · <a href="https://our-planet.org">作者演示站</a></sub><br>
 <sub>感谢作者 Chuck Weikai 的分享</sub>
 </td>
