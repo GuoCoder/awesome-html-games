@@ -4,10 +4,10 @@
 
 ### 多款 AI 编程模型生成、可直接在浏览器打开的网页小游戏合集
 
-[![收录 137](https://img.shields.io/badge/收录-137-6b4eff)](#toc)
+[![收录 140](https://img.shields.io/badge/收录-140-6b4eff)](#toc)
 [![离线归档 24](https://img.shields.io/badge/离线归档-24-2ea44f)]()
-[![附源码 117](https://img.shields.io/badge/附源码-117-ff7a59)]()
-[![快照 2026-12-02](https://img.shields.io/badge/快照-2026--12--02-8b949e)]()
+[![附源码 120](https://img.shields.io/badge/附源码-120-ff7a59)]()
+[![快照 2026-12-03](https://img.shields.io/badge/快照-2026--12--03-8b949e)]()
 
 </div>
 
@@ -15,12 +15,12 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：137 款（本地离线归档 24 款，其余为在线演示或源码链接） · 数据快照：2026-12-02
+**收录**：140 款（本地离线归档 24 款，其余为在线演示或源码链接） · 数据快照：2026-12-03
 
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（15）](#fps) · [动作（16）](#action) · [射击（1）](#shooter) · [竞速（12）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（3）](#platform) · [跑酷（4）](#runner) · [RPG（4）](#rpg) · [策略（9）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（9）](#puzzle) · [休闲（9）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（3）](#exploration) · [冒险（1）](#adventure) · [恐怖（1）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（27）](#misc)
+[FPS（15）](#fps) · [动作（16）](#action) · [射击（1）](#shooter) · [竞速（12）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（4）](#platform) · [跑酷（4）](#runner) · [RPG（4）](#rpg) · [策略（9）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（9）](#puzzle) · [休闲（9）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（5）](#exploration) · [冒险（1）](#adventure) · [恐怖（1）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（27）](#misc)
 
 <a id="fps"></a>
 ## FPS（15）
@@ -492,7 +492,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="platform"></a>
-## 平台（3）
+## 平台（4）
 
 <table>
 <tr>
@@ -520,6 +520,18 @@
 <sub><a href="https://fable52.games/play/beatbound">在线试玩</a> · <a href="https://modelbehavioryt.github.io/claude-vs-chatgpt-dash-game/claude/">作者演示站</a> · <a href="https://github.com/ModelBehaviorYT/claude-vs-chatgpt-dash-game">源码</a></sub><br>
 <sub>感谢作者 @ModelBehaviorYT 的开源分享</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/rolling-rob"><img src="screenshots/139.jpg" width="100%" alt="Rolling Rob 3D"></a><br>
+<b><a href="https://fable52.games/play/rolling-rob">Rolling Rob 3D</a></b><br>
+<sub>类别：平台 · 技术：three.js · 语言：JavaScript · 游玩量：12</sub><br>
+<sub>Roll a helmeted ball down ten mountains, launching off the slope and jumping slimes, mines and UFO beams before the goal line. Play free, no download.</sub><br>
+<sub><a href="https://fable52.games/play/rolling-rob">在线试玩</a> · <a href="https://advies-ruit.github.io/rolling-rob-fable/high/">作者演示站</a> · <a href="https://github.com/advies-ruit/rolling-rob-fable">源码</a></sub><br>
+<sub>感谢作者 @advies-ruit 的开源分享</sub>
+</td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
@@ -1036,7 +1048,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="exploration"></a>
-## 探索（3）
+## 探索（5）
 
 <table>
 <tr>
@@ -1064,6 +1076,25 @@
 <sub><a href="https://fable52.games/play/papertrails">在线试玩</a> · <a href="https://xikhar.github.io/papertrails/">作者演示站</a> · <a href="https://github.com/xikhar/papertrails">源码</a></sub><br>
 <sub>感谢作者 @xikhar 的开源分享</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/firefly-jar"><img src="screenshots/140.jpg" width="100%" alt="Firefly Jar"></a><br>
+<b><a href="https://fable52.games/play/firefly-jar">Firefly Jar</a></b><br>
+<sub>类别：探索 · 技术：three.js · 语言：JavaScript · 游玩量：16</sub><br>
+<sub>Wade into a golden-hour meadow with a glass jar, coax twenty fireflies into it before dark, then open the lid and let them go. Play free, no download.</sub><br>
+<sub><a href="https://fable52.games/play/firefly-jar">在线试玩</a> · <a href="https://starknightt.github.io/firefly-jar/">作者演示站</a> · <a href="https://github.com/StarKnightt/firefly-jar">源码</a></sub><br>
+<sub>感谢作者 @StarKnightt 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/flight-of-the-fenghuang"><img src="screenshots/141.jpg" width="100%" alt="Flight of the Fenghuang"></a><br>
+<b><a href="https://fable52.games/play/flight-of-the-fenghuang">Flight of the Fenghuang</a></b><br>
+<sub>类别：探索 · 技术：原生 WebGL · 语言：JavaScript · 游玩量：19</sub><br>
+<sub>Fly a phoenix through thirty-one fire rings over misty karst pillars, light the beacons and burst through Heaven's Gate to a storm sea. Play free, no download.</sub><br>
+<sub><a href="https://fable52.games/play/flight-of-the-fenghuang">在线试玩</a> · <a href="https://yc-e.github.io/flight-of-the-fenghuang/">作者演示站</a> · <a href="https://github.com/yc-e/flight-of-the-fenghuang">源码</a></sub><br>
+<sub>感谢作者 @yc-e 的开源分享</sub>
+</td>
+<td></td>
 </tr>
 </table>
 

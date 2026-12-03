@@ -136,3 +136,6 @@ id,name,repo,play_url,author_demo,render,build,delivery,language,stars,category,
 136,Red Clay Chase,noclipepe/red-clay-chase,https://fable52.games/play/red-clay-chase,https://noclipepe.com/chase/,three.js,,源码仓库,JavaScript,0,动作,2026-12-01
 137,我們的小小星球,,https://fable52.games/play/game-twpolz,https://our-planet.org,原生 JS,,作者站点,JavaScript,0,,2026-12-01
 138,Cogspire,gradedprompts/cogspire,https://fable52.games/play/cogspire,https://games.gradedprompts.com/cogspire/,three.js,,源码仓库,JavaScript,0,动作,2026-12-02
+139,Rolling Rob 3D,advies-ruit/rolling-rob-fable,https://fable52.games/play/rolling-rob,https://advies-ruit.github.io/rolling-rob-fable/high/,three.js,,源码仓库,JavaScript,0,平台,2026-12-03
+140,Firefly Jar,StarKnightt/firefly-jar,https://fable52.games/play/firefly-jar,https://starknightt.github.io/firefly-jar/,three.js,,源码仓库,JavaScript,0,探索,2026-12-03
+141,Flight of the Fenghuang,yc-e/flight-of-the-fenghuang,https://fable52.games/play/flight-of-the-fenghuang,https://yc-e.github.io/flight-of-the-fenghuang/,原生 WebGL,,源码仓库,JavaScript,0,探索,2026-12-03
