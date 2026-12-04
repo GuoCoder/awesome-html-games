@@ -68,7 +68,6 @@ id,name,repo,play_url,author_demo,render,build,delivery,language,stars,category,
 67,挤地铁,zhgarylu/everyday-game,https://fable52.games/play/metro-rush,https://zhgarylu.github.io/everyday-game/metro/,three.js,,源码仓库,JavaScript,0,解谜,2026-11-18
 68,夜市套圈,zhgarylu/everyday-game,https://fable52.games/play/night-market-ring,https://zhgarylu.github.io/everyday-game/ring/,three.js,,源码仓库,JavaScript,0,休闲,2026-11-18
 69,相亲角速配,zhgarylu/everyday-game,https://fable52.games/play/matchmaking-corner,https://zhgarylu.github.io/everyday-game/match/,three.js,,源码仓库,JavaScript,0,休闲,2026-11-18
-70,Black Tide,,https://fable52.games/play/black-tid,,three.js,,平台内嵌,JavaScript,0,FPS,2026-11-18
 71,T-Minus,XDracam/spaceappschallenge2026,https://fable52.games/play/t-minus,https://missioncontrol.dractec.com/,原生 JS,,源码仓库,JavaScript,0,策略,2026-11-18
 72,晶塔守卫,zhgarylu/everyday-game,https://fable52.games/play/crystal-tower-defense,https://zhgarylu.github.io/everyday-game/td/,three.js,,源码仓库,JavaScript,0,策略,2026-11-18
 73,皮衣老黄,zhgarylu/everyday-game,https://fable52.games/play/chip-jacket,https://zhgarylu.github.io/everyday-game/chip/,three.js,,源码仓库,JavaScript,0,策略,2026-11-18
@@ -140,4 +139,3 @@ id,name,repo,play_url,author_demo,render,build,delivery,language,stars,category,
 140,Firefly Jar,StarKnightt/firefly-jar,https://fable52.games/play/firefly-jar,https://starknightt.github.io/firefly-jar/,three.js,,源码仓库,JavaScript,0,探索,2026-12-03
 141,Flight of the Fenghuang,yc-e/flight-of-the-fenghuang,https://fable52.games/play/flight-of-the-fenghuang,https://yc-e.github.io/flight-of-the-fenghuang/,原生 WebGL,,源码仓库,JavaScript,0,探索,2026-12-03
 142,DEAD SUMMER,Tetriss22/dead-summer,https://fable52.games/play/dead-summer,https://tetriss22.github.io/dead-summer/,three.js,,源码仓库,JavaScript,0,动作,2026-12-04
-143,飞车 3D,,https://fable52.games/play/,,three.js,,作者站点,JavaScript,0,竞速,2026-12-04
