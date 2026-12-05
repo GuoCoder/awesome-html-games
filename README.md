@@ -20,7 +20,7 @@
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（14）](#fps) · [动作（17）](#action) · [射击（1）](#shooter) · [竞速（13）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（4）](#platform) · [跑酷（4）](#runner) · [RPG（4）](#rpg) · [策略（9）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（9）](#puzzle) · [休闲（9）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（5）](#exploration) · [冒险（1）](#adventure) · [恐怖（1）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（27）](#misc)
+[FPS（14）](#fps) · [动作（17）](#action) · [射击（1）](#shooter) · [竞速（12）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（4）](#platform) · [跑酷（4）](#runner) · [RPG（4）](#rpg) · [策略（9）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（9）](#puzzle) · [休闲（9）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（6）](#exploration) · [冒险（1）](#adventure) · [恐怖（1）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（27）](#misc)
 
 <a id="fps"></a>
 ## FPS（14）
@@ -328,7 +328,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="racing"></a>
-## 竞速（13）
+## 竞速（12）
 
 <table>
 <tr>
@@ -434,18 +434,6 @@
 <sub><a href="https://fable52.games/play/turbo-critters">在线试玩</a> · <a href="https://modelbehavioryt.github.io/claude-ai-kart-racer/1-minute/">作者演示站</a> · <a href="https://github.com/ModelBehaviorYT/claude-ai-kart-racer">源码</a></sub><br>
 <sub>感谢作者 @ModelBehaviorYT 的开源分享</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://fable52.games/play/emberwick"><img src="screenshots/143.jpg" width="100%" alt="Emberwick"></a><br>
-<b><a href="https://fable52.games/play/emberwick">Emberwick</a></b><br>
-<sub>类别：竞速 · 技术：原生 WebGL · 语言：JavaScript · 游玩量：17</sub><br>
-<sub>Carry a lantern through a pixel-art hollow, light fourteen dead lamps and fight what grew in the dark to reach the root. Free in your browser, no download.</sub><br>
-<sub><a href="https://fable52.games/play/emberwick">在线试玩</a> · <a href="https://xikhar.github.io/emberwick-demo/">作者演示站</a> · <a href="https://github.com/xikhar/emberwick-demo">源码</a></sub><br>
-<sub>感谢作者 @xikhar 的开源分享</sub>
-</td>
-<td></td>
-<td></td>
 </tr>
 </table>
 
@@ -1062,7 +1050,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="exploration"></a>
-## 探索（5）
+## 探索（6）
 
 <table>
 <tr>
@@ -1108,7 +1096,14 @@
 <sub><a href="https://fable52.games/play/flight-of-the-fenghuang">在线试玩</a> · <a href="https://yc-e.github.io/flight-of-the-fenghuang/">作者演示站</a> · <a href="https://github.com/yc-e/flight-of-the-fenghuang">源码</a></sub><br>
 <sub>感谢作者 @yc-e 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/emberwick"><img src="screenshots/143.jpg" width="100%" alt="Emberwick"></a><br>
+<b><a href="https://fable52.games/play/emberwick">Emberwick</a></b><br>
+<sub>类别：探索 · 技术：原生 WebGL · 语言：JavaScript · 游玩量：17</sub><br>
+<sub>提一盏灯笼穿过像素风山谷，点亮十四盏熄灭的灯，击退暗处滋生的怪物，一路抵达树根。浏览器免费即玩，无需下载。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/emberwick">在线试玩</a> · <a href="https://xikhar.github.io/emberwick-demo/">作者演示站</a> · <a href="https://github.com/xikhar/emberwick-demo">源码</a></sub><br>
+<sub>感谢作者 @xikhar 的开源分享</sub>
+</td>
 </tr>
 </table>
 
