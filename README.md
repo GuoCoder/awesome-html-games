@@ -4,10 +4,10 @@
 
 ### 多款 AI 编程模型生成、可直接在浏览器打开的网页小游戏合集
 
-[![收录 140](https://img.shields.io/badge/收录-140-6b4eff)](#toc)
+[![收录 141](https://img.shields.io/badge/收录-141-6b4eff)](#toc)
 [![离线归档 24](https://img.shields.io/badge/离线归档-24-2ea44f)]()
-[![附源码 121](https://img.shields.io/badge/附源码-121-ff7a59)]()
-[![快照 2026-12-04](https://img.shields.io/badge/快照-2026--12--04-8b949e)]()
+[![附源码 122](https://img.shields.io/badge/附源码-122-ff7a59)]()
+[![快照 2026-12-05](https://img.shields.io/badge/快照-2026--12--05-8b949e)]()
 
 </div>
 
@@ -15,12 +15,12 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：140 款（本地离线归档 24 款，其余为在线演示或源码链接） · 数据快照：2026-12-04
+**收录**：141 款（本地离线归档 24 款，其余为在线演示或源码链接） · 数据快照：2026-12-05
 
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（14）](#fps) · [动作（17）](#action) · [射击（1）](#shooter) · [竞速（12）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（4）](#platform) · [跑酷（4）](#runner) · [RPG（4）](#rpg) · [策略（9）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（9）](#puzzle) · [休闲（9）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（5）](#exploration) · [冒险（1）](#adventure) · [恐怖（1）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（27）](#misc)
+[FPS（14）](#fps) · [动作（17）](#action) · [射击（1）](#shooter) · [竞速（13）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（4）](#platform) · [跑酷（4）](#runner) · [RPG（4）](#rpg) · [策略（9）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（9）](#puzzle) · [休闲（9）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（5）](#exploration) · [冒险（1）](#adventure) · [恐怖（1）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（27）](#misc)
 
 <a id="fps"></a>
 ## FPS（14）
@@ -328,7 +328,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="racing"></a>
-## 竞速（12）
+## 竞速（13）
 
 <table>
 <tr>
@@ -434,6 +434,18 @@
 <sub><a href="https://fable52.games/play/turbo-critters">在线试玩</a> · <a href="https://modelbehavioryt.github.io/claude-ai-kart-racer/1-minute/">作者演示站</a> · <a href="https://github.com/ModelBehaviorYT/claude-ai-kart-racer">源码</a></sub><br>
 <sub>感谢作者 @ModelBehaviorYT 的开源分享</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/emberwick"><img src="screenshots/143.jpg" width="100%" alt="Emberwick"></a><br>
+<b><a href="https://fable52.games/play/emberwick">Emberwick</a></b><br>
+<sub>类别：竞速 · 技术：原生 WebGL · 语言：JavaScript · 游玩量：17</sub><br>
+<sub>Carry a lantern through a pixel-art hollow, light fourteen dead lamps and fight what grew in the dark to reach the root. Free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/emberwick">在线试玩</a> · <a href="https://xikhar.github.io/emberwick-demo/">作者演示站</a> · <a href="https://github.com/xikhar/emberwick-demo">源码</a></sub><br>
+<sub>感谢作者 @xikhar 的开源分享</sub>
+</td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
