@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>刘季权的世界·重庆山城</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html,body { width:100%; height:100%; overflow:hidden; background:#000; font-family:"PingFang SC","Microsoft YaHei",sans-serif; touch-action:none; }
+  #game { position:fixed; inset:0; }
+  canvas { display:block; }
+
+  /* ===== 顶部状态栏 ===== */
+  #hud { position:fixed; top:0; left:0; right:0; padding:10px 12px; display:flex; justify-content:space-between; align-items:center; pointer-events:none; z-index:20; }
+  #missionTitle { color:#fff; font-size:15px; font-weight:bold; text-shadow:0 1px 3px rgba(0,0,0,.8); background:rgba(0,0,0,.35); padding:6px 12px; border-radius:10px; }
+  #progress { color:#ffd966; font-size:13px; text-shadow:0 1px 3px rgba(0,0,0,.8); background:rgba(0,0,0,.35); padding:6px 12px; border-radius:10px; }
+
+  /* ===== 虚拟摇杆 ===== */
+  #stickZone { position:fixed; left:20px; bottom:120px; width:130px; height:130px; z-index:20; }
+  #stickBase { position:absolute; inset:0; border-radius:50%; background:rgba(255,255,255,.12); border:2px solid rgba(255,255,255,.25); }
+  #stickKnob { position:absolute; left:50%; top:50%; width:56px; height:56px; border-radius:50%; background:rgba(255,255,255,.45); transform:translate(-50%,-50%); }
+
+  /* ===== 右下按钮 ===== */
+  #btns { position:fixed; right:16px; bottom:120px; display:grid; grid-template-columns:repeat(2,64px); gap:12px; z-index:20; }
+  .btn { width:64px; height:64px; border-radius:16px; border:2px solid rgba(255,255,255,.35); background:rgba(40,40,40,.55); color:#fff; font-size:13px; font-weight:bold; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; }
+  .btn:active { background:rgba(120,120,120,.7); }
+  .btn .ic { font-size:22px; }
+
+  /* ===== 物品栏 ===== */
+  #hotbar { position:fixed; bottom:14px; left:50%; transform:translateX(-50%); display:flex; gap:6px; z-index:20; }
+  .slot { width:48px; height:48px; border-radius:10px; background:rgba(0,0,0,.4); border:2px solid rgba(255,255,255,.25); display:flex; flex-direction:column; align-items:center; justify-content:center; color:#fff; font-size:10px; }
+  .slot.sel { border-color:#ffd966; background:rgba(255,217,102,.25); }
+  .slot .sw { width:22px; height:22px; border-radius:5px; }
+
+  /* ===== 弹窗通用 ===== */
+  .overlay { position:fixed; inset:0; background:rgba(0,0,0,.55); display:none; align-items:center; justify-content:center; z-index:40; padding:20px; }
+  .panel { background:#f7f3e8; border-radius:18px; max-width:420px; width:100%; padding:22px; color:#333; box-shadow:0 10px 40px rgba(0,0,0,.4); }
+  .panel h2 { font-size:20px; margin-bottom:12px; color:#5a3d1c; }
+  .panel p { font-size:15px; line-height:1.7; margin-bottom:10px; }
+  .panel .hint-line { background:#fff; border-left:4px solid #ffb347; padding:10px 12px; border-radius:8px; margin-bottom:10px; }
+  .bigBtn { margin-top:14px; width:100%; padding:14px; border:none; border-radius:12px; background:#ff9f43; color:#fff; font-size:17px; font-weight:bold; }
+  .bigBtn:active { background:#e8892f; }
+
+  /* ===== 开场遮罩 ===== */
+  #startScreen { position:fixed; inset:0; background:linear-gradient(160deg,#2c5364,#203a43,#0f2027); display:flex; flex-direction:column; align-items:center; justify-content:center; z-index:50; color:#fff; padding:24px; text-align:center; }
+  #startScreen h1 { font-size:30px; margin-bottom:16px; text-shadow:0 2px 6px rgba(0,0,0,.5); }
+  #startScreen p { font-size:17px; line-height:1.8; margin-bottom:24px; opacity:.95; }
+  #startBtn { padding:16px 44px; border:none; border-radius:16px; background:#ff9f43; color:#fff; font-size:20px; font-weight:bold; }
+
+  #toast { position:fixed; top:70px; left:50%; transform:translateX(-50%); background:rgba(0,0,0,.7); color:#ffd966; font-size:15px; padding:10px 18px; border-radius:12px; z-index:30; display:none; }
+</style>
+</head>
+<body>
+<div id="game"></div>
+
+<div id="hud">
+  <div id="missionTitle">欢迎来到重庆山城</div>
+  <div id="progress">任务 0/7</div>
+</div>
+
+<div id="stickZone"><div id="stickBase"></div><div id="stickKnob"></div></div>
+
+<div id="btns">
+  <div class="btn" id="btnDig"><span class="ic">⛏️</span>挖</div>
+  <div class="btn" id="btnPlace"><span class="ic">🧱</span>放</div>
+  <div class="btn" id="btnJump"><span class="ic">⬆️</span>跳</div>
+  <div class="btn" id="btnHint"><span class="ic">💡</span>提示</div>
+  <div class="btn" id="btnVoice"><span class="ic">🔊</span>语音</div>
+  <div class="btn" id="btnReset"><span class="ic">🔄</span>重置</div>
+</div>
+
+<div id="hotbar"></div>
+<div id="toast"></div>
+
+<!-- 提示弹窗 -->
+<div class="overlay" id="hintOverlay">
+  <div class="panel">
+    <h2>💡 任务提示</h2>
+    <div class="hint-line" id="hint1"></div>
+    <div class="hint-line" id="hint2"></div>
+    <button class="bigBtn" id="hintClose">知道啦</button>
+  </div>
+</div>
+
+<!-- 通关弹窗 -->
+<div class="overlay" id="winOverlay">
+  <div class="panel">
+    <h2>🎉 全部任务完成！</h2>
+    <p id="winText">刘季权真棒，小小建造师就是你！</p>
+    <button class="bigBtn" id="winContinue">继续自由建造</button>
+  </div>
+</div>
+
+<!-- 开场 -->
+<div id="startScreen">
+  <h1>刘季权的世界·重庆山城</h1>
+  <p>欢迎刘季权来到我的世界重庆版！<br>一起逛山城、搭方块、完成小任务吧！</p>
+  <button id="startBtn">开始游戏</button>
+</div>
+
+<script src="https://fastly.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script>
+/* ============================================================
+   刘季权的世界·重庆山城  单文件 Three.js 体素沙盒
+   ============================================================ */
+
+// ---------- 基础常量 ----------
+const W = 36, D = 36, WATER_Y = 2;
+const BLOCKS = {
+ 1:{name:'泥土',   color:0x8b5a2b},
+ 2:{name:'石头',   color:0x8a8a8a},
+ 3:{name:'原木',   color:0x6b4423},
+ 4:{name:'黄桷木', color:0x7a6a3a},
+ 5:{name:'木板',   color:0xc9a066},
+ 6:{name:'青石板', color:0x7d8a99},
+ 7:{name:'青砖',   color:0x6e6e66},
+ 8:{name:'玻璃',   color:0xbfe3ef},
+ 9:{name:'火把',   color:0xffb347},
+ 10:{name:'藤蔓',  color:0x4e8c3a},
+ 11:{name:'水',    color:0x3a7bd5},
+ 12:{name:'落叶',  color:0xb5763a},
+};
+const HOTBAR = [1,2,5,6,8,9,10,12];
+
+// ---------- 场景 ----------
+const container = document.getElementById('game');
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x9fd3f0);
+scene.fog = new THREE.Fog(0x9fd3f0, 30, 70);
+
+const camera = new THREE.PerspectiveCamera(72, innerWidth/innerHeight, 0.1, 200);
+const renderer = new THREE.WebGLRenderer({antialias:true});
+renderer.setSize(innerWidth, innerHeight);
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+container.appendChild(renderer.domElement);
+
+// 灯光
+scene.add(new THREE.AmbientLight(0xffffff, 0.65));
+const sun = new THREE.DirectionalLight(0xfff2d8, 0.9);
+sun.position.set(20,30,10);
+scene.add(sun);
+
+// ---------- 方块存储 ----------
+const blocks = new Map(); // "x,y,z" -> type
+const meshMap = new Map();
+const blockGeo = new THREE.BoxGeometry(1,1,1);
+const matCache = {};
+function matOf(type){
+  if(!matCache[type]){
+    matCache[type] = new THREE.MeshLambertMaterial({color:BLOCKS[type].color});
+  }
+  return matCache[type];
+}
+const key = (x,y,z)=>x+','+y+','+z;
+
+function heightAt(x,z){
+  const slope = (D-1-z)/(D-1);
+  let h = Math.round(5 - slope*3 + Math.sin(x*0.4)*1.3 + Math.cos(z*0.35)*1.3);
+  return Math.max(1, h);
+}
+
+// ---------- 地形生成 ----------
+function buildTerrain(){
+  for(let x=0;x<W;x++){
+    for(let z=0;z<D;z++){
+      const h = heightAt(x,z);
+      for(let y=0;y<=h;y++){
+        let t = (y===h)?1:2;
+        blocks.set(key(x,y,z), t);
+      }
+      // 水面
+      if(h < WATER_Y){
+        for(let y=h+1;y<=WATER_Y;y++){
+          blocks.set(key(x,y,z), 11);
+        }
+      }
+    }
+  }
+}
+
+// 简单建筑：吊脚楼、黄桷树、路灯底座、站台、观景台、码头（作为场景装饰与任务载体）
+function addBlock(x,y,z,type){ blocks.set(key(x,y,z), type); }
+
+function buildDecor(){
+  // 黄桷树（观景台附近一棵）
+  const tx=8, tz=6, th=heightAt(tx,tz);
+  addBlock(tx,th+1,tz,3); addBlock(tx,th+2,tz,3);
+  addBlock(tx,th+3,tz-1,12); addBlock(tx-1,th+3,tz,12); addBlock(tx+1,th+3,tz,12); addBlock(tx,th+3,tz+1,12); addBlock(tx,th+4,tz,12);
+
+  // 吊脚楼（半山腰几栋木屋）
+  house(24,14); house(27,16);
+
+  // 路灯底座（任务4）：在步道两旁
+  lampPosts = [[17,6],[19,9],[21,12]].map(([x,z])=>({x,z,y:heightAt(x,z)+1}));
+  lampPosts.forEach(p=> addBlock(p.x,p.y,p.z,7));
+
+  // 索道两个站台（任务3）
+  stationA = {x:30, z:20, y:heightAt(30,20)+1};
+  stationB = {x:30, z:28, y:heightAt(30,28)+1};
+  addBlock(stationA.x,stationA.y,stationA.z,5);
+  addBlock(stationB.x,stationB.y,stationB.z,5);
+
+  // 观景台障碍（任务6）
+  const vx=10, vz=28, vy=heightAt(vx,vz);
+  obstacleBlocks = [
+    {x:vx,y:vy+1,z:vz,t:12},{x:vx+1,y:vy+1,z:vz,t:2},
+    {x:vx,y:vy+1,z:vz+1,t:12},{x:vx+1,y:vy+1,z:vz+1,t:12}
+  ];
+  obstacleBlocks.forEach(b=> addBlock(b.x,b.y,b.z,b.t));
+
+  // 台阶缺口（任务5）
+  stairGap = [[15,18],[15,19],[15,20]].map(([x,z])=>({x,z,y:heightAt(x,z)}));
+  stairGap.forEach(p=> addBlock(p.x,p.y+1,p.z,2));
+
+  // 码头缺口（任务7）
+  dockGap = [[32,33],[33,33],[34,33]].map(([x,z])=>({x,z,y:heightAt(x,z)+1}));
+  dockGap.forEach(p=> addBlock(p.x,p.y,p.z,2));
+
+  // 水渠堵路石头（任务1）
+  channelBlock = [[12,11],[13,11],[14,11]].map(([x,z])=>({x,z,y:heightAt(x,z)+1}));
+  channelBlock.forEach(p=> addBlock(p.x,p.y,p.z,2));
+
+  // 防空洞火把标记点（任务2）
+  torchMarks = [
+    {x:6, z:14, y:heightAt(6,14)+1, label:'tree'},   // 黄桷树
+    {x:24,z:14, y:heightAt(24,14)+1,label:'house'},  // 吊脚楼
+    {x:30,z:24, y:heightAt(30,24)+1,label:'river'}   // 江边
+  ];
+  torchMarks.forEach(m=> addBlock(m.x,m.y,m.z,7));
+}
+
+function house(x,z){
+  const h=heightAt(x,z);
+  for(let dx=0;dx<3;dx++)for(let dz=0;dz<3;dz++){ addBlock(x+dx,h+1,z+dz,3); }
+  for(let dx=0;dx<3;dx++)for(let dz=0;dz<3;dz++){ addBlock(x+dx,h+2,z+dz,3); }
+  // 屋顶木板
+  for(let dx=0;dx<3;dx++)for(let dz=0;dz<3;dz++){ addBlock(x+dx,h+3,z+dz,5); }
+}
+
+// ---------- 渲染方块 ----------
+function refreshMesh(){
+  // 清空旧mesh
+  meshMap.forEach(m=>scene.remove(m));
+  meshMap.clear();
+  blocks.forEach((type,k)=>{
+    const [x,y,z]=k.split(',').map(Number);
+    const m = new THREE.Mesh(blockGeo, matOf(type));
+    m.position.set(x+0.5,y+0.5,z+0.5);
+    scene.add(m);
+    meshMap.set(k,m);
+  });
+}
+
+// ============================================================
+// 任务系统
+// ============================================================
+let lampPosts=[], stationA=null, stationB=null, obstacleBlocks=[], stairGap=[], dockGap=[], channelBlock=[], torchMarks=[];
+let orderHit = [];
+
+const missions = [
+  { id:1, name:'疏通梯坎小水渠', done:false,
+    hints:['水只会往低处流哦。','把凸起挡路的石头挖掉，用青石板铺一条慢慢向下的平整通道。'],
+    reward:'✅ 水渠通啦！吊脚楼的居民有水用咯！',
+    check(){ return channelBlock.every(p=> !blocks.has(key(p.x,p.y,p.z))); } },
+  { id:2, name:'点亮防空洞火把', done:false,
+    hints:['从山上往江边的顺序点亮就对啦。','先点最靠近山上黄桷树的标记，再点吊脚楼旁边的标记，最后点江边的标记。'],
+    reward:'✅ 火把点亮成功！防空洞准备好啦！',
+    check(){ return orderHit.length===3; } },
+  { id:3, name:'搭建索道小平台', done:false,
+    hints:['把两个站台用方块连在一起就行。','先观察两边站台高度，搭一条平稳的木板路，两头靠近站台边缘就可以。'],
+    reward:'✅ 索道通道搭好啦，可以欣赏江景啦！',
+    check(){
+      let n=0;
+      for(let z=stationA.z+1; z<stationB.z; z++){
+        if(blocks.has(key(stationA.x, stationA.y, z))) n++;
+      }
+      return n>=Math.floor((stationB.z-stationA.z)/2);
+    } },
+  { id:4, name:'点亮山城步道路灯', done:false,
+    hints:['把火把放到路灯底座上。','沿着小路从出生点走到吊脚楼，把每一个空底座都放上火把。'],
+    reward:'✅ 路灯全亮啦，晚上走路不怕黑咯！',
+    check(){ return lampPosts.every(p=> blocks.get(key(p.x,p.y,p.z))===9); } },
+  { id:5, name:'补齐广场台阶', done:false,
+    hints:['把缺掉的台阶用青石板补上。','观察台阶上的空位，一格一格放上青石板，把断掉的梯坎连起来。'],
+    reward:'✅ 台阶修好啦，大家可以上广场耍咯！',
+    check(){ return stairGap.every(p=> blocks.get(key(p.x,p.y+1,p.z))===6); } },
+  { id:6, name:'清理观景台障碍', done:false,
+    hints:['把挡路的石头和落叶挖掉。','从步道走到观景台入口，把路上和入口前的障碍物清掉，能走到观景台中间就可以。'],
+    reward:'✅ 观景台清理干净啦，快上去看风景！',
+    check(){ return obstacleBlocks.every(b=> !blocks.has(key(b.x,b.y,b.z))); } },
+  { id:7, name:'搭好江边小码头', done:false,
+    hints:['用木板把缺掉的码头补起来。','沿着岸边的码头地基，把空着的位置放上木板，连到水边就行。'],
+    reward:'✅ 小码头修好啦，可以在江边看船咯！',
+    check(){ return dockGap.every(p=> blocks.get(key(p.x,p.y,p.z))===5); } },
+];
+
+let voiceOn = true;
+let currentMission = missions[0];
+
+// ---------- 语音 / 音效 ----------
+function speak(text){
+  if(!voiceOn) return;
+  try{
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang='zh-CN'; u.rate=0.95; u.pitch=1.05;
+    speechSynthesis.speak(u);
+  }catch(e){}
+}
+let audioCtx=null;
+function beep(freq=660, dur=0.12, type='sine'){
+  try{
+    audioCtx = audioCtx || new (window.AudioContext||window.webkitAudioContext)();
+    const o=audioCtx.createOscillator(), g=audioCtx.createGain();
+    o.type=type; o.frequency.value=freq; g.gain.value=0.15;
+    o.connect(g); g.connect(audioCtx.destination);
+    o.start(); o.stop(audioCtx.currentTime+dur);
+  }catch(e){}
+}
+
+// ---------- UI ----------
+const toastEl=document.getElementById('toast');
+let toastTimer=null;
+function toast(msg){
+  toastEl.textContent=msg; toastEl.style.display='block';
+  clearTimeout(toastTimer); toastTimer=setTimeout(()=>toastEl.style.display='none',2200);
+}
+function refreshProgress(){
+  const done=missions.filter(m=>m.done).length;
+  document.getElementById('progress').textContent='任务 '+done+'/7';
+  const next=missions.find(m=>!m.done);
+  currentMission = next || missions[missions.length-1];
+  document.getElementById('missionTitle').textContent = next? ('当前：'+next.name) : '全部完成！自由建造吧';
+}
+
+// 物品栏
+const hotbar=document.getElementById('hotbar');
+let selected=2; // 木板默认
+function buildHotbar(){
+  hotbar.innerHTML='';
+  HOTBAR.forEach((t,i)=>{
+    const s=document.createElement('div');
+    s.className='slot'+(i===selected?' sel':'');
+    const c='#'+BLOCKS[t].color.toString(16).padStart(6,'0');
+    s.innerHTML='<div class="sw" style="background:'+c+'"></div><span>'+BLOCKS[t].name+'</span>';
+    s.onclick=()=>{ selected=i; buildHotbar(); };
+    hotbar.appendChild(s);
+  });
+}
+
+// ---------- 任务检查 ----------
+function checkMissions(){
+  missions.forEach(m=>{
+    if(!m.done && m.check()){
+      m.done=true;
+      beep(760,0.15); setTimeout(()=>beep(980,0.18),120);
+      toast(m.reward); speak(m.reward);
+      refreshProgress();
+      checkWin();
+    }
+  });
+}
+function checkWin(){
+  if(missions.every(m=>m.done)){
+    setTimeout(()=>{
+      document.getElementById('winText').textContent='刘季权太棒啦！你已经完成了重庆山城的所有小任务，水渠修好了，路灯点亮了，码头也搭好了，你真是个能干的小小建造师！接下来可以自由搭方块、盖房子，继续在山城玩耍哦！';
+      document.getElementById('winOverlay').style.display='flex';
+      speak('刘季权太棒啦！你已经完成了重庆山城的所有小任务，水渠修好了，路灯点亮了，码头也搭好了，你真是个能干的小小建造师！接下来可以自由搭方块、盖房子，继续在山城玩耍哦！');
+      beep(660,0.15); setTimeout(()=>beep(880,0.15),150); setTimeout(()=>beep(1100,0.25),300);
+    }, 600);
+  }
+}
+
+// ============================================================
+// 玩家与控制
+// ============================================================
+const player = { pos:new THREE.Vector3(W/2+0.5, heightAt(W/2,8)+2, 8), yaw:Math.PI, pitch:0, vy:0, onGround:false };
+const SPEED=4.2, JUMP=6.5, GRAVITY=-16;
+const keys={};
+
+function groundHeight(x,z){
+  let g=0;
+  for(let y=WATER_Y+8; y>=0; y--){
+    if(blocks.has(key(Math.round(x),y,Math.round(z))) && blocks.get(key(Math.round(x),y,Math.round(z)))!==11){ g=y+1; break; }
+  }
+  return g;
+}
+
+function updateCamera(){
+  camera.position.copy(player.pos);
+  camera.rotation.order='YXZ';
+  camera.rotation.y=player.yaw;
+  camera.rotation.x=player.pitch;
+}
+
+// --- 键鼠 ---
+addEventListener('keydown',e=>keys[e.code]=true);
+addEventListener('keyup',e=>keys[e.code]=false);
+
+let mouseDown=false, lastX=0, lastY=0;
+renderer.domElement.addEventListener('mousedown',e=>{mouseDown=true;lastX=e.clientX;lastY=e.clientY;});
+addEventListener('mouseup',()=>mouseDown=false);
+addEventListener('mousemove',e=>{
+  if(!mouseDown) return;
+  player.yaw -= (e.clientX-lastX)*0.003;
+  player.pitch -= (e.clientY-lastY)*0.003;
+  player.pitch=Math.max(-1.4,Math.min(1.4,player.pitch));
+  lastX=e.clientX; lastY=e.clientY;
+});
+
+// --- 触屏摇杆 ---
+const stickZone=document.getElementById('stickZone');
+let stickTouchId=null, stickDX=0, stickDY=0;
+function stickPos(t){
+  const r=stickZone.getBoundingClientRect();
+  const cx=r.left+r.width/2, cy=r.top+r.height/2;
+  let dx=t.clientX-cx, dy=t.clientY-cy;
+  const max=r.width/2; const len=Math.hypot(dx,dy);
+  if(len>max){ dx=dx/len*max; dy=dy/len*max; }
+  stickDX=dx/max; stickDY=dy/max;
+  document.getElementById('stickKnob').style.transform='translate(calc(-50% + '+dx+'px), calc(-50% + '+dy+'px))';
+}
+stickZone.addEventListener('touchstart',e=>{
+  const t=e.changedTouches[0]; stickTouchId=t.identifier; stickPos(t); e.preventDefault();
+},{passive:false});
+stickZone.addEventListener('touchmove',e=>{
+  for(const t of e.changedTouches){ if(t.identifier===stickTouchId) stickPos(t); }
+  e.preventDefault();
+},{passive:false});
+function stickEnd(e){
+  for(const t of e.changedTouches){ if(t.identifier===stickTouchId){ stickTouchId=null; stickDX=0; stickDY=0; document.getElementById('stickKnob').style.transform='translate(-50%,-50%)'; } }
+}
+stickZone.addEventListener('touchend',stickEnd); stickZone.addEventListener('touchcancel',stickEnd);
+
+// 右侧视角拖动
+let lookTouchId=null, lx=0, ly=0;
+addEventListener('touchstart',e=>{
+  for(const t of e.changedTouches){
+    if(t.clientX>innerWidth/2 && lookTouchId===null){ lookTouchId=t.identifier; lx=t.clientX; ly=t.clientY; }
+  }
+},{passive:false});
+addEventListener('touchmove',e=>{
+  for(const t of e.changedTouches){
+    if(t.identifier===lookTouchId){
+      player.yaw -= (t.clientX-lx)*0.005;
+      player.pitch -= (t.clientY-ly)*0.005;
+      player.pitch=Math.max(-1.4,Math.min(1.4,player.pitch));
+      lx=t.clientX; ly=t.clientY;
+    }
+  }
+},{passive:false});
+addEventListener('touchend',e=>{
+  for(const t of e.changedTouches){ if(t.identifier===lookTouchId) lookTouchId=null; }
+});
+
+// --- 按钮 ---
+function pressDig(){ dig(); }
+function pressPlace(){ place(); }
+function pressJump(){ if(player.onGround) player.vy=JUMP; }
+
+document.getElementById('btnDig').onclick=pressDig;
+document.getElementById('btnPlace').onclick=pressPlace;
+document.getElementById('btnJump').onclick=pressJump;
+document.getElementById('btnHint').onclick=()=>{
+  document.getElementById('hint1').textContent='💡 小提示：'+currentMission.hints[0];
+  document.getElementById('hint2').textContent='📖 详细提示：'+currentMission.hints[1];
+  document.getElementById('hintOverlay').style.display='flex';
+  speak(currentMission.hints[1]);
+};
+document.getElementById('hintClose').onclick=()=>document.getElementById('hintOverlay').style.display='none';
+document.getElementById('btnVoice').onclick=()=>{ voiceOn=!voiceOn; document.getElementById('btnVoice').querySelector('.ic').textContent=voiceOn?'🔊':'🔇'; if(voiceOn) speak('语音打开啦'); };
+document.getElementById('btnReset').onclick=()=>{ location.reload(); };
+document.getElementById('winContinue').onclick=()=>{ document.getElementById('winOverlay').style.display='none'; };
+
+// ---------- 挖掘 / 放置（射线） ----------
+const raycaster=new THREE.Raycaster();
+const center=new THREE.Vector2(0,0);
+
+function pickBlock(){
+  raycaster.setFromCamera(center,camera);
+  raycaster.far=6;
+  const meshes=[...meshMap.values()];
+  const hits=raycaster.intersectObjects(meshes,false);
+  if(hits.length===0) return null;
+  const h=hits[0];
+  const p=h.object.position;
+  const x=Math.round(p.x-0.5), y=Math.round(p.y-0.5), z=Math.round(p.z-0.5);
+  return {x,y,z, face:h.face};
+}
+
+function dig(){
+  const p=pickBlock(); if(!p) return;
+  const t=blocks.get(key(p.x,p.y,p.z));
+  if(t===11){ toast('水方块不能挖哦'); return; }
+  // 任务2：点标记按顺序点亮
+  const mark=torchMarks.find(m=>m.x===p.x&&m.y===p.y&&m.z===p.z);
+  if(mark){ handleTorchMark(mark); return; }
+  blocks.delete(key(p.x,p.y,p.z));
+  const m=meshMap.get(key(p.x,p.y,p.z)); if(m){ scene.remove(m); meshMap.delete(key(p.x,p.y,p.z)); }
+  beep(300,0.08,'triangle');
+  checkMissions();
+}
+
+function handleTorchMark(mark){
+  const order=['tree','house','river'];
+  const expect=order[orderHit.length];
+  if(mark.label===expect){
+    orderHit.push(mark.label);
+    blocks.set(key(mark.x,mark.y,mark.z),9);
+    const m=meshMap.get(key(mark.x,mark.y,mark.z)); if(m){ m.material=matOf(9); }
+    beep(700,0.1);
+    if(orderHit.length===3){ /* 完成由check判定 */ }
+  }else{
+    orderHit=[];
+    speak('顺序不对哦，我们重新试一试');
+    toast('顺序不对，重新试一试');
+    beep(220,0.15,'sawtooth');
+  }
+  checkMissions();
+}
+
+function place(){
+  const p=pickBlock(); if(!p) return;
+  const n=p.face.normal;
+  const nx=p.x+n.x, ny=p.y+n.y, nz=p.z+n.z;
+  if(blocks.has(key(nx,ny,nz))) return;
+  // 不要放进玩家身体
+  if(Math.round(player.pos.x)===nx && Math.round(player.pos.z)===nz && Math.abs(player.pos.y-ny)<1.2) return;
+  const type=HOTBAR[selected];
+  blocks.set(key(nx,ny,nz),type);
+  const m=new THREE.Mesh(blockGeo,matOf(type));
+  m.position.set(nx+0.5,ny+0.5,nz+0.5);
+  scene.add(m); meshMap.set(key(nx,ny,nz),m);
+  beep(420,0.07,'triangle');
+  checkMissions();
+}
+
+// 桌面点击挖掘/放置
+renderer.domElement.addEventListener('contextmenu',e=>e.preventDefault());
+renderer.domElement.addEventListener('mousedown',e=>{
+  if(e.button===0) pressDig();
+  if(e.button===2) pressPlace();
+});
+
+// ---------- 主循环 ----------
+let lastT=performance.now();
+function loop(now){
+  const dt=Math.min((now-lastT)/1000,0.05); lastT=now;
+
+  // 移动方向
+  let mx=0, mz=0;
+  if(keys['KeyW']||keys['ArrowUp']) mz-=1;
+  if(keys['KeyS']||keys['ArrowDown']) mz+=1;
+  if(keys['KeyA']||keys['ArrowLeft']) mx-=1;
+  if(keys['KeyD']||keys['ArrowRight']) mx+=1;
+  mx+=stickDX; mz+=stickDY;
+
+  const len=Math.hypot(mx,mz);
+  if(len>0.1){
+    mx/=len; mz/=len;
+    const sin=Math.sin(player.yaw), cos=Math.cos(player.yaw);
+    const vx=(mx*cos - mz*sin)*SPEED*dt;
+    const vz=(-mx*sin - mz*cos)*SPEED*dt;
+    player.pos.x+=vx; player.pos.z+=vz;
+  }
+  player.pos.x=Math.max(1,Math.min(W-2,player.pos.x));
+  player.pos.z=Math.max(1,Math.min(D-2,player.pos.z));
+
+  // 重力与站立
+  player.vy+=GRAVITY*dt;
+  player.pos.y+=player.vy*dt;
+  const g=groundHeight(player.pos.x,player.pos.z);
+  if(player.pos.y<=g){ player.pos.y=g; player.vy=0; player.onGround=true; } else player.onGround=false;
+
+  updateCamera();
+  renderer.render(scene,camera);
+  requestAnimationFrame(loop);
+}
+
+// ---------- 启动 ----------
+buildTerrain();
+buildDecor();
+refreshMesh();
+buildHotbar();
+refreshProgress();
+updateCamera();
+requestAnimationFrame(loop);
+
+// 开场
+document.getElementById('startBtn').onclick=()=>{
+  document.getElementById('startScreen').style.display='none';
+  speak('欢迎刘季权来到我的世界重庆版！今天我们一起逛山城、搭方块、完成小任务吧！');
+  toast(currentMission.name+'，点💡看提示');
+};
+
+addEventListener('resize',()=>{
+  camera.aspect=innerWidth/innerHeight; camera.updateProjectionMatrix();
+  renderer.setSize(innerWidth,innerHeight);
+});
+</script>
+
+</body>
+</html>

@@ -4,10 +4,10 @@
 
 ### 多款 AI 编程模型生成、可直接在浏览器打开的网页小游戏合集
 
-[![收录 141](https://img.shields.io/badge/收录-141-6b4eff)](#toc)
-[![离线归档 24](https://img.shields.io/badge/离线归档-24-2ea44f)]()
+[![收录 143](https://img.shields.io/badge/收录-143-6b4eff)](#toc)
+[![离线归档 26](https://img.shields.io/badge/离线归档-26-2ea44f)]()
 [![附源码 122](https://img.shields.io/badge/附源码-122-ff7a59)]()
-[![快照 2026-12-05](https://img.shields.io/badge/快照-2026--12--05-8b949e)]()
+[![快照 2026-12-06](https://img.shields.io/badge/快照-2026--12--06-8b949e)]()
 
 </div>
 
@@ -15,12 +15,12 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：141 款（本地离线归档 24 款，其余为在线演示或源码链接） · 数据快照：2026-12-05
+**收录**：143 款（本地离线归档 26 款，其余为在线演示或源码链接） · 数据快照：2026-12-06
 
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（14）](#fps) · [动作（17）](#action) · [射击（1）](#shooter) · [竞速（12）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（4）](#platform) · [跑酷（4）](#runner) · [RPG（4）](#rpg) · [策略（9）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（9）](#puzzle) · [休闲（9）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（6）](#exploration) · [冒险（1）](#adventure) · [恐怖（1）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（27）](#misc)
+[FPS（14）](#fps) · [动作（17）](#action) · [射击（1）](#shooter) · [竞速（13）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（4）](#platform) · [跑酷（4）](#runner) · [RPG（4）](#rpg) · [策略（9）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（9）](#puzzle) · [休闲（9）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（6）](#exploration) · [冒险（1）](#adventure) · [恐怖（1）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（28）](#misc)
 
 <a id="fps"></a>
 ## FPS（14）
@@ -328,7 +328,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="racing"></a>
-## 竞速（12）
+## 竞速（13）
 
 <table>
 <tr>
@@ -434,6 +434,18 @@
 <sub><a href="https://fable52.games/play/turbo-critters">在线试玩</a> · <a href="https://modelbehavioryt.github.io/claude-ai-kart-racer/1-minute/">作者演示站</a> · <a href="https://github.com/ModelBehaviorYT/claude-ai-kart-racer">源码</a></sub><br>
 <sub>感谢作者 @ModelBehaviorYT 的开源分享</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/game-ngmd0o"><img src="screenshots/144.jpg" width="100%" alt="刘季权的世界·重庆山城"></a><br>
+<b><a href="https://fable52.games/play/game-ngmd0o">刘季权的世界·重庆山城</a></b><br>
+<sub>类别：竞速 · 技术：three.js · 语言：HTML · 体量：24 KB · 游玩量：7</sub><br>
+<sub>Clear a blocked water channel, light three torches in order and repair the stairs, lamps, dock and cable car on a Chongqing hill. Play free, no download.</sub><br>
+<sub><a href="games/144/">离线归档</a> · <a href="https://fable52.games/play/game-ngmd0o">在线试玩</a></sub><br>
+<sub>感谢作者 刘季权爸爸 的分享</sub>
+</td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
@@ -1257,7 +1269,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="misc"></a>
-## 未分类（27）
+## 未分类（28）
 
 <table>
 <tr>
@@ -1491,6 +1503,18 @@
 <sub><a href="https://fable52.games/play/game-twpolz">在线试玩</a> · <a href="https://our-planet.org">作者演示站</a></sub><br>
 <sub>感谢作者 Chuck Weikai 的分享</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/mire-the-living-nightmare-yh4c1e"><img src="screenshots/145.jpg" width="100%" alt="MIRE — THE LIVING NIGHTMARE"></a><br>
+<b><a href="https://fable52.games/play/mire-the-living-nightmare-yh4c1e">MIRE — THE LIVING NIGHTMARE</a></b><br>
+<sub>技术：原生 JS · 语言：HTML · 体量：845 KB · 游玩量：13</sub><br>
+<sub>Walk a night forest that is rebuilt every round, sweep one flashlight over nine apparitions, and reach the end of the tape. Free in your browser, no download.</sub><br>
+<sub><a href="games/145/">离线归档</a> · <a href="https://fable52.games/play/mire-the-living-nightmare-yh4c1e">在线试玩</a></sub><br>
+<sub>感谢作者 PIROWO 的分享</sub>
+</td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
