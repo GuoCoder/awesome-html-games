@@ -20,7 +20,7 @@
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（14）](#fps) · [动作（17）](#action) · [射击（1）](#shooter) · [竞速（13）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（4）](#platform) · [跑酷（4）](#runner) · [RPG（4）](#rpg) · [策略（9）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（9）](#puzzle) · [休闲（9）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（6）](#exploration) · [冒险（1）](#adventure) · [恐怖（1）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（28）](#misc)
+[FPS（14）](#fps) · [动作（17）](#action) · [射击（1）](#shooter) · [竞速（12）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（4）](#platform) · [跑酷（4）](#runner) · [RPG（4）](#rpg) · [策略（9）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（10）](#puzzle) · [休闲（9）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（6）](#exploration) · [冒险（1）](#adventure) · [恐怖（2）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（27）](#misc)
 
 <a id="fps"></a>
 ## FPS（14）
@@ -328,7 +328,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="racing"></a>
-## 竞速（13）
+## 竞速（12）
 
 <table>
 <tr>
@@ -434,18 +434,6 @@
 <sub><a href="https://fable52.games/play/turbo-critters">在线试玩</a> · <a href="https://modelbehavioryt.github.io/claude-ai-kart-racer/1-minute/">作者演示站</a> · <a href="https://github.com/ModelBehaviorYT/claude-ai-kart-racer">源码</a></sub><br>
 <sub>感谢作者 @ModelBehaviorYT 的开源分享</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://fable52.games/play/game-ngmd0o"><img src="screenshots/144.jpg" width="100%" alt="刘季权的世界·重庆山城"></a><br>
-<b><a href="https://fable52.games/play/game-ngmd0o">刘季权的世界·重庆山城</a></b><br>
-<sub>类别：竞速 · 技术：three.js · 语言：HTML · 体量：24 KB · 游玩量：7</sub><br>
-<sub>Clear a blocked water channel, light three torches in order and repair the stairs, lamps, dock and cable car on a Chongqing hill. Play free, no download.</sub><br>
-<sub><a href="games/144/">离线归档</a> · <a href="https://fable52.games/play/game-ngmd0o">在线试玩</a></sub><br>
-<sub>感谢作者 刘季权爸爸 的分享</sub>
-</td>
-<td></td>
-<td></td>
 </tr>
 </table>
 
@@ -769,7 +757,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="puzzle"></a>
-## 解谜（9）
+## 解谜（10）
 
 <table>
 <tr>
@@ -849,6 +837,18 @@
 <sub><a href="https://fable52.games/play/rufus-crush">在线试玩</a> · <a href="https://bhoult.github.io/phone-games/rufus-crush/">作者演示站</a> · <a href="https://github.com/bhoult/phone-games">源码</a></sub><br>
 <sub>感谢作者 @bhoult 的开源分享</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/game-ngmd0o"><img src="screenshots/144.jpg" width="100%" alt="刘季权的世界·重庆山城"></a><br>
+<b><a href="https://fable52.games/play/game-ngmd0o">刘季权的世界·重庆山城</a></b><br>
+<sub>类别：解谜 · 技术：three.js · 语言：HTML · 体量：678 KB · 游玩量：7</sub><br>
+<sub>疏通被堵的水道，按顺序点亮三把火把，修好重庆山城坡上的楼梯、路灯、码头与缆车。免费即玩，无需下载。</sub><br>
+<sub><a href="games/144/">离线归档</a> · <a href="https://fable52.games/play/game-ngmd0o">在线试玩</a></sub><br>
+<sub>感谢作者 刘季权爸爸 的分享</sub>
+</td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
@@ -1142,7 +1142,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="horror"></a>
-## 恐怖（1）
+## 恐怖（2）
 
 <table>
 <tr>
@@ -1154,7 +1154,14 @@
 <sub><a href="https://fable52.games/play/misremember">在线试玩</a> · <a href="https://github.com/hahaliu1029/fable5.2demo">源码</a></sub><br>
 <sub>感谢作者 @hahaliu1029 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/mire-the-living-nightmare-yh4c1e"><img src="screenshots/145.jpg" width="100%" alt="MIRE — THE LIVING NIGHTMARE"></a><br>
+<b><a href="https://fable52.games/play/mire-the-living-nightmare-yh4c1e">MIRE — THE LIVING NIGHTMARE</a></b><br>
+<sub>类别：恐怖 · 技术：原生 JS · 语言：HTML · 体量：845 KB · 游玩量：13</sub><br>
+<sub>走进每局都会重构的夜林，用手电扫过九只幽影，一路走到磁带尽头。浏览器免费即玩，无需下载。</sub><br>
+<sub><a href="games/145/">离线归档</a> · <a href="https://fable52.games/play/mire-the-living-nightmare-yh4c1e">在线试玩</a></sub><br>
+<sub>感谢作者 PIROWO 的分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -1269,7 +1276,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="misc"></a>
-## 未分类（28）
+## 未分类（27）
 
 <table>
 <tr>
@@ -1503,18 +1510,6 @@
 <sub><a href="https://fable52.games/play/game-twpolz">在线试玩</a> · <a href="https://our-planet.org">作者演示站</a></sub><br>
 <sub>感谢作者 Chuck Weikai 的分享</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://fable52.games/play/mire-the-living-nightmare-yh4c1e"><img src="screenshots/145.jpg" width="100%" alt="MIRE — THE LIVING NIGHTMARE"></a><br>
-<b><a href="https://fable52.games/play/mire-the-living-nightmare-yh4c1e">MIRE — THE LIVING NIGHTMARE</a></b><br>
-<sub>技术：原生 JS · 语言：HTML · 体量：845 KB · 游玩量：13</sub><br>
-<sub>Walk a night forest that is rebuilt every round, sweep one flashlight over nine apparitions, and reach the end of the tape. Free in your browser, no download.</sub><br>
-<sub><a href="games/145/">离线归档</a> · <a href="https://fable52.games/play/mire-the-living-nightmare-yh4c1e">在线试玩</a></sub><br>
-<sub>感谢作者 PIROWO 的分享</sub>
-</td>
-<td></td>
-<td></td>
 </tr>
 </table>
 

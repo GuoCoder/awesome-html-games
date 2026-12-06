@@ -140,5 +140,5 @@ id,name,repo,play_url,author_demo,render,build,delivery,language,stars,category,
 141,Flight of the Fenghuang,yc-e/flight-of-the-fenghuang,https://fable52.games/play/flight-of-the-fenghuang,https://yc-e.github.io/flight-of-the-fenghuang/,原生 WebGL,,源码仓库,JavaScript,0,探索,2026-12-03
 142,DEAD SUMMER,Tetriss22/dead-summer,https://fable52.games/play/dead-summer,https://tetriss22.github.io/dead-summer/,three.js,,源码仓库,JavaScript,0,动作,2026-12-04
 143,Emberwick,xikhar/emberwick-demo,https://fable52.games/play/emberwick,https://xikhar.github.io/emberwick-demo/,原生 WebGL,,源码仓库,JavaScript,0,探索,2026-12-05
-144,刘季权的世界·重庆山城,,https://fable52.games/play/game-ngmd0o,,three.js,,单文件 HTML,HTML,0,竞速,2026-12-06
-145,MIRE — THE LIVING NIGHTMARE,,https://fable52.games/play/mire-the-living-nightmare-yh4c1e,,原生 JS,,单文件 HTML,HTML,0,,2026-12-06
+144,刘季权的世界·重庆山城,,https://fable52.games/play/game-ngmd0o,,three.js,,单文件 HTML,HTML,0,解谜,2026-12-06
+145,MIRE — THE LIVING NIGHTMARE,,https://fable52.games/play/mire-the-living-nightmare-yh4c1e,,原生 JS,,单文件 HTML,HTML,0,恐怖,2026-12-06
