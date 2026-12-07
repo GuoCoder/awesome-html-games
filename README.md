@@ -4,10 +4,10 @@
 
 ### 多款 AI 编程模型生成、可直接在浏览器打开的网页小游戏合集
 
-[![收录 143](https://img.shields.io/badge/收录-143-6b4eff)](#toc)
+[![收录 145](https://img.shields.io/badge/收录-145-6b4eff)](#toc)
 [![离线归档 26](https://img.shields.io/badge/离线归档-26-2ea44f)]()
-[![附源码 122](https://img.shields.io/badge/附源码-122-ff7a59)]()
-[![快照 2026-12-06](https://img.shields.io/badge/快照-2026--12--06-8b949e)]()
+[![附源码 123](https://img.shields.io/badge/附源码-123-ff7a59)]()
+[![快照 2026-12-07](https://img.shields.io/badge/快照-2026--12--07-8b949e)]()
 
 </div>
 
@@ -15,12 +15,12 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：143 款（本地离线归档 26 款，其余为在线演示或源码链接） · 数据快照：2026-12-06
+**收录**：145 款（本地离线归档 26 款，其余为在线演示或源码链接） · 数据快照：2026-12-07
 
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（14）](#fps) · [动作（17）](#action) · [射击（1）](#shooter) · [竞速（12）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（4）](#platform) · [跑酷（4）](#runner) · [RPG（4）](#rpg) · [策略（9）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（10）](#puzzle) · [休闲（9）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（6）](#exploration) · [冒险（1）](#adventure) · [恐怖（2）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（27）](#misc)
+[FPS（14）](#fps) · [动作（17）](#action) · [射击（1）](#shooter) · [竞速（13）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（4）](#platform) · [跑酷（4）](#runner) · [RPG（4）](#rpg) · [策略（10）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（10）](#puzzle) · [休闲（9）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（6）](#exploration) · [冒险（1）](#adventure) · [恐怖（2）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（27）](#misc)
 
 <a id="fps"></a>
 ## FPS（14）
@@ -328,7 +328,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="racing"></a>
-## 竞速（12）
+## 竞速（13）
 
 <table>
 <tr>
@@ -434,6 +434,18 @@
 <sub><a href="https://fable52.games/play/turbo-critters">在线试玩</a> · <a href="https://modelbehavioryt.github.io/claude-ai-kart-racer/1-minute/">作者演示站</a> · <a href="https://github.com/ModelBehaviorYT/claude-ai-kart-racer">源码</a></sub><br>
 <sub>感谢作者 @ModelBehaviorYT 的开源分享</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/horizon-run"><img src="screenshots/146.jpg" width="100%" alt="Horizon Run"></a><br>
+<b><a href="https://fable52.games/play/horizon-run">Horizon Run</a></b><br>
+<sub>类别：竞速 · 技术：three.js · 语言：JavaScript · 游玩量：4</sub><br>
+<sub>Drive a red sports car into an endless sunset, squeeze past traffic for combos and burn nitro straight through anything that will not move. Works on phones too.</sub><br>
+<sub><a href="https://fable52.games/play/horizon-run">在线试玩</a> · <a href="https://oorbitproductivity-oss.github.io/horizon-run/">作者演示站</a> · <a href="https://github.com/oorbitproductivity-oss/horizon-run">源码</a></sub><br>
+<sub>感谢作者 @oorbitproductivity-oss 的开源分享</sub>
+</td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
@@ -631,7 +643,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="strategy"></a>
-## 策略（9）
+## 策略（10）
 
 <table>
 <tr>
@@ -711,6 +723,18 @@
 <sub><a href="https://fable52.games/play/cinderwatch">在线试玩</a> · <a href="https://kevintngo.github.io/cinderwatch/">作者演示站</a> · <a href="https://github.com/kevintngo/cinderwatch">源码</a></sub><br>
 <sub>感谢作者 @kevintngo 的开源分享</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/last-lantern"><img src="screenshots/147.jpg" width="100%" alt="The Last Lantern"></a><br>
+<b><a href="https://fable52.games/play/last-lantern">The Last Lantern</a></b><br>
+<sub>类别：策略 · 技术：three.js · 语言：JavaScript · 游玩量：8</sub><br>
+<sub>Raise archer roosts and bombards beside a winding night road, and hold a great lantern burning through eight lands of marching monsters. Play free, no download.</sub><br>
+<sub><a href="https://fable52.games/play/last-lantern">在线试玩</a> · <a href="https://kevintngo.github.io/last-lantern/">作者演示站</a></sub><br>
+<sub>感谢作者 Kevin Ngo 的分享</sub>
+</td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
