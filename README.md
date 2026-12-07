@@ -440,7 +440,7 @@
 <a href="https://fable52.games/play/horizon-run"><img src="screenshots/146.jpg" width="100%" alt="Horizon Run"></a><br>
 <b><a href="https://fable52.games/play/horizon-run">Horizon Run</a></b><br>
 <sub>类别：竞速 · 技术：three.js · 语言：JavaScript · 游玩量：4</sub><br>
-<sub>Drive a red sports car into an endless sunset, squeeze past traffic for combos and burn nitro straight through anything that will not move. Works on phones too.</sub><br>
+<sub>驾驶红色跑车驶入无尽夕阳，在车流间穿插攒出连击，点燃氮气冲破一切挡路的障碍；手机端亦可游玩。源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/horizon-run">在线试玩</a> · <a href="https://oorbitproductivity-oss.github.io/horizon-run/">作者演示站</a> · <a href="https://github.com/oorbitproductivity-oss/horizon-run">源码</a></sub><br>
 <sub>感谢作者 @oorbitproductivity-oss 的开源分享</sub>
 </td>
@@ -729,7 +729,7 @@
 <a href="https://fable52.games/play/last-lantern"><img src="screenshots/147.jpg" width="100%" alt="The Last Lantern"></a><br>
 <b><a href="https://fable52.games/play/last-lantern">The Last Lantern</a></b><br>
 <sub>类别：策略 · 技术：three.js · 语言：JavaScript · 游玩量：8</sub><br>
-<sub>Raise archer roosts and bombards beside a winding night road, and hold a great lantern burning through eight lands of marching monsters. Play free, no download.</sub><br>
+<sub>在蜿蜒夜路旁筑起箭塔与炮台，守着一盏长明大灯，击退席卷八片土地的行军怪物。浏览器免费即玩，无需下载。</sub><br>
 <sub><a href="https://fable52.games/play/last-lantern">在线试玩</a> · <a href="https://kevintngo.github.io/last-lantern/">作者演示站</a></sub><br>
 <sub>感谢作者 Kevin Ngo 的分享</sub>
 </td>
