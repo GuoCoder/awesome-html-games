@@ -4,10 +4,10 @@
 
 ### 多款 AI 编程模型生成、可直接在浏览器打开的网页小游戏合集
 
-[![收录 145](https://img.shields.io/badge/收录-145-6b4eff)](#toc)
+[![收录 147](https://img.shields.io/badge/收录-147-6b4eff)](#toc)
 [![离线归档 26](https://img.shields.io/badge/离线归档-26-2ea44f)]()
-[![附源码 123](https://img.shields.io/badge/附源码-123-ff7a59)]()
-[![快照 2026-12-07](https://img.shields.io/badge/快照-2026--12--07-8b949e)]()
+[![附源码 124](https://img.shields.io/badge/附源码-124-ff7a59)]()
+[![快照 2026-12-10](https://img.shields.io/badge/快照-2026--12--10-8b949e)]()
 
 </div>
 
@@ -15,15 +15,15 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：145 款（本地离线归档 26 款，其余为在线演示或源码链接） · 数据快照：2026-12-07
+**收录**：147 款（本地离线归档 26 款，其余为在线演示或源码链接） · 数据快照：2026-12-10
 
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（14）](#fps) · [动作（17）](#action) · [射击（1）](#shooter) · [竞速（13）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（4）](#platform) · [跑酷（4）](#runner) · [RPG（4）](#rpg) · [策略（10）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（10）](#puzzle) · [休闲（9）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（6）](#exploration) · [冒险（1）](#adventure) · [恐怖（2）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（27）](#misc)
+[FPS（15）](#fps) · [动作（17）](#action) · [射击（1）](#shooter) · [竞速（13）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（4）](#platform) · [跑酷（4）](#runner) · [RPG（4）](#rpg) · [策略（10）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（11）](#puzzle) · [休闲（9）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（6）](#exploration) · [冒险（1）](#adventure) · [恐怖（2）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（27）](#misc)
 
 <a id="fps"></a>
-## FPS（14）
+## FPS（15）
 
 <table>
 <tr>
@@ -144,7 +144,14 @@
 <sub><a href="games/131/">离线归档</a> · <a href="https://fable52.games/play/last-watch-0fbngp">在线试玩</a></sub><br>
 <sub>感谢作者 Pop! 的分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/hollowcore"><img src="screenshots/149.jpg" width="100%" alt="HOLLOWCORE"></a><br>
+<b><a href="https://fable52.games/play/hollowcore">HOLLOWCORE</a></b><br>
+<sub>类别：FPS · 技术：three.js · 语言：JavaScript · 游玩量：7</sub><br>
+<sub>Go nine floors down under a drowned city as Rin, clear each floor's lockdowns and shoot your way to the core that keeps it flooded. Play free, no download.</sub><br>
+<sub><a href="https://fable52.games/play/hollowcore">在线试玩</a> · <a href="https://kevintngo.github.io/hollowcore/">作者演示站</a></sub><br>
+<sub>感谢作者 Kevin Ngo 的分享</sub>
+</td>
 </tr>
 </table>
 
@@ -781,7 +788,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="puzzle"></a>
-## 解谜（10）
+## 解谜（11）
 
 <table>
 <tr>
@@ -871,7 +878,14 @@
 <sub><a href="games/144/">离线归档</a> · <a href="https://fable52.games/play/game-ngmd0o">在线试玩</a></sub><br>
 <sub>感谢作者 刘季权爸爸 的分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/ge-mig-sill"><img src="screenshots/148.jpg" width="100%" alt="Ge mig sill!"></a><br>
+<b><a href="https://fable52.games/play/ge-mig-sill">Ge mig sill!</a></b><br>
+<sub>类别：解谜 · 技术：Canvas 2D · 语言：JavaScript · 游玩量：1</sub><br>
+<sub>Hand Älgot the moose the Swedish ingredient he asks for, six dishes to a julbord, and learn the words you keep getting wrong. Free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/ge-mig-sill">在线试玩</a> · <a href="https://gkapusta.github.io/advent-of-slop-08-learning-languages/">作者演示站</a> · <a href="https://github.com/gkapusta/advent-of-slop-08-learning-languages">源码</a></sub><br>
+<sub>感谢作者 @gkapusta 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
