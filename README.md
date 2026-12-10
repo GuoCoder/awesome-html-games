@@ -148,7 +148,7 @@
 <a href="https://fable52.games/play/hollowcore"><img src="screenshots/149.jpg" width="100%" alt="HOLLOWCORE"></a><br>
 <b><a href="https://fable52.games/play/hollowcore">HOLLOWCORE</a></b><br>
 <sub>类别：FPS · 技术：three.js · 语言：JavaScript · 游玩量：7</sub><br>
-<sub>Go nine floors down under a drowned city as Rin, clear each floor's lockdowns and shoot your way to the core that keeps it flooded. Play free, no download.</sub><br>
+<sub>扮演 Rin 下到被淹城市的九层地底，清掉每层封锁，一路射击直达把城市泡在水下的核心。浏览器免费即玩，无需下载。</sub><br>
 <sub><a href="https://fable52.games/play/hollowcore">在线试玩</a> · <a href="https://kevintngo.github.io/hollowcore/">作者演示站</a></sub><br>
 <sub>感谢作者 Kevin Ngo 的分享</sub>
 </td>
@@ -882,7 +882,7 @@
 <a href="https://fable52.games/play/ge-mig-sill"><img src="screenshots/148.jpg" width="100%" alt="Ge mig sill!"></a><br>
 <b><a href="https://fable52.games/play/ge-mig-sill">Ge mig sill!</a></b><br>
 <sub>类别：解谜 · 技术：Canvas 2D · 语言：JavaScript · 游玩量：1</sub><br>
-<sub>Hand Älgot the moose the Swedish ingredient he asks for, six dishes to a julbord, and learn the words you keep getting wrong. Free in your browser, no download.</sub><br>
+<sub>把驼鹿 Älgot 要的瑞典食材递给他，凑齐六道菜摆上圣诞餐台，顺便记住那些总拼错的单词。浏览器免费即玩，无需下载。源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/ge-mig-sill">在线试玩</a> · <a href="https://gkapusta.github.io/advent-of-slop-08-learning-languages/">作者演示站</a> · <a href="https://github.com/gkapusta/advent-of-slop-08-learning-languages">源码</a></sub><br>
 <sub>感谢作者 @gkapusta 的开源分享</sub>
 </td>
