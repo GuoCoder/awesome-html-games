@@ -4,10 +4,10 @@
 
 ### 多款 AI 编程模型生成、可直接在浏览器打开的网页小游戏合集
 
-[![收录 147](https://img.shields.io/badge/收录-147-6b4eff)](#toc)
+[![收录 148](https://img.shields.io/badge/收录-148-6b4eff)](#toc)
 [![离线归档 26](https://img.shields.io/badge/离线归档-26-2ea44f)]()
-[![附源码 124](https://img.shields.io/badge/附源码-124-ff7a59)]()
-[![快照 2026-12-10](https://img.shields.io/badge/快照-2026--12--10-8b949e)]()
+[![附源码 125](https://img.shields.io/badge/附源码-125-ff7a59)]()
+[![快照 2026-12-11](https://img.shields.io/badge/快照-2026--12--11-8b949e)]()
 
 </div>
 
@@ -15,12 +15,12 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：147 款（本地离线归档 26 款，其余为在线演示或源码链接） · 数据快照：2026-12-10
+**收录**：148 款（本地离线归档 26 款，其余为在线演示或源码链接） · 数据快照：2026-12-11
 
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（15）](#fps) · [动作（17）](#action) · [射击（1）](#shooter) · [竞速（13）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（4）](#platform) · [跑酷（4）](#runner) · [RPG（4）](#rpg) · [策略（10）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（11）](#puzzle) · [休闲（9）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（6）](#exploration) · [冒险（1）](#adventure) · [恐怖（2）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（27）](#misc)
+[FPS（15）](#fps) · [动作（17）](#action) · [射击（1）](#shooter) · [竞速（13）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（4）](#platform) · [跑酷（4）](#runner) · [RPG（5）](#rpg) · [策略（10）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（11）](#puzzle) · [休闲（9）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（6）](#exploration) · [冒险（1）](#adventure) · [恐怖（2）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（27）](#misc)
 
 <a id="fps"></a>
 ## FPS（15）
@@ -604,7 +604,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="rpg"></a>
-## RPG（4）
+## RPG（5）
 
 <table>
 <tr>
@@ -642,7 +642,14 @@
 <sub><a href="https://fable52.games/play/fault-line-echoes-hkbbj1">在线试玩</a> · <a href="https://github.com/GalokPeng/Fault-Line-Echoes">作者演示站</a></sub><br>
 <sub>感谢作者 Galok 的分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/ashgate"><img src="screenshots/150.jpg" width="100%" alt="Ashgate"></a><br>
+<b><a href="https://fable52.games/play/ashgate">Ashgate</a></b><br>
+<sub>类别：RPG · 技术：three.js · 语言：JavaScript · 游玩量：10</sub><br>
+<sub>Time every strike and parry as Neri, a glaive-wielding mechanic, fighting turn by turn through Reactor Nine to the Warden. Free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/ashgate">在线试玩</a> · <a href="https://kevintngo.github.io/ashgate/">作者演示站</a> · <a href="https://github.com/kevintngo/ashgate">源码</a></sub><br>
+<sub>感谢作者 @kevintngo 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
