@@ -646,7 +646,7 @@
 <a href="https://fable52.games/play/ashgate"><img src="screenshots/150.jpg" width="100%" alt="Ashgate"></a><br>
 <b><a href="https://fable52.games/play/ashgate">Ashgate</a></b><br>
 <sub>类别：RPG · 技术：three.js · 语言：JavaScript · 游玩量：10</sub><br>
-<sub>Time every strike and parry as Neri, a glaive-wielding mechanic, fighting turn by turn through Reactor Nine to the Warden. Free in your browser, no download.</sub><br>
+<sub>扮演持长柄戟的机械师 Neri，掐准每一击与格挡的节奏，回合制一路打过九号反应堆，直面典狱长。浏览器免费即玩，无需下载。源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/ashgate">在线试玩</a> · <a href="https://kevintngo.github.io/ashgate/">作者演示站</a> · <a href="https://github.com/kevintngo/ashgate">源码</a></sub><br>
 <sub>感谢作者 @kevintngo 的开源分享</sub>
 </td>
