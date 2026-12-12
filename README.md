@@ -4,10 +4,10 @@
 
 ### 多款 AI 编程模型生成、可直接在浏览器打开的网页小游戏合集
 
-[![收录 148](https://img.shields.io/badge/收录-148-6b4eff)](#toc)
+[![收录 152](https://img.shields.io/badge/收录-152-6b4eff)](#toc)
 [![离线归档 26](https://img.shields.io/badge/离线归档-26-2ea44f)]()
-[![附源码 125](https://img.shields.io/badge/附源码-125-ff7a59)]()
-[![快照 2026-12-11](https://img.shields.io/badge/快照-2026--12--11-8b949e)]()
+[![附源码 129](https://img.shields.io/badge/附源码-129-ff7a59)]()
+[![快照 2026-12-12](https://img.shields.io/badge/快照-2026--12--12-8b949e)]()
 
 </div>
 
@@ -15,12 +15,12 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：148 款（本地离线归档 26 款，其余为在线演示或源码链接） · 数据快照：2026-12-11
+**收录**：152 款（本地离线归档 26 款，其余为在线演示或源码链接） · 数据快照：2026-12-12
 
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（15）](#fps) · [动作（17）](#action) · [射击（1）](#shooter) · [竞速（13）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（4）](#platform) · [跑酷（4）](#runner) · [RPG（5）](#rpg) · [策略（10）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（11）](#puzzle) · [休闲（9）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（6）](#exploration) · [冒险（1）](#adventure) · [恐怖（2）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（27）](#misc)
+[FPS（15）](#fps) · [动作（17）](#action) · [射击（1）](#shooter) · [竞速（13）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（4）](#platform) · [跑酷（4）](#runner) · [RPG（5）](#rpg) · [策略（10）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（11）](#puzzle) · [休闲（10）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（6）](#exploration) · [冒险（1）](#adventure) · [恐怖（2）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（30）](#misc)
 
 <a id="fps"></a>
 ## FPS（15）
@@ -900,7 +900,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="casual"></a>
-## 休闲（9）
+## 休闲（10）
 
 <table>
 <tr>
@@ -980,6 +980,18 @@
 <sub><a href="https://fable52.games/play/boo-mas">在线试玩</a> · <a href="https://robinduckett.github.io/boo-mas/">作者演示站</a> · <a href="https://github.com/robinduckett/boo-mas">源码</a></sub><br>
 <sub>感谢作者 @robinduckett 的开源分享</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/pocketling"><img src="screenshots/154.jpg" width="100%" alt="Pocketling"></a><br>
+<b><a href="https://fable52.games/play/pocketling">Pocketling</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript · 游玩量：7</sub><br>
+<sub>Hatch a Tumblenub on a keychain toy's tiny screen, then feed it, play ball with it and switch its light off so it sleeps. Free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/pocketling">在线试玩</a> · <a href="https://kevintngo.github.io/pocketling/">作者演示站</a> · <a href="https://github.com/kevintngo/pocketling">源码</a></sub><br>
+<sub>感谢作者 @kevintngo 的开源分享</sub>
+</td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
@@ -1321,7 +1333,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="misc"></a>
-## 未分类（27）
+## 未分类（30）
 
 <table>
 <tr>
@@ -1554,6 +1566,32 @@
 <sub>与朋友搬上一颗小星球：种一片田、钓池塘里的鱼、布置小屋，再去逛夜市。作者站点在线游玩。</sub><br>
 <sub><a href="https://fable52.games/play/game-twpolz">在线试玩</a> · <a href="https://our-planet.org">作者演示站</a></sub><br>
 <sub>感谢作者 Chuck Weikai 的分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/black-tide-planet"><img src="screenshots/151.jpg" width="100%" alt="Black Tide Planet"></a><br>
+<b><a href="https://fable52.games/play/black-tide-planet">Black Tide Planet</a></b><br>
+<sub>技术：Canvas 2D · 语言：JavaScript · 游玩量：3</sub><br>
+<sub>Hold a tiny planet together as a black tide eats the ground tile by tile: spray silk to slow it, find five ship parts and fly out. Play free, no download.</sub><br>
+<sub><a href="https://fable52.games/play/black-tide-planet">在线试玩</a> · <a href="https://jjguai166.github.io/black-tide-planet/game/">作者演示站</a> · <a href="https://github.com/jjguai166/black-tide-planet">源码</a></sub><br>
+<sub>感谢作者 @jjguai166 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/o-tannenbonk"><img src="screenshots/152.jpg" width="100%" alt="O Tannenbonk"></a><br>
+<b><a href="https://fable52.games/play/o-tannenbonk">O Tannenbonk</a></b><br>
+<sub>技术：原生 JS · 语言：JavaScript · 游玩量：6</sub><br>
+<sub>Be the cat: stretch up a Christmas tree drawn in text and swat the baubles off before the humans get home in sixty seconds. Free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/o-tannenbonk">在线试玩</a> · <a href="https://gkapusta.github.io/advent-of-slop-09-feline-havoc/">作者演示站</a> · <a href="https://github.com/gkapusta/advent-of-slop-09-feline-havoc">源码</a></sub><br>
+<sub>感谢作者 @gkapusta 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/pocketling-2"><img src="screenshots/153.jpg" width="100%" alt="Pocketling 2"></a><br>
+<b><a href="https://fable52.games/play/pocketling-2">Pocketling 2</a></b><br>
+<sub>技术：three.js · 语言：JavaScript · 游玩量：8</sub><br>
+<sub>Raise a pocket monster from level 1 to 20 by feeding, washing and playing with it, and dress its toy with colours, scenes and charms. Play free, no download.</sub><br>
+<sub><a href="https://fable52.games/play/pocketling-2">在线试玩</a> · <a href="https://kevintngo.github.io/pocketling2/">作者演示站</a> · <a href="https://github.com/kevintngo/pocketling2">源码</a></sub><br>
+<sub>感谢作者 @kevintngo 的开源分享</sub>
 </td>
 </tr>
 </table>
