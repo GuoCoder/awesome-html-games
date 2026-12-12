@@ -148,6 +148,6 @@ id,name,repo,play_url,author_demo,render,build,delivery,language,stars,category,
 149,HOLLOWCORE,,https://fable52.games/play/hollowcore,https://kevintngo.github.io/hollowcore/,three.js,,作者站点,JavaScript,0,FPS,2026-12-10
 150,Ashgate,kevintngo/ashgate,https://fable52.games/play/ashgate,https://kevintngo.github.io/ashgate/,three.js,,源码仓库,JavaScript,0,RPG,2026-12-11
 151,Black Tide Planet,jjguai166/black-tide-planet,https://fable52.games/play/black-tide-planet,https://jjguai166.github.io/black-tide-planet/game/,Canvas 2D,,源码仓库,JavaScript,0,,2026-12-12
-152,O Tannenbonk,gkapusta/advent-of-slop-09-feline-havoc,https://fable52.games/play/o-tannenbonk,https://gkapusta.github.io/advent-of-slop-09-feline-havoc/,原生 JS,,源码仓库,JavaScript,0,,2026-12-12
-153,Pocketling 2,kevintngo/pocketling2,https://fable52.games/play/pocketling-2,https://kevintngo.github.io/pocketling2/,three.js,,源码仓库,JavaScript,0,,2026-12-12
+152,O Tannenbonk,gkapusta/advent-of-slop-09-feline-havoc,https://fable52.games/play/o-tannenbonk,https://gkapusta.github.io/advent-of-slop-09-feline-havoc/,原生 JS,,源码仓库,JavaScript,0,休闲,2026-12-12
+153,Pocketling 2,kevintngo/pocketling2,https://fable52.games/play/pocketling-2,https://kevintngo.github.io/pocketling2/,three.js,,源码仓库,JavaScript,0,休闲,2026-12-12
 154,Pocketling,kevintngo/pocketling,https://fable52.games/play/pocketling,https://kevintngo.github.io/pocketling/,three.js,,源码仓库,JavaScript,0,休闲,2026-12-12

@@ -20,7 +20,7 @@
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（15）](#fps) · [动作（17）](#action) · [射击（1）](#shooter) · [竞速（13）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（4）](#platform) · [跑酷（4）](#runner) · [RPG（5）](#rpg) · [策略（10）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（11）](#puzzle) · [休闲（10）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（6）](#exploration) · [冒险（1）](#adventure) · [恐怖（2）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（30）](#misc)
+[FPS（15）](#fps) · [动作（17）](#action) · [射击（1）](#shooter) · [竞速（13）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（4）](#platform) · [跑酷（4）](#runner) · [RPG（5）](#rpg) · [策略（10）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（11）](#puzzle) · [休闲（12）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（6）](#exploration) · [冒险（1）](#adventure) · [恐怖（2）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（28）](#misc)
 
 <a id="fps"></a>
 ## FPS（15）
@@ -900,7 +900,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="casual"></a>
-## 休闲（10）
+## 休闲（12）
 
 <table>
 <tr>
@@ -983,15 +983,29 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://fable52.games/play/o-tannenbonk"><img src="screenshots/152.jpg" width="100%" alt="O Tannenbonk"></a><br>
+<b><a href="https://fable52.games/play/o-tannenbonk">O Tannenbonk</a></b><br>
+<sub>类别：休闲 · 技术：原生 JS · 语言：JavaScript · 游玩量：6</sub><br>
+<sub>化身一只猫，攀上文字画成的圣诞树，在六十秒人类回家之前把装饰球全部扫落。浏览器免费即玩，无需下载。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/o-tannenbonk">在线试玩</a> · <a href="https://gkapusta.github.io/advent-of-slop-09-feline-havoc/">作者演示站</a> · <a href="https://github.com/gkapusta/advent-of-slop-09-feline-havoc">源码</a></sub><br>
+<sub>感谢作者 @gkapusta 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/pocketling-2"><img src="screenshots/153.jpg" width="100%" alt="Pocketling 2"></a><br>
+<b><a href="https://fable52.games/play/pocketling-2">Pocketling 2</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript · 游玩量：8</sub><br>
+<sub>把口袋宠物从 1 级养到 20 级，喂食、洗澡、陪它玩耍，再用配色、场景与小挂件装扮它的玩具。浏览器免费即玩，无需下载。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/pocketling-2">在线试玩</a> · <a href="https://kevintngo.github.io/pocketling2/">作者演示站</a> · <a href="https://github.com/kevintngo/pocketling2">源码</a></sub><br>
+<sub>感谢作者 @kevintngo 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://fable52.games/play/pocketling"><img src="screenshots/154.jpg" width="100%" alt="Pocketling"></a><br>
 <b><a href="https://fable52.games/play/pocketling">Pocketling</a></b><br>
 <sub>类别：休闲 · 技术：three.js · 语言：JavaScript · 游玩量：7</sub><br>
-<sub>Hatch a Tumblenub on a keychain toy's tiny screen, then feed it, play ball with it and switch its light off so it sleeps. Free in your browser, no download.</sub><br>
+<sub>在钥匙扣玩具的小屏上孵化一只 Tumblenub，喂食、陪它玩球，再关灯哄它入睡。浏览器免费即玩，无需下载。源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/pocketling">在线试玩</a> · <a href="https://kevintngo.github.io/pocketling/">作者演示站</a> · <a href="https://github.com/kevintngo/pocketling">源码</a></sub><br>
 <sub>感谢作者 @kevintngo 的开源分享</sub>
 </td>
-<td></td>
-<td></td>
 </tr>
 </table>
 
@@ -1333,7 +1347,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="misc"></a>
-## 未分类（30）
+## 未分类（28）
 
 <table>
 <tr>
@@ -1573,26 +1587,12 @@
 <a href="https://fable52.games/play/black-tide-planet"><img src="screenshots/151.jpg" width="100%" alt="Black Tide Planet"></a><br>
 <b><a href="https://fable52.games/play/black-tide-planet">Black Tide Planet</a></b><br>
 <sub>技术：Canvas 2D · 语言：JavaScript · 游玩量：3</sub><br>
-<sub>Hold a tiny planet together as a black tide eats the ground tile by tile: spray silk to slow it, find five ship parts and fly out. Play free, no download.</sub><br>
+<sub>守住一颗被黑潮逐块吞噬的小星球：喷丝减缓侵蚀，找齐五块飞船零件后起飞逃离。浏览器免费即玩，无需下载。源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/black-tide-planet">在线试玩</a> · <a href="https://jjguai166.github.io/black-tide-planet/game/">作者演示站</a> · <a href="https://github.com/jjguai166/black-tide-planet">源码</a></sub><br>
 <sub>感谢作者 @jjguai166 的开源分享</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://fable52.games/play/o-tannenbonk"><img src="screenshots/152.jpg" width="100%" alt="O Tannenbonk"></a><br>
-<b><a href="https://fable52.games/play/o-tannenbonk">O Tannenbonk</a></b><br>
-<sub>技术：原生 JS · 语言：JavaScript · 游玩量：6</sub><br>
-<sub>Be the cat: stretch up a Christmas tree drawn in text and swat the baubles off before the humans get home in sixty seconds. Free in your browser, no download.</sub><br>
-<sub><a href="https://fable52.games/play/o-tannenbonk">在线试玩</a> · <a href="https://gkapusta.github.io/advent-of-slop-09-feline-havoc/">作者演示站</a> · <a href="https://github.com/gkapusta/advent-of-slop-09-feline-havoc">源码</a></sub><br>
-<sub>感谢作者 @gkapusta 的开源分享</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://fable52.games/play/pocketling-2"><img src="screenshots/153.jpg" width="100%" alt="Pocketling 2"></a><br>
-<b><a href="https://fable52.games/play/pocketling-2">Pocketling 2</a></b><br>
-<sub>技术：three.js · 语言：JavaScript · 游玩量：8</sub><br>
-<sub>Raise a pocket monster from level 1 to 20 by feeding, washing and playing with it, and dress its toy with colours, scenes and charms. Play free, no download.</sub><br>
-<sub><a href="https://fable52.games/play/pocketling-2">在线试玩</a> · <a href="https://kevintngo.github.io/pocketling2/">作者演示站</a> · <a href="https://github.com/kevintngo/pocketling2">源码</a></sub><br>
-<sub>感谢作者 @kevintngo 的开源分享</sub>
-</td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
