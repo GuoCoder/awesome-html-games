@@ -4,10 +4,10 @@
 
 ### 多款 AI 编程模型生成、可直接在浏览器打开的网页小游戏合集
 
-[![收录 152](https://img.shields.io/badge/收录-152-6b4eff)](#toc)
+[![收录 155](https://img.shields.io/badge/收录-155-6b4eff)](#toc)
 [![离线归档 26](https://img.shields.io/badge/离线归档-26-2ea44f)]()
-[![附源码 129](https://img.shields.io/badge/附源码-129-ff7a59)]()
-[![快照 2026-12-12](https://img.shields.io/badge/快照-2026--12--12-8b949e)]()
+[![附源码 132](https://img.shields.io/badge/附源码-132-ff7a59)]()
+[![快照 2026-12-13](https://img.shields.io/badge/快照-2026--12--13-8b949e)]()
 
 </div>
 
@@ -15,12 +15,12 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：152 款（本地离线归档 26 款，其余为在线演示或源码链接） · 数据快照：2026-12-12
+**收录**：155 款（本地离线归档 26 款，其余为在线演示或源码链接） · 数据快照：2026-12-13
 
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（15）](#fps) · [动作（17）](#action) · [射击（1）](#shooter) · [竞速（13）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（4）](#platform) · [跑酷（4）](#runner) · [RPG（5）](#rpg) · [策略（10）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（11）](#puzzle) · [休闲（12）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（6）](#exploration) · [冒险（1）](#adventure) · [恐怖（2）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（28）](#misc)
+[FPS（15）](#fps) · [动作（17）](#action) · [射击（1）](#shooter) · [竞速（13）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（4）](#platform) · [跑酷（4）](#runner) · [RPG（5）](#rpg) · [策略（10）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（11）](#puzzle) · [休闲（13）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（6）](#exploration) · [冒险（1）](#adventure) · [恐怖（2）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（30）](#misc)
 
 <a id="fps"></a>
 ## FPS（15）
@@ -900,7 +900,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="casual"></a>
-## 休闲（12）
+## 休闲（13）
 
 <table>
 <tr>
@@ -1006,6 +1006,18 @@
 <sub><a href="https://fable52.games/play/pocketling">在线试玩</a> · <a href="https://kevintngo.github.io/pocketling/">作者演示站</a> · <a href="https://github.com/kevintngo/pocketling">源码</a></sub><br>
 <sub>感谢作者 @kevintngo 的开源分享</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/seven-lives"><img src="screenshots/155.jpg" width="100%" alt="Seven lives"></a><br>
+<b><a href="https://fable52.games/play/seven-lives">Seven lives</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript · 游玩量：3</sub><br>
+<sub>Click a spot and the cat leaps: hold the spin, land on four paws, and knock all 87 things down before seven bad landings. Free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/seven-lives">在线试玩</a> · <a href="https://bkotrys.github.io/advent-of-slop-09-feline-havoc/">作者演示站</a> · <a href="https://github.com/bkotrys/advent-of-slop-09-feline-havoc">源码</a></sub><br>
+<sub>感谢作者 @bkotrys 的开源分享</sub>
+</td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
@@ -1347,7 +1359,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="misc"></a>
-## 未分类（28）
+## 未分类（30）
 
 <table>
 <tr>
@@ -1591,8 +1603,22 @@
 <sub><a href="https://fable52.games/play/black-tide-planet">在线试玩</a> · <a href="https://jjguai166.github.io/black-tide-planet/game/">作者演示站</a> · <a href="https://github.com/jjguai166/black-tide-planet">源码</a></sub><br>
 <sub>感谢作者 @jjguai166 的开源分享</sub>
 </td>
-<td></td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/token-funk"><img src="screenshots/156.jpg" width="100%" alt="Token Funk"></a><br>
+<b><a href="https://fable52.games/play/token-funk">Token Funk</a></b><br>
+<sub>技术：原生 JS · 语言：JavaScript · 游玩量：3</sub><br>
+<sub>Hit four pads as words land on their lanes and a robot choir sings your lyrics: five sections, 112 to 132 BPM, plus a free jam. Play free, no download.</sub><br>
+<sub><a href="https://fable52.games/play/token-funk">在线试玩</a> · <a href="https://jakozaur.github.io/advent-of-slop-10-musical-instrument/">作者演示站</a> · <a href="https://github.com/jakozaur/advent-of-slop-10-musical-instrument">源码</a></sub><br>
+<sub>感谢作者 @jakozaur 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/feline-havoc"><img src="screenshots/157.jpg" width="100%" alt="Feline Havoc"></a><br>
+<b><a href="https://fable52.games/play/feline-havoc">Feline Havoc</a></b><br>
+<sub>技术：three.js · 语言：JavaScript · 游玩量：11</sub><br>
+<sub>Be Sisi the cat on a Christmas tree: claw up the boughs, swat ornaments off for combos and take the star before the humans come home. Play free, no download.</sub><br>
+<sub><a href="https://fable52.games/play/feline-havoc">在线试玩</a> · <a href="https://ogrodmichal.github.io/advent-of-slop-09-feline-havoc/">作者演示站</a> · <a href="https://github.com/OgrodMichal/advent-of-slop-09-feline-havoc">源码</a></sub><br>
+<sub>感谢作者 @OgrodMichal 的开源分享</sub>
+</td>
 </tr>
 </table>
 
