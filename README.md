@@ -20,7 +20,7 @@
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（15）](#fps) · [动作（17）](#action) · [射击（1）](#shooter) · [竞速（13）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（4）](#platform) · [跑酷（4）](#runner) · [RPG（5）](#rpg) · [策略（10）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（11）](#puzzle) · [休闲（13）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（6）](#exploration) · [冒险（1）](#adventure) · [恐怖（2）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（30）](#misc)
+[FPS（15）](#fps) · [动作（17）](#action) · [射击（1）](#shooter) · [竞速（13）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（5）](#platform) · [跑酷（4）](#runner) · [RPG（5）](#rpg) · [策略（10）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（11）](#puzzle) · [休闲（13）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（6）](#exploration) · [冒险（1）](#adventure) · [恐怖（2）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（29）](#misc)
 
 <a id="fps"></a>
 ## FPS（15）
@@ -513,7 +513,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="platform"></a>
-## 平台（4）
+## 平台（5）
 
 <table>
 <tr>
@@ -551,7 +551,14 @@
 <sub><a href="https://fable52.games/play/rolling-rob">在线试玩</a> · <a href="https://advies-ruit.github.io/rolling-rob-fable/high/">作者演示站</a> · <a href="https://github.com/advies-ruit/rolling-rob-fable">源码</a></sub><br>
 <sub>感谢作者 @advies-ruit 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/feline-havoc"><img src="screenshots/157.jpg" width="100%" alt="Feline Havoc"></a><br>
+<b><a href="https://fable52.games/play/feline-havoc">Feline Havoc</a></b><br>
+<sub>类别：平台 · 技术：three.js · 语言：JavaScript · 游玩量：11</sub><br>
+<sub>扮演猫咪 Sisi 攀上圣诞树，沿枝爪攀上去，拍落装饰球攒出连击，赶在人类回家之前摘到顶上的星星。浏览器免费即玩，无需下载。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/feline-havoc">在线试玩</a> · <a href="https://ogrodmichal.github.io/advent-of-slop-09-feline-havoc/">作者演示站</a> · <a href="https://github.com/OgrodMichal/advent-of-slop-09-feline-havoc">源码</a></sub><br>
+<sub>感谢作者 @OgrodMichal 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -1012,7 +1019,7 @@
 <a href="https://fable52.games/play/seven-lives"><img src="screenshots/155.jpg" width="100%" alt="Seven lives"></a><br>
 <b><a href="https://fable52.games/play/seven-lives">Seven lives</a></b><br>
 <sub>类别：休闲 · 技术：three.js · 语言：JavaScript · 游玩量：3</sub><br>
-<sub>Click a spot and the cat leaps: hold the spin, land on four paws, and knock all 87 things down before seven bad landings. Free in your browser, no download.</sub><br>
+<sub>点选落点让猫纵身跃出，稳住旋转、四脚落地，在七次摔落之前撞倒全部 87 样东西。浏览器免费即玩，无需下载。源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/seven-lives">在线试玩</a> · <a href="https://bkotrys.github.io/advent-of-slop-09-feline-havoc/">作者演示站</a> · <a href="https://github.com/bkotrys/advent-of-slop-09-feline-havoc">源码</a></sub><br>
 <sub>感谢作者 @bkotrys 的开源分享</sub>
 </td>
@@ -1359,7 +1366,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="misc"></a>
-## 未分类（30）
+## 未分类（29）
 
 <table>
 <tr>
@@ -1607,18 +1614,11 @@
 <a href="https://fable52.games/play/token-funk"><img src="screenshots/156.jpg" width="100%" alt="Token Funk"></a><br>
 <b><a href="https://fable52.games/play/token-funk">Token Funk</a></b><br>
 <sub>技术：原生 JS · 语言：JavaScript · 游玩量：3</sub><br>
-<sub>Hit four pads as words land on their lanes and a robot choir sings your lyrics: five sections, 112 to 132 BPM, plus a free jam. Play free, no download.</sub><br>
+<sub>跟着落到轨道上的歌词拍响四块打击垫，机器人合唱团为你唱出你的词：五段曲目，112 到 132 BPM，另有自由即兴。浏览器免费即玩，无需下载。源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/token-funk">在线试玩</a> · <a href="https://jakozaur.github.io/advent-of-slop-10-musical-instrument/">作者演示站</a> · <a href="https://github.com/jakozaur/advent-of-slop-10-musical-instrument">源码</a></sub><br>
 <sub>感谢作者 @jakozaur 的开源分享</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://fable52.games/play/feline-havoc"><img src="screenshots/157.jpg" width="100%" alt="Feline Havoc"></a><br>
-<b><a href="https://fable52.games/play/feline-havoc">Feline Havoc</a></b><br>
-<sub>技术：three.js · 语言：JavaScript · 游玩量：11</sub><br>
-<sub>Be Sisi the cat on a Christmas tree: claw up the boughs, swat ornaments off for combos and take the star before the humans come home. Play free, no download.</sub><br>
-<sub><a href="https://fable52.games/play/feline-havoc">在线试玩</a> · <a href="https://ogrodmichal.github.io/advent-of-slop-09-feline-havoc/">作者演示站</a> · <a href="https://github.com/OgrodMichal/advent-of-slop-09-feline-havoc">源码</a></sub><br>
-<sub>感谢作者 @OgrodMichal 的开源分享</sub>
-</td>
+<td></td>
 </tr>
 </table>
 

@@ -153,4 +153,4 @@ id,name,repo,play_url,author_demo,render,build,delivery,language,stars,category,
 154,Pocketling,kevintngo/pocketling,https://fable52.games/play/pocketling,https://kevintngo.github.io/pocketling/,three.js,,源码仓库,JavaScript,0,休闲,2026-12-12
 155,Seven lives,bkotrys/advent-of-slop-09-feline-havoc,https://fable52.games/play/seven-lives,https://bkotrys.github.io/advent-of-slop-09-feline-havoc/,three.js,,源码仓库,JavaScript,0,休闲,2026-12-13
 156,Token Funk,jakozaur/advent-of-slop-10-musical-instrument,https://fable52.games/play/token-funk,https://jakozaur.github.io/advent-of-slop-10-musical-instrument/,原生 JS,,源码仓库,JavaScript,0,,2026-12-13
-157,Feline Havoc,OgrodMichal/advent-of-slop-09-feline-havoc,https://fable52.games/play/feline-havoc,https://ogrodmichal.github.io/advent-of-slop-09-feline-havoc/,three.js,,源码仓库,JavaScript,0,,2026-12-13
+157,Feline Havoc,OgrodMichal/advent-of-slop-09-feline-havoc,https://fable52.games/play/feline-havoc,https://ogrodmichal.github.io/advent-of-slop-09-feline-havoc/,three.js,,源码仓库,JavaScript,0,平台,2026-12-13
