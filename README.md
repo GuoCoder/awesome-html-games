@@ -4,10 +4,10 @@
 
 ### 多款 AI 编程模型生成、可直接在浏览器打开的网页小游戏合集
 
-[![收录 155](https://img.shields.io/badge/收录-155-6b4eff)](#toc)
+[![收录 177](https://img.shields.io/badge/收录-177-6b4eff)](#toc)
 [![离线归档 26](https://img.shields.io/badge/离线归档-26-2ea44f)]()
-[![附源码 132](https://img.shields.io/badge/附源码-132-ff7a59)]()
-[![快照 2026-12-13](https://img.shields.io/badge/快照-2026--12--13-8b949e)]()
+[![附源码 153](https://img.shields.io/badge/附源码-153-ff7a59)]()
+[![快照 2026-12-14](https://img.shields.io/badge/快照-2026--12--14-8b949e)]()
 
 </div>
 
@@ -15,12 +15,12 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：155 款（本地离线归档 26 款，其余为在线演示或源码链接） · 数据快照：2026-12-13
+**收录**：177 款（本地离线归档 26 款，其余为在线演示或源码链接） · 数据快照：2026-12-14
 
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（15）](#fps) · [动作（17）](#action) · [射击（1）](#shooter) · [竞速（13）](#racing) · [驾驶（2）](#driving) · [体育（2）](#sports) · [平台（5）](#platform) · [跑酷（4）](#runner) · [RPG（5）](#rpg) · [策略（10）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（11）](#puzzle) · [休闲（13）](#casual) · [模拟（7）](#simulation) · [开放世界（5）](#open-world) · [探索（6）](#exploration) · [冒险（1）](#adventure) · [恐怖（2）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（29）](#misc)
+[FPS（15）](#fps) · [动作（21）](#action) · [射击（1）](#shooter) · [竞速（16）](#racing) · [驾驶（2）](#driving) · [体育（3）](#sports) · [平台（6）](#platform) · [跑酷（4）](#runner) · [RPG（5）](#rpg) · [策略（11）](#strategy) · [RTS（1）](#rts) · [回合制（1）](#turn-based) · [解谜（17）](#puzzle) · [休闲（14）](#casual) · [模拟（8）](#simulation) · [开放世界（5）](#open-world) · [探索（7）](#exploration) · [冒险（1）](#adventure) · [恐怖（2）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（32）](#misc)
 
 <a id="fps"></a>
 ## FPS（15）
@@ -158,7 +158,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="action"></a>
-## 动作（17）
+## 动作（21）
 
 <table>
 <tr>
@@ -308,7 +308,40 @@
 <sub><a href="https://fable52.games/play/dead-summer">在线试玩</a> · <a href="https://tetriss22.github.io/dead-summer/">作者演示站</a> · <a href="https://github.com/Tetriss22/dead-summer">源码</a></sub><br>
 <sub>感谢作者 @Tetriss22 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/forest-warrior-3d"><img src="screenshots/158.jpg" width="100%" alt="林间血战 · 剑盾怒气"></a><br>
+<b><a href="https://fable52.games/play/forest-warrior-3d">林间血战 · 剑盾怒气</a></b><br>
+<sub>类别：动作 · 技术：three.js · 语言：JavaScript · 游玩量：1</sub><br>
+<sub>Build rage by cutting and parrying, then spend it on three shield skills to break an orc warband and its boss. Free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/forest-warrior-3d">在线试玩</a> · <a href="https://chan-yuu.github.io/forest-warrior-3d-gemini-4-carbon-high/forest_warrior_demo/">作者演示站</a> · <a href="https://github.com/chan-yuu/forest-warrior-3d-gemini-4-carbon-high">源码</a></sub><br>
+<sub>感谢作者 @chan-yuu 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/fruit-blade"><img src="screenshots/160.jpg" width="100%" alt="Fruit Blade"></a><br>
+<b><a href="https://fable52.games/play/fruit-blade">Fruit Blade</a></b><br>
+<sub>类别：动作 · 技术：原生 JS · 语言：JavaScript · 游玩量：19</sub><br>
+<sub>Slice fruit out of the air on a rainy mountain road in Gunma, light six lanterns before dawn and beat a guardian every 217 m. Free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/fruit-blade">在线试玩</a> · <a href="https://asv3nd3r.github.io/fruit-blade/?lang=en">作者演示站</a> · <a href="https://github.com/asv3nd3r/fruit-blade">源码</a></sub><br>
+<sub>感谢作者 @asv3nd3r 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/snowbrawl"><img src="screenshots/174.jpg" width="100%" alt="SNOWBRAWL"></a><br>
+<b><a href="https://fable52.games/play/snowbrawl">SNOWBRAWL</a></b><br>
+<sub>类别：动作 · 技术：原生 JS · 语言：JavaScript · 游玩量：1</sub><br>
+<sub>Ten seconds to throw up a fort of snow walls, decoys, log traps and catapults, then five waves of kids who want you buried. Free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/snowbrawl">在线试玩</a> · <a href="https://snowbrawl.vercel.app/">作者演示站</a> · <a href="https://github.com/tyler-lemke/neon-test-game-2">源码</a></sub><br>
+<sub>感谢作者 @tyler-lemke 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/orc-forest-combat"><img src="screenshots/179.jpg" width="100%" alt="林海斩兽 · 剑盾战魂"></a><br>
+<b><a href="https://fable52.games/play/orc-forest-combat">林海斩兽 · 剑盾战魂</a></b><br>
+<sub>类别：动作 · 技术：three.js · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>The same forest duel from the same prompt, built by Gemini 4 Neon: parry, bank three rage points, break the orc chief. Free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/orc-forest-combat">在线试玩</a> · <a href="https://chan-yuu.github.io/orc-forest-combat-gemini-4-neon-xhigh/">作者演示站</a> · <a href="https://github.com/chan-yuu/orc-forest-combat-gemini-4-neon-xhigh">源码</a></sub><br>
+<sub>感谢作者 @chan-yuu 的开源分享</sub>
+</td>
 </tr>
 </table>
 
@@ -335,7 +368,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="racing"></a>
-## 竞速（13）
+## 竞速（16）
 
 <table>
 <tr>
@@ -451,6 +484,32 @@
 <sub><a href="https://fable52.games/play/horizon-run">在线试玩</a> · <a href="https://oorbitproductivity-oss.github.io/horizon-run/">作者演示站</a> · <a href="https://github.com/oorbitproductivity-oss/horizon-run">源码</a></sub><br>
 <sub>感谢作者 @oorbitproductivity-oss 的开源分享</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/nightshift-carbon"><img src="screenshots/163.jpg" width="100%" alt="NIGHTSHIFT: Survive the Midnight (Gemini 4 Carbon)"></a><br>
+<b><a href="https://fable52.games/play/nightshift-carbon">NIGHTSHIFT: Survive the Midnight (Gemini 4 Carbon)</a></b><br>
+<sub>类别：竞速 · 技术：原生 WebGL · 语言：JavaScript · 游玩量：12</sub><br>
+<sub>Race a rain-soaked midnight expressway, thread traffic for near-miss multipliers, and keep the chassis whole. Free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/nightshift-carbon">在线试玩</a> · <a href="https://eddizege.github.io/nightshift/">作者演示站</a> · <a href="https://github.com/EddizEge/nightshift">源码</a></sub><br>
+<sub>感谢作者 @EddizEge 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/apex-lap-solaris"><img src="screenshots/177.jpg" width="100%" alt="Apex Lap: Solaris Circuit"></a><br>
+<b><a href="https://fable52.games/play/apex-lap-solaris">Apex Lap: Solaris Circuit</a></b><br>
+<sub>类别：竞速 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>Drive the Vespera GT-7 round a twelve-point circuit against the clock, with a ghost lap and a deterministic autopilot. Free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/apex-lap-solaris">在线试玩</a> · <a href="https://ololo-dev.github.io/apex-lap-gemini-4-neon-blender/">作者演示站</a> · <a href="https://github.com/ololo-dev/apex-lap-gemini-4-neon-blender">源码</a></sub><br>
+<sub>感谢作者 @ololo-dev 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/apex-lap-carbon"><img src="screenshots/178.jpg" width="100%" alt="Apex Lap: Carbon Edition"></a><br>
+<b><a href="https://fable52.games/play/apex-lap-carbon">Apex Lap: Carbon Edition</a></b><br>
+<sub>类别：竞速 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>Take the Helion RS-7 round the twelve-turn Sundial Autodrome, burn nitro for three seconds, and chase your own ghost. Free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/apex-lap-carbon">在线试玩</a> · <a href="https://ololo-dev.github.io/apex-lap-gemini-4-carbon-blender/">作者演示站</a> · <a href="https://github.com/ololo-dev/apex-lap-gemini-4-carbon-blender">源码</a></sub><br>
+<sub>感谢作者 @ololo-dev 的开源分享</sub>
+</td>
 <td></td>
 <td></td>
 </tr>
@@ -486,7 +545,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="sports"></a>
-## 体育（2）
+## 体育（3）
 
 <table>
 <tr>
@@ -506,14 +565,21 @@
 <sub><a href="games/23/">离线归档</a> · <a href="https://fable52.games/play/shuttle-strike">在线试玩</a> · <a href="https://fedifianto.github.io/shuttlestrike/">作者演示站</a> · <a href="https://github.com/fedifianto/shuttlestrike">源码</a></sub><br>
 <sub>感谢作者 @fedifianto 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/hyper-ping-pong"><img src="screenshots/164.jpg" width="100%" alt="HYPER PI"></a><br>
+<b><a href="https://fable52.games/play/hyper-ping-pong">HYPER PI</a></b><br>
+<sub>类别：体育 · 技术：原生 JS · 语言：JavaScript · 游玩量：7</sub><br>
+<sub>Flick the paddle to smash and spin the ball, four AI tiers from CLUB to HYPER, best of five to eleven. Free in your browser, no download. Works on phones too.</sub><br>
+<sub><a href="https://fable52.games/play/hyper-ping-pong">在线试玩</a> · <a href="https://danjitosaka.github.io/hyper-ping-pong/">作者演示站</a> · <a href="https://github.com/danjitosaka/hyper-ping-pong">源码</a></sub><br>
+<sub>感谢作者 @danjitosaka 的开源分享</sub>
+</td>
 </tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="platform"></a>
-## 平台（5）
+## 平台（6）
 
 <table>
 <tr>
@@ -559,7 +625,14 @@
 <sub><a href="https://fable52.games/play/feline-havoc">在线试玩</a> · <a href="https://ogrodmichal.github.io/advent-of-slop-09-feline-havoc/">作者演示站</a> · <a href="https://github.com/OgrodMichal/advent-of-slop-09-feline-havoc">源码</a></sub><br>
 <sub>感谢作者 @OgrodMichal 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/your-mug"><img src="screenshots/170.jpg" width="100%" alt="Your Mug Is Now a Game"></a><br>
+<b><a href="https://fable52.games/play/your-mug">Your Mug Is Now a Game</a></b><br>
+<sub>类别：平台 · 技术：原生 JS · 语言：JavaScript · 游玩量：1</sub><br>
+<sub>A coffee mug runs a platformer that repaints itself mid-jump: ballpoint, delft, comic halftone, stitched felt. Free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/your-mug">在线试玩</a> · <a href="https://artem-kaseka.github.io/nbt-style-swap/">作者演示站</a> · <a href="https://github.com/artem-kaseka/nbt-style-swap">源码</a></sub><br>
+<sub>感谢作者 @artem-kaseka 的开源分享</sub>
+</td>
 </tr>
 </table>
 
@@ -664,7 +737,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="strategy"></a>
-## 策略（10）
+## 策略（11）
 
 <table>
 <tr>
@@ -754,7 +827,14 @@
 <sub><a href="https://fable52.games/play/last-lantern">在线试玩</a> · <a href="https://kevintngo.github.io/last-lantern/">作者演示站</a></sub><br>
 <sub>感谢作者 Kevin Ngo 的分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/hex-connection"><img src="screenshots/171.jpg" width="100%" alt="Hex // Piet Hein – John Nash, 1942"></a><br>
+<b><a href="https://fable52.games/play/hex-connection">Hex // Piet Hein – John Nash, 1942</a></b><br>
+<sub>类别：策略 · 技术：原生 JS · 语言：JavaScript · 游玩量：1</sub><br>
+<sub>Nine by nine, crimson against indigo: link your two sides before the other player links theirs. Free in your browser, no download. Works on phones too.</sub><br>
+<sub><a href="https://fable52.games/play/hex-connection">在线试玩</a> · <a href="https://miaai-lab.github.io/Gemini-4-Neon-100-HTML-Files/066-hex-connection-strategy.html">作者演示站</a> · <a href="https://github.com/MiaAI-Lab/Gemini-4-Neon-100-HTML-Files">源码</a></sub><br>
+<sub>感谢作者 @MiaAI-Lab 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -802,7 +882,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="puzzle"></a>
-## 解谜（11）
+## 解谜（17）
 
 <table>
 <tr>
@@ -900,6 +980,58 @@
 <sub><a href="https://fable52.games/play/ge-mig-sill">在线试玩</a> · <a href="https://gkapusta.github.io/advent-of-slop-08-learning-languages/">作者演示站</a> · <a href="https://github.com/gkapusta/advent-of-slop-08-learning-languages">源码</a></sub><br>
 <sub>感谢作者 @gkapusta 的开源分享</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/websweeper"><img src="screenshots/159.jpg" width="100%" alt="WebSweeper"></a><br>
+<b><a href="https://fable52.games/play/websweeper">WebSweeper</a></b><br>
+<sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript · 游玩量：9</sub><br>
+<sub>Open tiles while the solver shows the exact chance of a mine on each one, and take the squares it proves safe. Free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/websweeper">在线试玩</a> · <a href="https://mrybok.github.io/SlopSweeper/">作者演示站</a> · <a href="https://github.com/mrybok/SlopSweeper">源码</a></sub><br>
+<sub>感谢作者 @mrybok 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/vitreum"><img src="screenshots/162.jpg" width="100%" alt="VITREUM"></a><br>
+<b><a href="https://fable52.games/play/vitreum">VITREUM</a></b><br>
+<sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript · 游玩量：11</sub><br>
+<sub>Cut a shard out of a living stained-glass world, turn it 90° so its water and fire pour where you want, then weld it back in gold. Play free, no download.</sub><br>
+<sub><a href="https://fable52.games/play/vitreum">在线试玩</a> · <a href="https://rainxinss.github.io/vitreum/">作者演示站</a> · <a href="https://github.com/Rainxinss/vitreum">源码</a></sub><br>
+<sub>感谢作者 @Rainxinss 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/modernist-mosaic"><img src="screenshots/167.jpg" width="100%" alt="Atelier 15 // Modernist Sliding Mosaic"></a><br>
+<b><a href="https://fable52.games/play/modernist-mosaic">Atelier 15 // Modernist Sliding Mosaic</a></b><br>
+<sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript · 游玩量：1</sub><br>
+<sub>Slide fifteen tiles back into a Bauhaus print, with the finished picture one button away and a hint that always knows the next move. Play free, no download.</sub><br>
+<sub><a href="https://fable52.games/play/modernist-mosaic">在线试玩</a> · <a href="https://miaai-lab.github.io/Gemini-4-Neon-100-HTML-Files/094-modernist-sliding-tile-puzzle.html">作者演示站</a> · <a href="https://github.com/MiaAI-Lab/Gemini-4-Neon-100-HTML-Files">源码</a></sub><br>
+<sub>感谢作者 @MiaAI-Lab 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/gravity-slingshot"><img src="screenshots/169.jpg" width="100%" alt="Voyager Slingshot"></a><br>
+<b><a href="https://fable52.games/play/gravity-slingshot">Voyager Slingshot</a></b><br>
+<sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript · 游玩量：1</sub><br>
+<sub>Drag back from the probe, let go, and trust a star's gravity to bend the shot onto the relay. Play Voyager Slingshot free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/gravity-slingshot">在线试玩</a> · <a href="https://miaai-lab.github.io/Gemini-4-Neon-100-HTML-Files/031-gravity-slingshot-puzzle.html">作者演示站</a> · <a href="https://github.com/MiaAI-Lab/Gemini-4-Neon-100-HTML-Files">源码</a></sub><br>
+<sub>感谢作者 @MiaAI-Lab 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/nonogram-atelier"><img src="screenshots/172.jpg" width="100%" alt="Nonogram Atelier"></a><br>
+<b><a href="https://fable52.games/play/nonogram-atelier">Nonogram Atelier</a></b><br>
+<sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript · 游玩量：1</sub><br>
+<sub>Ink six 10×10 woodcut nonograms by their clues, mark the gaps, and stamp the print when every row is satisfied. Free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/nonogram-atelier">在线试玩</a> · <a href="https://miaai-lab.github.io/Gemini-4-Neon-100-HTML-Files/048-nonogram-woodcut-atelier.html">作者演示站</a> · <a href="https://github.com/MiaAI-Lab/Gemini-4-Neon-100-HTML-Files">源码</a></sub><br>
+<sub>感谢作者 @MiaAI-Lab 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/deep-court"><img src="screenshots/173.jpg" width="100%" alt="Deep Court: Philosophers Fighting"></a><br>
+<b><a href="https://fable52.games/play/deep-court">Deep Court: Philosophers Fighting</a></b><br>
+<sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript · 游玩量：1</sub><br>
+<sub>Eight philosophers have discovered inspirational quotes. Pick one and out-argue three of them, or get out-deeped. Free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/deep-court">在线试玩</a> · <a href="https://ogrodmichal.github.io/advent-of-slop-12-philosophers-fighting/">作者演示站</a> · <a href="https://github.com/OgrodMichal/advent-of-slop-12-philosophers-fighting">源码</a></sub><br>
+<sub>感谢作者 @OgrodMichal 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -907,7 +1039,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="casual"></a>
-## 休闲（13）
+## 休闲（14）
 
 <table>
 <tr>
@@ -1023,7 +1155,14 @@
 <sub><a href="https://fable52.games/play/seven-lives">在线试玩</a> · <a href="https://bkotrys.github.io/advent-of-slop-09-feline-havoc/">作者演示站</a> · <a href="https://github.com/bkotrys/advent-of-slop-09-feline-havoc">源码</a></sub><br>
 <sub>感谢作者 @bkotrys 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/star-cat-skatepark"><img src="screenshots/176.jpg" width="100%" alt="Star-Cat Skatepark"></a><br>
+<b><a href="https://fable52.games/play/star-cat-skatepark">Star-Cat Skatepark</a></b><br>
+<sub>类别：休闲 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>Skate a cel-shaded rooftop park, grind the rails, and collect all eighteen golden stars along the best lines. Free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/star-cat-skatepark">在线试玩</a> · <a href="https://fanhhh1103.github.io/star-cat-skatepark/">作者演示站</a></sub><br>
+<sub>感谢作者 fanhhh1103 的分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -1031,7 +1170,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="simulation"></a>
-## 模拟（7）
+## 模拟（8）
 
 <table>
 <tr>
@@ -1094,7 +1233,14 @@
 <sub><a href="https://fable52.games/play/grand-tel-aviv-6">在线试玩</a> · <a href="https://grand-tel-aviv-6.web.app">作者演示站</a> · <a href="https://github.com/LorelDev/grand-tel-aviv-6">源码</a></sub><br>
 <sub>感谢作者 @LorelDev 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/storm-run"><img src="screenshots/161.jpg" width="100%" alt="Storm Run"></a><br>
+<b><a href="https://fable52.games/play/storm-run">Storm Run</a></b><br>
+<sub>类别：模拟 · 技术：原生 JS · 语言：JavaScript · 游玩量：24</sub><br>
+<sub>Steer a wooden fishing boat through a night squall, keep the lighthouse on your right, and slide between the harbour lights. Free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/storm-run">在线试玩</a> · <a href="https://starknightt.github.io/storm-run/">作者演示站</a> · <a href="https://github.com/StarKnightt/storm-run">源码</a></sub><br>
+<sub>感谢作者 @StarKnightt 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -1152,7 +1298,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="exploration"></a>
-## 探索（6）
+## 探索（7）
 
 <table>
 <tr>
@@ -1206,6 +1352,18 @@
 <sub><a href="https://fable52.games/play/emberwick">在线试玩</a> · <a href="https://xikhar.github.io/emberwick-demo/">作者演示站</a> · <a href="https://github.com/xikhar/emberwick-demo">源码</a></sub><br>
 <sub>感谢作者 @xikhar 的开源分享</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/mind-the-gap"><img src="screenshots/168.jpg" width="100%" alt="Mind the Gap"></a><br>
+<b><a href="https://fable52.games/play/mind-the-gap">Mind the Gap</a></b><br>
+<sub>类别：探索 · 技术：原生 JS · 语言：JavaScript · 游玩量：1</sub><br>
+<sub>Three true interchanges stand between you and the street, and every wrong arch is spelt almost right. Play Mind the Gap free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/mind-the-gap">在线试玩</a> · <a href="https://waitlens.github.io/mind-the-gap-gemini/">作者演示站</a> · <a href="https://github.com/waitlens/mind-the-gap-gemini">源码</a></sub><br>
+<sub>感谢作者 @waitlens 的开源分享</sub>
+</td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
@@ -1366,7 +1524,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="misc"></a>
-## 未分类（29）
+## 未分类（32）
 
 <table>
 <tr>
@@ -1617,6 +1775,32 @@
 <sub>跟着落到轨道上的歌词拍响四块打击垫，机器人合唱团为你唱出你的词：五段曲目，112 到 132 BPM，另有自由即兴。浏览器免费即玩，无需下载。源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/token-funk">在线试玩</a> · <a href="https://jakozaur.github.io/advent-of-slop-10-musical-instrument/">作者演示站</a> · <a href="https://github.com/jakozaur/advent-of-slop-10-musical-instrument">源码</a></sub><br>
 <sub>感谢作者 @jakozaur 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/chamonix-freeride"><img src="screenshots/165.jpg" width="100%" alt="Chamonix // Mont Blanc Freeride"></a><br>
+<b><a href="https://fable52.games/play/chamonix-freeride">Chamonix // Mont Blanc Freeride</a></b><br>
+<sub>技术：原生 WebGL · 语言：JavaScript · 游玩量：3</sub><br>
+<sub>Drop into the Vallée Blanche on skis: carve the powder, launch the wind lips, and try not to be standing on a slab when it lets go. Play free, no download.</sub><br>
+<sub><a href="https://fable52.games/play/chamonix-freeride">在线试玩</a> · <a href="https://techkwon.github.io/neon-webgl-rematch/runs/ski/neon/">作者演示站</a> · <a href="https://github.com/techkwon/neon-webgl-rematch">源码</a></sub><br>
+<sub>感谢作者 @techkwon 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/neondelve"><img src="screenshots/166.jpg" width="100%" alt="NEONDELVE"></a><br>
+<b><a href="https://fable52.games/play/neondelve">NEONDELVE</a></b><br>
+<sub>技术：原生 JS · 语言：JavaScript · 游玩量：2</sub><br>
+<sub>Dig a glowing ASCII world from the canopy down to the Aether veins, and keep the beacon lit before the dark comes out. Free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/neondelve">在线试玩</a> · <a href="https://hatedeb19-sudo.github.io/neondelve/">作者演示站</a> · <a href="https://github.com/hatedeb19-sudo/neondelve">源码</a></sub><br>
+<sub>感谢作者 @hatedeb19-sudo 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/ghostwire"><img src="screenshots/175.jpg" width="100%" alt="GHOSTWIRE // PROTOCOL"></a><br>
+<b><a href="https://fable52.games/play/ghostwire">GHOSTWIRE // PROTOCOL</a></b><br>
+<sub>技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>Run a corporate-espionage campaign on a hex-PCB map: breach nodes, keep SIEM heat down, and jack out before the trace lands. Free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/ghostwire">在线试玩</a> · <a href="https://blackfish-defended.com/play/ghostwire/">作者演示站</a> · <a href="https://github.com/darkfibr/ghostwire-protocol">源码</a></sub><br>
+<sub>感谢作者 @darkfibr 的开源分享</sub>
 </td>
 <td></td>
 </tr>
