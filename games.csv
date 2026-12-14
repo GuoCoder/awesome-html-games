@@ -156,22 +156,22 @@ id,name,repo,play_url,author_demo,render,build,delivery,language,stars,category,
 157,Feline Havoc,OgrodMichal/advent-of-slop-09-feline-havoc,https://fable52.games/play/feline-havoc,https://ogrodmichal.github.io/advent-of-slop-09-feline-havoc/,three.js,,源码仓库,JavaScript,0,平台,2026-12-13
 158,林间血战 · 剑盾怒气,chan-yuu/forest-warrior-3d-gemini-4-carbon-high,https://fable52.games/play/forest-warrior-3d,https://chan-yuu.github.io/forest-warrior-3d-gemini-4-carbon-high/forest_warrior_demo/,three.js,,源码仓库,JavaScript,0,动作,2026-12-14
 159,WebSweeper,mrybok/SlopSweeper,https://fable52.games/play/websweeper,https://mrybok.github.io/SlopSweeper/,原生 JS,,源码仓库,JavaScript,0,解谜,2026-12-14
-160,Fruit Blade,asv3nd3r/fruit-blade,https://fable52.games/play/fruit-blade,https://asv3nd3r.github.io/fruit-blade/?lang=en,原生 JS,,源码仓库,JavaScript,0,动作,2026-12-14
+160,Fruit Blade,asv3nd3r/fruit-blade,https://fable52.games/play/fruit-blade,https://asv3nd3r.github.io/fruit-blade/?lang=en,原生 JS,,源码仓库,JavaScript,0,休闲,2026-12-14
 161,Storm Run,StarKnightt/storm-run,https://fable52.games/play/storm-run,https://starknightt.github.io/storm-run/,原生 JS,,源码仓库,JavaScript,0,模拟,2026-12-14
 162,VITREUM,Rainxinss/vitreum,https://fable52.games/play/vitreum,https://rainxinss.github.io/vitreum/,原生 JS,,源码仓库,JavaScript,0,解谜,2026-12-14
 163,NIGHTSHIFT: Survive the Midnight (Gemini 4 Carbon),EddizEge/nightshift,https://fable52.games/play/nightshift-carbon,https://eddizege.github.io/nightshift/,原生 WebGL,,源码仓库,JavaScript,0,竞速,2026-12-14
 164,HYPER PI,danjitosaka/hyper-ping-pong,https://fable52.games/play/hyper-ping-pong,https://danjitosaka.github.io/hyper-ping-pong/,原生 JS,,源码仓库,JavaScript,0,体育,2026-12-14
-165,Chamonix // Mont Blanc Freeride,techkwon/neon-webgl-rematch,https://fable52.games/play/chamonix-freeride,https://techkwon.github.io/neon-webgl-rematch/runs/ski/neon/,原生 WebGL,,源码仓库,JavaScript,0,,2026-12-14
-166,NEONDELVE,hatedeb19-sudo/neondelve,https://fable52.games/play/neondelve,https://hatedeb19-sudo.github.io/neondelve/,原生 JS,,源码仓库,JavaScript,0,,2026-12-14
+165,Chamonix // Mont Blanc Freeride,techkwon/neon-webgl-rematch,https://fable52.games/play/chamonix-freeride,https://techkwon.github.io/neon-webgl-rematch/runs/ski/neon/,原生 WebGL,,源码仓库,JavaScript,0,体育,2026-12-14
+166,NEONDELVE,hatedeb19-sudo/neondelve,https://fable52.games/play/neondelve,https://hatedeb19-sudo.github.io/neondelve/,原生 JS,,源码仓库,JavaScript,0,探索,2026-12-14
 167,Atelier 15 // Modernist Sliding Mosaic,MiaAI-Lab/Gemini-4-Neon-100-HTML-Files,https://fable52.games/play/modernist-mosaic,https://miaai-lab.github.io/Gemini-4-Neon-100-HTML-Files/094-modernist-sliding-tile-puzzle.html,原生 JS,,源码仓库,JavaScript,0,解谜,2026-12-14
 168,Mind the Gap,waitlens/mind-the-gap-gemini,https://fable52.games/play/mind-the-gap,https://waitlens.github.io/mind-the-gap-gemini/,原生 JS,,源码仓库,JavaScript,0,探索,2026-12-14
 169,Voyager Slingshot,MiaAI-Lab/Gemini-4-Neon-100-HTML-Files,https://fable52.games/play/gravity-slingshot,https://miaai-lab.github.io/Gemini-4-Neon-100-HTML-Files/031-gravity-slingshot-puzzle.html,原生 JS,,源码仓库,JavaScript,0,解谜,2026-12-14
 170,Your Mug Is Now a Game,artem-kaseka/nbt-style-swap,https://fable52.games/play/your-mug,https://artem-kaseka.github.io/nbt-style-swap/,原生 JS,,源码仓库,JavaScript,0,平台,2026-12-14
 171,"Hex // Piet Hein – John Nash, 1942",MiaAI-Lab/Gemini-4-Neon-100-HTML-Files,https://fable52.games/play/hex-connection,https://miaai-lab.github.io/Gemini-4-Neon-100-HTML-Files/066-hex-connection-strategy.html,原生 JS,,源码仓库,JavaScript,0,策略,2026-12-14
 172,Nonogram Atelier,MiaAI-Lab/Gemini-4-Neon-100-HTML-Files,https://fable52.games/play/nonogram-atelier,https://miaai-lab.github.io/Gemini-4-Neon-100-HTML-Files/048-nonogram-woodcut-atelier.html,原生 JS,,源码仓库,JavaScript,0,解谜,2026-12-14
-173,Deep Court: Philosophers Fighting,OgrodMichal/advent-of-slop-12-philosophers-fighting,https://fable52.games/play/deep-court,https://ogrodmichal.github.io/advent-of-slop-12-philosophers-fighting/,原生 JS,,源码仓库,JavaScript,0,解谜,2026-12-14
+173,Deep Court: Philosophers Fighting,OgrodMichal/advent-of-slop-12-philosophers-fighting,https://fable52.games/play/deep-court,https://ogrodmichal.github.io/advent-of-slop-12-philosophers-fighting/,原生 JS,,源码仓库,JavaScript,0,回合制,2026-12-14
 174,SNOWBRAWL,tyler-lemke/neon-test-game-2,https://fable52.games/play/snowbrawl,https://snowbrawl.vercel.app/,原生 JS,,源码仓库,JavaScript,0,动作,2026-12-14
-175,GHOSTWIRE // PROTOCOL,darkfibr/ghostwire-protocol,https://fable52.games/play/ghostwire,https://blackfish-defended.com/play/ghostwire/,原生 JS,,源码仓库,JavaScript,0,,2026-12-14
+175,GHOSTWIRE // PROTOCOL,darkfibr/ghostwire-protocol,https://fable52.games/play/ghostwire,https://blackfish-defended.com/play/ghostwire/,原生 JS,,源码仓库,JavaScript,0,策略,2026-12-14
 176,Star-Cat Skatepark,,https://fable52.games/play/star-cat-skatepark,https://fanhhh1103.github.io/star-cat-skatepark/,原生 JS,,作者站点,JavaScript,0,休闲,2026-12-14
 177,Apex Lap: Solaris Circuit,ololo-dev/apex-lap-gemini-4-neon-blender,https://fable52.games/play/apex-lap-solaris,https://ololo-dev.github.io/apex-lap-gemini-4-neon-blender/,原生 JS,,源码仓库,JavaScript,0,竞速,2026-12-14
 178,Apex Lap: Carbon Edition,ololo-dev/apex-lap-gemini-4-carbon-blender,https://fable52.games/play/apex-lap-carbon,https://ololo-dev.github.io/apex-lap-gemini-4-carbon-blender/,原生 JS,,源码仓库,JavaScript,0,竞速,2026-12-14
