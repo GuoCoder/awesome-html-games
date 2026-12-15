@@ -20,7 +20,7 @@
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（17）](#fps) · [动作（20）](#action) · [射击（1）](#shooter) · [竞速（17）](#racing) · [驾驶（2）](#driving) · [体育（4）](#sports) · [平台（7）](#platform) · [跑酷（4）](#runner) · [RPG（5）](#rpg) · [策略（13）](#strategy) · [RTS（1）](#rts) · [回合制（2）](#turn-based) · [解谜（25）](#puzzle) · [休闲（17）](#casual) · [模拟（8）](#simulation) · [开放世界（5）](#open-world) · [探索（10）](#exploration) · [冒险（1）](#adventure) · [恐怖（2）](#horror) · [仙侠（1）](#xianxia) · [MOBA（1）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（34）](#misc)
+[FPS（17）](#fps) · [动作（21）](#action) · [射击（1）](#shooter) · [竞速（17）](#racing) · [驾驶（2）](#driving) · [体育（4）](#sports) · [平台（7）](#platform) · [跑酷（4）](#runner) · [RPG（5）](#rpg) · [策略（12）](#strategy) · [RTS（1）](#rts) · [回合制（2）](#turn-based) · [解谜（25）](#puzzle) · [休闲（17）](#casual) · [模拟（8）](#simulation) · [开放世界（5）](#open-world) · [探索（11）](#exploration) · [冒险（1）](#adventure) · [恐怖（3）](#horror) · [仙侠（1）](#xianxia) · [MOBA（2）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（1）](#io-snake) · [未分类（31）](#misc)
 
 <a id="fps"></a>
 ## FPS（17）
@@ -158,7 +158,7 @@
 <a href="https://fable52.games/play/breakwater"><img src="screenshots/184.jpg" width="100%" alt="BREAKWATER"></a><br>
 <b><a href="https://fable52.games/play/breakwater">BREAKWATER</a></b><br>
 <sub>类别：FPS · 技术：原生 JS · 语言：JavaScript · 游玩量：3</sub><br>
-<sub>Hold a stormbound North Atlantic relay station against drone squadrons with a pulse rifle, and time every dodge to the amber ring. Play free, no download.</sub><br>
+<sub>持脉冲步枪守住风暴中的北大西洋中继站，抵御无人机中队，每次闪避都卡准琥珀环的节奏。浏览器免费即玩，无需下载。源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/breakwater">在线试玩</a> · <a href="https://rezait00.github.io/breakwater/">作者演示站</a> · <a href="https://github.com/RezAIT00/breakwater">源码</a></sub><br>
 <sub>感谢作者 @RezAIT00 的开源分享</sub>
 </td>
@@ -166,7 +166,7 @@
 <a href="https://fable52.games/play/monsoon-2099-chowkit"><img src="screenshots/185.jpg" width="100%" alt="Monsoon 2099: Chow Kit"></a><br>
 <b><a href="https://fable52.games/play/monsoon-2099-chowkit">Monsoon 2099: Chow Kit</a></b><br>
 <sub>类别：FPS · 技术：three.js · 语言：JavaScript · 游玩量：3</sub><br>
-<sub>Hold a flooded Chow Kit street against waves of hantu, drag survivors out of the storm and dodge a wind-up into a lightning strike. Play free, no download.</sub><br>
+<sub>在淹水的秋杰街道抵挡一波波 hantu，把幸存者从风暴中拖出，闪避蓄力袭来的雷击。浏览器免费即玩，无需下载。源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/monsoon-2099-chowkit">在线试玩</a> · <a href="https://monsoon-2099-chowkit.vercel.app/">作者演示站</a> · <a href="https://github.com/dylanler/monsoon-2099-chowkit">源码</a></sub><br>
 <sub>感谢作者 @dylanler 的开源分享</sub>
 </td>
@@ -177,7 +177,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="action"></a>
-## 动作（20）
+## 动作（21）
 
 <table>
 <tr>
@@ -353,7 +353,14 @@
 <sub><a href="https://fable52.games/play/orc-forest-combat">在线试玩</a> · <a href="https://chan-yuu.github.io/orc-forest-combat-gemini-4-neon-xhigh/">作者演示站</a> · <a href="https://github.com/chan-yuu/orc-forest-combat-gemini-4-neon-xhigh">源码</a></sub><br>
 <sub>感谢作者 @chan-yuu 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/pusula-arena-qh8axg"><img src="screenshots/200.jpg" width="100%" alt="Pusula Arena"></a><br>
+<b><a href="https://fable52.games/play/pusula-arena-qh8axg">Pusula Arena</a></b><br>
+<sub>类别：动作 · 技术：three.js · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>十五位海盗船长选其一，守住港口六波斗殴者，或与朋友共用一块键盘对决。浏览器免费即玩，无需下载。</sub><br>
+<sub><a href="https://fable52.games/play/pusula-arena-qh8axg">在线试玩</a> · <a href="https://cxkki.github.io/pusula-arena/">作者演示站</a></sub><br>
+<sub>感谢作者 cxkki 的分享</sub>
+</td>
 </tr>
 </table>
 
@@ -526,7 +533,7 @@
 <a href="https://fable52.games/play/myvi-vice-kl"><img src="screenshots/186.jpg" width="100%" alt="Myvi Vice: KL Midnight"></a><br>
 <b><a href="https://fable52.games/play/myvi-vice-kl">Myvi Vice: KL Midnight</a></b><br>
 <sub>类别：竞速 · 技术：three.js · 语言：JavaScript · 游玩量：2</sub><br>
-<sub>Drift a Perodua Myvi through midnight Kuala Lumpur, launch off ramps to roll through floating rings and deliver roti against the clock. Play free, no download.</sub><br>
+<sub>驾 Perodua Myvi 在午夜吉隆坡漂移，冲上台架翻滚穿过悬浮圆环，赶在时钟耗尽前送出 roti 面包。浏览器免费即玩，无需下载。源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/myvi-vice-kl">在线试玩</a> · <a href="https://myvi-vice-kl.vercel.app/">作者演示站</a> · <a href="https://github.com/dylanler/myvi-vice-kl">源码</a></sub><br>
 <sub>感谢作者 @dylanler 的开源分享</sub>
 </td>
@@ -670,7 +677,7 @@
 <a href="https://fable52.games/play/pips-great-escape-6ere2x"><img src="screenshots/190.jpg" width="100%" alt="Pip’s Great Escape"></a><br>
 <b><a href="https://fable52.games/play/pips-great-escape-6ere2x">Pip’s Great Escape</a></b><br>
 <sub>类别：平台 · 技术：原生 JS · 语言：JavaScript · 游玩量：1</sub><br>
-<sub>Cross floating islands, ride moving platforms and bring the Sun, Moon and Star relics through the gate. Free in your browser, no download. Works on phones too.</sub><br>
+<sub>穿过浮空岛、搭乘移动平台，把日、月、星三件遗物带过门去。浏览器免费即玩，无需下载，手机亦可游玩。</sub><br>
 <sub><a href="https://fable52.games/play/pips-great-escape-6ere2x">在线试玩</a> · <a href="https://www.playskillslab.com/games/pips-great-escape/">作者演示站</a></sub><br>
 <sub>感谢作者 Play Skills Lab 的分享</sub>
 </td>
@@ -780,7 +787,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="strategy"></a>
-## 策略（13）
+## 策略（12）
 
 <table>
 <tr>
@@ -886,18 +893,6 @@
 <sub><a href="https://fable52.games/play/ghostwire">在线试玩</a> · <a href="https://blackfish-defended.com/play/ghostwire/">作者演示站</a> · <a href="https://github.com/darkfibr/ghostwire-protocol">源码</a></sub><br>
 <sub>感谢作者 @darkfibr 的开源分享</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://fable52.games/play/splitpushio-pjxh2g"><img src="screenshots/195.jpg" width="100%" alt="Splitpush.io"></a><br>
-<b><a href="https://fable52.games/play/splitpushio-pjxh2g">Splitpush.io</a></b><br>
-<sub>类别：策略 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Evolve a shape in a free 2v2 browser MOBA: hold your lane, take all four towers, then break the enemy core. Play Splitpush.io free in your browser, no download.</sub><br>
-<sub><a href="https://fable52.games/play/splitpushio-pjxh2g">在线试玩</a> · <a href="https://splitpush.io/?utm_source=aiarcade\u0026utm_medium=directory\u0026utm_campaign=launch">作者演示站</a></sub><br>
-<sub>感谢作者 @splitpushio 的分享</sub>
-</td>
-<td></td>
-<td></td>
 </tr>
 </table>
 
@@ -1097,7 +1092,7 @@
 <a href="https://fable52.games/play/bumper-bloom-ceyrk2"><img src="screenshots/180.jpg" width="100%" alt="Bumper Bloom"></a><br>
 <b><a href="https://fable52.games/play/bumper-bloom-ceyrk2">Bumper Bloom</a></b><br>
 <sub>类别：解谜 · 技术：原生 JS · 语言：HTML · 体量：16 KB · 游玩量：0</sub><br>
-<sub>Draw one curved bumper, drop the ball on it and bounce it into a flower ring that only takes it at the right size. Free in your browser, no download.</sub><br>
+<sub>画一条弧形挡板，把球落在上面弹进花环——只有尺寸合适才收。浏览器免费即玩，无需下载。</sub><br>
 <sub><a href="games/180/">离线归档</a> · <a href="https://fable52.games/play/bumper-bloom-ceyrk2">在线试玩</a></sub><br>
 <sub>感谢作者 Mint Tree Studio 的分享</sub>
 </td>
@@ -1105,7 +1100,7 @@
 <a href="https://fable52.games/play/teeter-toads-cdozcb"><img src="screenshots/181.jpg" width="100%" alt="Teeter Toads"></a><br>
 <b><a href="https://fable52.games/play/teeter-toads-cdozcb">Teeter Toads</a></b><br>
 <sub>类别：解谜 · 技术：原生 JS · 语言：HTML · 体量：22 KB · 游玩量：0</sub><br>
-<sub>Drop toads left or right on a hanging log and keep the two sides within four points until the stage is full. Free in your browser, no download.</sub><br>
+<sub>把蟾蜍左右放到悬挂圆木上，让两侧分差保持在四分以内，直到舞台被填满。浏览器免费即玩，无需下载。</sub><br>
 <sub><a href="games/181/">离线归档</a> · <a href="https://fable52.games/play/teeter-toads-cdozcb">在线试玩</a></sub><br>
 <sub>感谢作者 Mint Tree Studio 的分享</sub>
 </td>
@@ -1115,7 +1110,7 @@
 <a href="https://fable52.games/play/magnet-docks-0c3ayy"><img src="screenshots/182.jpg" width="100%" alt="Magnet Docks"></a><br>
 <b><a href="https://fable52.games/play/magnet-docks-0c3ayy">Magnet Docks</a></b><br>
 <sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Pulse a magnetic tug between three rail lanes and dock every loose crate without moving the wrong one. Play Magnet Docks free in your browser, no download.</sub><br>
+<sub>在三条轨道之间脉冲式磁吸牵引，把每个松动的木箱归位，且不要碰错箱子。浏览器免费即玩，无需下载。</sub><br>
 <sub><a href="https://fable52.games/play/magnet-docks-0c3ayy">在线试玩</a> · <a href="https://itch.io/embed-upload/21406414?color=06141c">作者演示站</a></sub><br>
 <sub>感谢作者 NSM Games 的分享</sub>
 </td>
@@ -1123,7 +1118,7 @@
 <a href="https://fable52.games/play/firework-letters-echo-lines-izfxqh"><img src="screenshots/187.jpg" width="100%" alt="Firework Letters: Echo Lines"></a><br>
 <b><a href="https://fable52.games/play/firework-letters-echo-lines-izfxqh">Firework Letters: Echo Lines</a></b><br>
 <sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript · 游玩量：1</sub><br>
-<sub>Draw a glowing stroke through the gold stars, cross the old blue line to burst violet stars, and grow the next puzzle. Free in your browser, no download.</sub><br>
+<sub>画一道发光连线穿过金星，跨过旧蓝线引爆紫星，再长出下一道谜题。浏览器免费即玩，无需下载。</sub><br>
 <sub><a href="https://fable52.games/play/firework-letters-echo-lines-izfxqh">在线试玩</a> · <a href="https://play.sailtoworld.com/arcade">作者演示站</a></sub><br>
 <sub>感谢作者 SailToWorld 的分享</sub>
 </td>
@@ -1131,7 +1126,7 @@
 <a href="https://fable52.games/play/the-cocoa-express-rhuwax"><img src="screenshots/191.jpg" width="100%" alt="The Cocoa Express"></a><br>
 <b><a href="https://fable52.games/play/the-cocoa-express-rhuwax">The Cocoa Express</a></b><br>
 <sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Swap four to six animals between seats until every clue about their order is true, across three train stops. Free in your browser, no download.</sub><br>
+<sub>在座位间调换四到六只动物，直到每条关于顺序的线索都成立，横跨三个火车站。浏览器免费即玩，无需下载。</sub><br>
 <sub><a href="https://fable52.games/play/the-cocoa-express-rhuwax">在线试玩</a> · <a href="https://itch.io/embed-upload/21418874?color=333333">作者演示站</a></sub><br>
 <sub>感谢作者 Pista de Postre 的分享</sub>
 </td>
@@ -1141,7 +1136,7 @@
 <a href="https://fable52.games/play/paths-of-light-48-mirror-puzzles-free-3-puzzle-demo-cbeuuc"><img src="screenshots/193.jpg" width="100%" alt="Paths of Light · 48 Mirror Puzzles (Free 3-Puzzle Demo)"></a><br>
 <b><a href="https://fable52.games/play/paths-of-light-48-mirror-puzzles-free-3-puzzle-demo-cbeuuc">Paths of Light · 48 Mirror Puzzles (Free 3-Puzzle Demo)</a></b><br>
 <sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Tap a question mark to drop a mirror, then rotate it until the beam of light bends square by square into the glowing ring. Free in your browser, no download.</sub><br>
+<sub>点问号放下镜子，旋转它直到光束逐格弯折进发光圆环。浏览器免费即玩，无需下载。</sub><br>
 <sub><a href="https://fable52.games/play/paths-of-light-48-mirror-puzzles-free-3-puzzle-demo-cbeuuc">在线试玩</a> · <a href="https://acc-paths-of-light-demo.robedopera1.chatgpt.site/">作者演示站</a></sub><br>
 <sub>感谢作者 ACC Digital Studio 的分享</sub>
 </td>
@@ -1149,7 +1144,7 @@
 <a href="https://fable52.games/play/cocoa-hop-free-edition-yxji4h"><img src="screenshots/196.jpg" width="100%" alt="Cocoa Hop — Free Edition"></a><br>
 <b><a href="https://fable52.games/play/cocoa-hop-free-edition-yxji4h">Cocoa Hop — Free Edition</a></b><br>
 <sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Drag the chocolate pals onto the school bus and fit every group into a seat across nine levels. Play Cocoa Hop — Free Edition free in your browser, no download.</sub><br>
+<sub>把巧克力伙伴拖上校车，让每组都坐进座位，共九关。浏览器免费即玩，无需下载。</sub><br>
 <sub><a href="https://fable52.games/play/cocoa-hop-free-edition-yxji4h">在线试玩</a> · <a href="https://play.blockpuzzletorture.space/cocoa-hop/">作者演示站</a></sub><br>
 <sub>感谢作者 Block Puzzle Torture 的分享</sub>
 </td>
@@ -1157,7 +1152,7 @@
 <a href="https://fable52.games/play/starlight-route-mpo01b"><img src="screenshots/197.jpg" width="100%" alt="Starlight Route · 별빛 항로"></a><br>
 <b><a href="https://fable52.games/play/starlight-route-mpo01b">Starlight Route · 별빛 항로</a></b><br>
 <sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Tap a lit star and its four neighbours flip with it; clear the whole 5×5 sky in the fewest moves over five stages. Free in your browser, no download.</sub><br>
+<sub>点一颗亮星，它与四邻一同翻转；五个关卡里用最少步数清空整片 5×5 星空。浏览器免费即玩，无需下载。</sub><br>
 <sub><a href="https://fable52.games/play/starlight-route-mpo01b">在线试玩</a> · <a href="https://starlight-route.inwardcanopy1.chatgpt.site/?src=aiarcade">作者演示站</a></sub><br>
 <sub>感谢作者 NeurosamAI 的分享</sub>
 </td>
@@ -1167,7 +1162,7 @@
 <a href="https://fable52.games/play/rue-express-ilgyf8"><img src="screenshots/201.jpg" width="100%" alt="Rue Express"></a><br>
 <b><a href="https://fable52.games/play/rue-express-ilgyf8">Rue Express</a></b><br>
 <sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript · 体量：7 KB · 游玩量：0</sub><br>
-<sub>Deliver parcels across 24 French street maps: read each direction in French, turn from the courier's view, then pick the right door. Play free, no download.</sub><br>
+<sub>在 24 张法国街区地图送包裹：读法语方向、从快递员视角转向，再选对门。浏览器免费即玩，无需下载。</sub><br>
 <sub><a href="https://fable52.games/play/rue-express-ilgyf8">在线试玩</a> · <a href="https://github.com/levindong2026/parle-french-pronunciation-data/tree/main/docs/rue-express">作者演示站</a></sub><br>
 <sub>感谢作者 Parle French Lab 的分享</sub>
 </td>
@@ -1317,7 +1312,7 @@
 <a href="https://fable52.games/play/ball-breakout-pick-your-colour-ko2xce"><img src="screenshots/189.jpg" width="100%" alt="Ball Breakout: Pick Your Colour"></a><br>
 <b><a href="https://fable52.games/play/ball-breakout-pick-your-colour-ko2xce">Ball Breakout: Pick Your Colour</a></b><br>
 <sub>类别：休闲 · 技术：原生 JS · 语言：HTML · 体量：19 KB · 游玩量：1</sub><br>
-<sub>Pick cyan or orange, break bricks to multiply your balls, and get one ball past the outer wall before the rival does. Free in your browser, no download.</sub><br>
+<sub>选青色或橙色，击碎砖块让球数翻倍，抢在对手之前把一颗球送过外墙。浏览器免费即玩，无需下载。</sub><br>
 <sub><a href="games/189/">离线归档</a> · <a href="https://fable52.games/play/ball-breakout-pick-your-colour-ko2xce">在线试玩</a></sub><br>
 <sub>感谢作者 Mint Tree Studio 的分享</sub>
 </td>
@@ -1325,7 +1320,7 @@
 <a href="https://fable52.games/play/meridian-pinball-observatory-qmna36"><img src="screenshots/194.jpg" width="100%" alt="Meridian Pinball Observatory"></a><br>
 <b><a href="https://fable52.games/play/meridian-pinball-observatory-qmna36">Meridian Pinball Observatory</a></b><br>
 <sub>类别：休闲 · 技术：原生 WebGL · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Nudge a silver ball up a brass-railed table and light its ruby domes and compass stars across twenty star charts. Free in your browser, no download.</sub><br>
+<sub>把银球推上黄铜栏杆的弹珠台，在二十张星图间点亮红宝石穹顶与罗盘星。浏览器免费即玩，无需下载。</sub><br>
 <sub><a href="https://fable52.games/play/meridian-pinball-observatory-qmna36">在线试玩</a> · <a href="https://iluckyv.com/list/observatory-pinball/">作者演示站</a></sub><br>
 <sub>感谢作者 MangoFun (iLuckyV edition) 的分享</sub>
 </td>
@@ -1464,7 +1459,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="exploration"></a>
-## 探索（10）
+## 探索（11）
 
 <table>
 <tr>
@@ -1540,21 +1535,28 @@
 <a href="https://fable52.games/play/aurelia-isle-of-light"><img src="screenshots/183.jpg" width="100%" alt="Aurelia · Isle of Light"></a><br>
 <b><a href="https://fable52.games/play/aurelia-isle-of-light">Aurelia · Isle of Light</a></b><br>
 <sub>类别：探索 · 技术：three.js · 语言：JavaScript · 游玩量：4</sub><br>
-<sub>Walk or glide across a windswept island at sunset, gather seven sun shards in any order and light the lighthouse again. Free in your browser, no download.</sub><br>
+<sub>在日落风中的岛屿上步行或滑行，按任意顺序集齐七片太阳碎片，重新点亮灯塔。浏览器免费即玩，无需下载。源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/aurelia-isle-of-light">在线试玩</a> · <a href="https://ammosu.github.io/aurelia-isle-of-light/">作者演示站</a> · <a href="https://github.com/ammosu/aurelia-isle-of-light">源码</a></sub><br>
 <sub>感谢作者 @ammosu 的开源分享</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://fable52.games/play/moon-bay-wishes-hybjxo"><img src="screenshots/188.jpg" width="100%" alt="问心 · 月牙湾 \| Moon Bay Wishes"></a><br>
+<b><a href="https://fable52.games/play/moon-bay-wishes-hybjxo">问心 · 月牙湾 \| Moon Bay Wishes</a></b><br>
+<sub>类别：探索 · 技术：原生 JS · 语言：JavaScript · 游玩量：1</sub><br>
+<sub>邂逅一百只精灵中的一只，在霓虹 3D 海湾漫游，逛十家店铺解梦、抽签、挂灯笼。浏览器免费即玩，无需下载。</sub><br>
+<sub><a href="https://fable52.games/play/moon-bay-wishes-hybjxo">在线试玩</a> · <a href="https://welay21312312321.github.io/moonbay-wishes/">作者演示站</a></sub><br>
+<sub>感谢作者 welay21312312321 的分享</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://fable52.games/play/pinecourt-a-daoist-courtyard-0cms0j"><img src="screenshots/199.jpg" width="100%" alt="Pinecourt: A Daoist Courtyard"></a><br>
 <b><a href="https://fable52.games/play/pinecourt-a-daoist-courtyard-0cms0j">Pinecourt: A Daoist Courtyard</a></b><br>
 <sub>类别：探索 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Bring a real question to a walkable Daoist courtyard, draw a bamboo lot, and take home a verse and one next step. Free in your browser, no download.</sub><br>
+<sub>带着真实问题走进可步行的道家庭院，抽一支竹签，带走一句诗和一个下一步。浏览器免费即玩，无需下载。</sub><br>
 <sub><a href="https://fable52.games/play/pinecourt-a-daoist-courtyard-0cms0j">在线试玩</a> · <a href="https://visitpinecourt.com/?lang=en\u0026desk=lots\u0026start=relationship-hall-visit\u0026utm_source=aiarcade\u0026utm_medium=directory\u0026utm_campaign=lingqian-argument-pause#room/lots">作者演示站</a></sub><br>
 <sub>感谢作者 VisitPinecourt 的分享</sub>
 </td>
-<td></td>
 <td></td>
 </tr>
 </table>
@@ -1582,7 +1584,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="horror"></a>
-## 恐怖（2）
+## 恐怖（3）
 
 <table>
 <tr>
@@ -1602,7 +1604,14 @@
 <sub><a href="games/145/">离线归档</a> · <a href="https://fable52.games/play/mire-the-living-nightmare-yh4c1e">在线试玩</a></sub><br>
 <sub>感谢作者 PIROWO 的分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/monastery-qzlzv1"><img src="screenshots/202.jpg" width="100%" alt="Monastery"></a><br>
+<b><a href="https://fable52.games/play/monastery-qzlzv1">Monastery</a></b><br>
+<sub>类别：恐怖 · 技术：three.js · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>凌晨三点醒在修士房里，找到挂锁大门的钥匙，举起圣经逼退尾随你的东西。浏览器免费即玩，无需下载。</sub><br>
+<sub><a href="https://fable52.games/play/monastery-qzlzv1">在线试玩</a> · <a href="https://monastery.devpabs.io">作者演示站</a></sub><br>
+<sub>感谢作者 devpabs 的分享</sub>
+</td>
 </tr>
 </table>
 
@@ -1629,7 +1638,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="moba"></a>
-## MOBA（1）
+## MOBA（2）
 
 <table>
 <tr>
@@ -1641,7 +1650,14 @@
 <sub><a href="https://fable52.games/play/hextech-aram">在线试玩</a> · <a href="https://lol.hanyue.io/">作者演示站</a></sub><br>
 <sub>感谢作者 hanyue.io 的分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/splitpushio-pjxh2g"><img src="screenshots/195.jpg" width="100%" alt="Splitpush.io"></a><br>
+<b><a href="https://fable52.games/play/splitpushio-pjxh2g">Splitpush.io</a></b><br>
+<sub>类别：MOBA · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>免费 2v2 浏览器 MOBA：守住自己的线路，推掉全部四座塔，再击破敌方核心。浏览器免费即玩，无需下载。</sub><br>
+<sub><a href="https://fable52.games/play/splitpushio-pjxh2g">在线试玩</a> · <a href="https://splitpush.io/?utm_source=aiarcade\u0026utm_medium=directory\u0026utm_campaign=launch">作者演示站</a></sub><br>
+<sub>感谢作者 @splitpushio 的分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -1716,7 +1732,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="misc"></a>
-## 未分类（34）
+## 未分类（31）
 
 <table>
 <tr>
@@ -1969,48 +1985,22 @@
 <sub>感谢作者 @jakozaur 的开源分享</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://fable52.games/play/moon-bay-wishes-hybjxo"><img src="screenshots/188.jpg" width="100%" alt="问心 · 月牙湾 \| Moon Bay Wishes"></a><br>
-<b><a href="https://fable52.games/play/moon-bay-wishes-hybjxo">问心 · 月牙湾 \| Moon Bay Wishes</a></b><br>
-<sub>技术：原生 JS · 语言：JavaScript · 游玩量：1</sub><br>
-<sub>Meet one of 100 spirits and wander a neon-lit 3D bay, visiting ten shops for dream readings, fortune sticks and lanterns. Free in your browser, no download.</sub><br>
-<sub><a href="https://fable52.games/play/moon-bay-wishes-hybjxo">在线试玩</a> · <a href="https://welay21312312321.github.io/moonbay-wishes/">作者演示站</a></sub><br>
-<sub>感谢作者 welay21312312321 的分享</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://fable52.games/play/glow-chime-kwrhlk"><img src="screenshots/192.jpg" width="100%" alt="Glow Chime"></a><br>
 <b><a href="https://fable52.games/play/glow-chime-kwrhlk">Glow Chime</a></b><br>
 <sub>技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Tap the instant a firefly crosses the gold arc and keep a three-note chime climbing for twenty seconds. Play Glow Chime free in your browser, no download.</sub><br>
+<sub>在萤火虫掠过金弧的瞬间点按，让三音风铃持续爬升二十秒。浏览器免费即玩，无需下载。</sub><br>
 <sub><a href="https://fable52.games/play/glow-chime-kwrhlk">在线试玩</a> · <a href="https://chirpdeck.pages.dev/glow/?ref=aiarcade">作者演示站</a></sub><br>
 <sub>感谢作者 Chirpdeck 的分享</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://fable52.games/play/quiz-rush-party-7dxzxs"><img src="screenshots/198.jpg" width="100%" alt="Quiz Rush Party · 全场接招"></a><br>
 <b><a href="https://fable52.games/play/quiz-rush-party-7dxzxs">Quiz Rush Party · 全场接招</a></b><br>
 <sub>技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Split one screen into two teams and race 12 timed prompts: three clues, backwards sentences, quick sums and silent acting. Free in your browser, no download.</sub><br>
+<sub>一屏分两队，竞速完成 12 个限时题目：三线索猜谜、倒念句子、快速心算与无声表演。浏览器免费即玩，无需下载。</sub><br>
 <sub><a href="https://fable52.games/play/quiz-rush-party-7dxzxs">在线试玩</a> · <a href="https://games.betterthanhtml.com/401-quiz-rush-party-12-team-icebreakers.html">作者演示站</a></sub><br>
 <sub>感谢作者 全场接招 的分享</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://fable52.games/play/pusula-arena-qh8axg"><img src="screenshots/200.jpg" width="100%" alt="Pusula Arena"></a><br>
-<b><a href="https://fable52.games/play/pusula-arena-qh8axg">Pusula Arena</a></b><br>
-<sub>技术：three.js · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Pick one of 15 pirate captains and hold the harbor through six waves of brawlers, or duel a friend on one keyboard. Free in your browser, no download.</sub><br>
-<sub><a href="https://fable52.games/play/pusula-arena-qh8axg">在线试玩</a> · <a href="https://cxkki.github.io/pusula-arena/">作者演示站</a></sub><br>
-<sub>感谢作者 cxkki 的分享</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://fable52.games/play/monastery-qzlzv1"><img src="screenshots/202.jpg" width="100%" alt="Monastery"></a><br>
-<b><a href="https://fable52.games/play/monastery-qzlzv1">Monastery</a></b><br>
-<sub>技术：three.js · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Wake at 3 a.m. in a monastery cell, find the key to the padlocked gate, and hold up a Bible to push back what follows you. Free in your browser, no download.</sub><br>
-<sub><a href="https://fable52.games/play/monastery-qzlzv1">在线试玩</a> · <a href="https://monastery.devpabs.io">作者演示站</a></sub><br>
-<sub>感谢作者 devpabs 的分享</sub>
 </td>
 <td></td>
 <td></td>
