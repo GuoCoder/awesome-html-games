@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Teeter Toads</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#14304a;touch-action:none;user-select:none;-webkit-user-select:none}
+canvas{display:block;width:100vw;height:100vh;height:100dvh;cursor:pointer}
+</style>
+</head>
+<body>
+<canvas id="c" aria-label="Teeter Toads: tap left or right to place each toad and keep the log balanced"></canvas>
+<script>
+// LOGIC-START
+var Logic = {
+  // one NEW thing per stage, the last ones mix them. goal = toads to seat; time = seconds per toad;
+  // big/sleep/balloon/leap = how often that toad comes; seed fixes the queue, so every stage is the same each try.
+  STAGES: [
+    { name: 'First splash', line: 'Seat 10 toads without tipping.', goal: 10, time: 6, seed: 1 },
+    { name: 'Big Bertha', line: 'New: red toads weigh 4.', goal: 14, time: 5, big: .3, seed: 1 },
+    { name: 'Sleepers', line: 'New: sleepy toads stay a long time.', goal: 16, time: 4.6, big: .15, sleep: .25, seed: 1 },
+    { name: 'Balloons', line: 'New: balloon toads LIFT their side.', goal: 18, time: 4.4, big: .25, balloon: .25, seed: 1 },
+    { name: 'Gusts', line: 'New: the wind arrow adds weight.', goal: 20, time: 4, big: .25, wind: 1, seed: 3 },
+    { name: 'Leapers', line: 'New: caped toads jump to the other end.', goal: 22, time: 3.8, big: .25, leap: .35, seed: 1 },
+    { name: 'The heron', line: 'New: the heron blocks one side.', goal: 22, time: 3.6, big: .25, heron: 1, sleep: .1, seed: 2 },
+    { name: 'Thin log', line: 'New: the sides may differ by only 3.', goal: 24, time: 3.4, limit: 3, leap: .2, balloon: .15, seed: 3 },
+    { name: 'Night fog', line: 'New: you cannot see who is next.', goal: 26, time: 3.2, big: .25, fog: 1, balloon: .15, wind: 1, seed: 1 },
+    { name: 'The storm', line: 'Everything at once. Hold on!', goal: 28, time: 3, big: .25, sleep: .12, balloon: .15, leap: .2, wind: 1, heron: 1, seed: 84 }
+  ],
+  rng: function (seed) { return function () { seed = seed * 16807 % 2147483647; return seed / 2147483647; }; },
+  toad: function (st, r) {
+    var t = { w: 1 + Math.floor(r() * 3), left: 2 + Math.floor(r() * 5), kind: '' }, k = r();
+    if ((k -= st.big || 0) < 0) t.w = 4;
+    else if ((k -= st.sleep || 0) < 0) { t.kind = 'sleep'; t.left = 9; }
+    else if ((k -= st.balloon || 0) < 0) { t.kind = 'balloon'; t.w = -Math.min(2, t.w); }
+    else if ((k -= st.leap || 0) < 0) t.kind = 'leap';
+    return t;
+  },
+  make: function (s, seed) {
+    var st = Logic.STAGES[s], r = Logic.rng((seed || st.seed) * 7919 + s * 104729 + 1), q = [], i;
+    for (i = 0; i < 9; i++) r();
+    for (i = 0; i < st.goal + 2; i++) q.push(Logic.toad(st, r));
+    return { s: s, st: st, q: q, limit: st.limit || 4, sit: [], n: 0, levels: 0, over: false, won: false, cur: q[0], next: q[1] };
+  },
+  // right minus left
+  diff: function (sit) { return sit.reduce(function (d, t) { return d + t.side * t.w; }, 0); },
+  wind: function (g) { return g.st.wind ? [1, -1, 2, -2, 0][Math.floor(g.n / 3) % 5] : 0; },
+  lean: function (g) { return Logic.diff(g.sit) + Logic.wind(g); },
+  // the side the heron stands on (0 = none)
+  blocked: function (g) { return g.st.heron && g.n % 3 === 2 ? (Math.floor(g.n / 3) % 2 ? 1 : -1) : 0; },
+  // where a toad goes when the player is too slow: the worst open side
+  auto: function (g) {
+    var b = Logic.blocked(g), l = Logic.lean(g);
+    if (b) return -b;
+    return Math.abs(l - g.cur.w) > Math.abs(l + g.cur.w) ? -1 : 1;
+  },
+  // side: -1 left, 1 right. The log tips only when a toad LANDS and it ends up over the limit;
+  // toads that hop off afterwards leave a wobble the next toad has to fix.
+  place: function (g, side) {
+    if (g.over || g.won || side === Logic.blocked(g)) return null;
+    var t = { side: side, w: g.cur.w, left: g.cur.left, kind: g.cur.kind };
+    g.sit.push(t);
+    var d = Logic.lean(g);
+    g.n++;
+    if (Math.abs(d) > g.limit) { g.over = true; return { over: true, gone: [], level: false }; }
+    var level = d === 0;
+    if (level) g.levels++;
+    var gone = [];
+    g.sit = g.sit.filter(function (o) {
+      if (o === t || --o.left > 0) return true;
+      if (o.kind === 'leap') { o.side = -o.side; o.left = 2; o.kind = ''; return true; }
+      gone.push(o); return false;
+    });
+    g.cur = g.next; g.next = g.q[g.n + 1];
+    g.won = g.n >= g.st.goal;
+    return { over: false, gone: gone, level: level };
+  },
+  // stars for a cleared stage: perfectly level landings earn the extra two
+  stars: function (g) { return 1 + (g.levels >= g.st.goal * 0.15) + (g.levels >= g.st.goal * 0.25); }
+};
+// LOGIC-END
+
+var cv = document.getElementById('c'), x = cv.getContext('2d');
+var W = 0, H = 0, S = 1, OX = 0, OY = 0, VH = 560;   // the scene is 400 wide; VH is how much height it wants
+var state = 'title', g = null, clock = 0, tilt = 0, hoppers = [], floats = [], overAt = 0, isCover = false;
+var reached = 0, stars = [], mute = false, seen = false, tut = -1;   // tut: tutorial step, -1 = off
+try {
+  reached = Math.max(0, Math.min(9, +localStorage.getItem('tt_stage') || 0));
+  stars = (localStorage.getItem('tt_stars') || '').split('').map(Number);
+  mute = localStorage.getItem('tt_mute') === '1'; seen = localStorage.getItem('tt_seen') === '1';
+} catch (e) {}
+function save() {
+  try {
+    var i, s = ''; for (i = 0; i < 10; i++) s += stars[i] || 0;
+    localStorage.setItem('tt_stage', reached); localStorage.setItem('tt_stars', s);
+    localStorage.setItem('tt_mute', mute ? '1' : '0'); localStorage.setItem('tt_seen', seen ? '1' : '0');
+  } catch (e) {}
+}
+var touch = !!(window.matchMedia && matchMedia('(pointer: coarse)').matches);
+var TAP = touch ? 'TAP' : 'CLICK';
+
+var ac = null;
+function tone(f, to, dur, type, vol) {
+  if (mute) return;
+  try {
+    ac = ac || new (window.AudioContext || window.webkitAudioContext)();
+    if (ac.state === 'suspended') ac.resume();
+    var o = ac.createOscillator(), v = ac.createGain(), t = ac.currentTime;
+    o.type = type || 'sine';
+    o.frequency.setValueAtTime(f, t); o.frequency.exponentialRampToValueAtTime(to, t + dur);
+    v.gain.setValueAtTime(vol || 0.12, t); v.gain.exponentialRampToValueAtTime(0.001, t + dur);
+    o.connect(v); v.connect(ac.destination); o.start(t); o.stop(t + dur);
+  } catch (e) {}
+}
+
+function resize() {
+  var r = Math.min(window.devicePixelRatio || 1, 2);
+  W = cv.clientWidth || innerWidth; H = cv.clientHeight || innerHeight;
+  cv.width = W * r; cv.height = H * r; x.setTransform(r, 0, 0, r, 0, 0);
+  S = Math.min(W / 400, H / VH);
+  OX = W / 2; OY = (H - VH * S) / 2;
+}
+addEventListener('resize', resize);
+
+var PIVOT = 400;                     // scene y of the log's middle
+var SLOTS = [144, 92, 40];           // distance from the middle, outer first, then a second row
+function seat(side, i) { return { x: side * SLOTS[i % 3], y: -13 - Math.floor(i / 3) * 50 }; }
+function onLog(p) {                  // log coordinates -> scene coordinates
+  var c = Math.cos(tilt), s = Math.sin(tilt);
+  return { x: p.x * c - p.y * s, y: PIVOT + p.x * s + p.y * c };
+}
+function seats(sit) {
+  var k = { '-1': 0, '1': 0 };
+  return sit.map(function (t) { return { t: t, at: seat(t.side, k[t.side]++) }; });
+}
+
+// a stage card waits for one press; stage 1 goes straight into the tutorial the first time
+function open(s, lesson) {
+  g = Logic.make(s); hoppers = []; floats = []; tilt = 0; tut = -1; clock = g.st.time;
+  if (s === 0 && (lesson || !seen)) { state = 'play'; tut = 0; } else state = 'card';
+  tone(300, 600, 0.12, 'triangle');
+}
+function start() { state = 'play'; clock = g.st.time; overAt = now; }
+function tipsIf(side) { return Math.abs(Logic.lean(g) + side * g.cur.w) > g.limit; }
+// in the tutorial only the asked-for side works, and nothing that would tip
+function allowed(side) {
+  if (side === Logic.blocked(g)) return false;
+  if (tut < 0) return true;
+  if (tut === 0) return side === -1;
+  if (tut === 1) return side === 1;
+  return !tipsIf(side) && (tut !== 2 || Logic.lean(g) * side <= 0);
+}
+function drop(side) {
+  if (state !== 'play') return;
+  if (!allowed(side)) { tone(180, 140, 0.12, 'square', 0.06); return; }
+  var w = Math.abs(g.cur.w), r = Logic.place(g, side);
+  tone(240 - w * 22, 90, 0.16, 'square', 0.07);
+  if (r.over) {
+    state = 'over'; overAt = now; save();
+    tone(300, 50, 0.7, 'sawtooth', 0.12);
+    seats(g.sit).forEach(function (s, i) {
+      var p = onLog(s.at);
+      hoppers.push({ x: p.x, y: p.y, vx: s.t.side * (40 + i * 12), vy: -240 - i * 25, t: 0, toad: s.t });
+    });
+    g.sit = [];
+    return;
+  }
+  r.gone.forEach(function (o) {
+    hoppers.push({ x: o.side * 150, y: PIVOT - 20, vx: o.side * 150, vy: -300, t: 0, toad: o });
+    tone(500, 900, 0.09, 'sine', 0.08);
+  });
+  if (r.level) { floats.push({ s: 'LEVEL!', y: 236, t: 0 }); tone(660, 1320, 0.25, 'triangle', 0.1); }
+  if (tut >= 0 && ++tut > 3) { tut = -1; seen = true; save(); floats.push({ s: 'NOW THE CLOCK RUNS', y: 270, t: 0 }); }
+  clock = g.st.time;
+  if (g.won) {
+    state = 'won'; overAt = now; tut = -1; seen = true;
+    stars[g.s] = Math.max(stars[g.s] || 0, Logic.stars(g));
+    reached = Math.max(reached, Math.min(9, g.s + 1)); save();
+    [523, 659, 784].forEach(function (f, i) { tone(f, f * 2, 0.3 + i * 0.1, 'triangle', 0.08); });
+  }
+}
+function press(side) {
+  if (state === 'play') drop(side);
+  else if (state === 'card') start();
+  else if (state === 'title') open(reached);
+  else if (now - overAt > 0.6) {
+    if (state === 'over') { g = Logic.make(g.s); hoppers = []; floats = []; tilt = 0; start(); }
+    else if (g.s < 9) open(g.s + 1); else state = 'title';
+  }
+}
+function chip(i) { return { x: (i % 5 - 2) * 62, y: 346 + Math.floor(i / 5) * 60 }; }
+cv.addEventListener('pointerdown', function (e) {
+  e.preventDefault();
+  var r = cv.getBoundingClientRect(), px = e.clientX - r.left, py = e.clientY - r.top;
+  if (px > W - 56 && py < 56) { mute = !mute; save(); return; }
+  if (px < 56 && py < 56) { if (state === 'title') open(0, true); else state = 'title'; return; }
+  if (state === 'title') {
+    var sx = (px - OX) / S, sy = (py - OY) / S, i;
+    for (i = 0; i < 10; i++) if (Math.hypot(sx - chip(i).x, sy - chip(i).y) < 30) { if (i <= reached) open(i); return; }
+  }
+  press(px < W / 2 ? -1 : 1);
+});
+addEventListener('keydown', function (e) {
+  if (e.repeat) return;
+  var k = e.key.toLowerCase();
+  if (k === 'm') { mute = !mute; save(); }
+  else if (k === 'escape') state = 'title';
+  else if (k === 'h' || k === '?') open(0, true);
+  else if (state === 'title' && k >= '0' && k <= '9') { var i = (+k + 9) % 10; if (i <= reached) open(i); }
+  else if (k === 'arrowleft' || k === 'a') { e.preventDefault(); press(-1); }
+  else if (k === 'arrowright' || k === 'd') { e.preventDefault(); press(1); }
+  else if ((k === ' ' || k === 'enter') && state !== 'play') { e.preventDefault(); press(1); }
+});
+addEventListener('contextmenu', function (e) { e.preventDefault(); });
+
+function circle(cx, cy, r, c) { x.fillStyle = c; x.beginPath(); x.arc(cx, cy, r, 0, 7); x.fill(); }
+function oval(cx, cy, rx, ry, c) { x.fillStyle = c; x.beginPath(); x.ellipse(cx, cy, rx, ry, 0, 0, 7); x.fill(); }
+function box(bx, by, bw, bh, r, c) {
+  x.fillStyle = c; x.beginPath();
+  x.moveTo(bx + r, by); x.arcTo(bx + bw, by, bx + bw, by + bh, r); x.arcTo(bx + bw, by + bh, bx, by + bh, r);
+  x.arcTo(bx, by + bh, bx, by, r); x.arcTo(bx, by, bx + bw, by, r); x.fill();
+}
+function text(s, tx, ty, size, color, stroke) {
+  x.font = '900 ' + size + 'px "Trebuchet MS",system-ui,sans-serif';
+  x.textAlign = 'center'; x.textBaseline = 'middle';
+  if (stroke) { x.lineWidth = size / 5; x.lineJoin = 'round'; x.strokeStyle = stroke; x.strokeText(s, tx, ty); }
+  x.fillStyle = color; x.fillText(s, tx, ty);
+}
+
+var SKIN = ['#b7e35a', '#6fd17a', '#35c2a6', '#e8a13c', '#e2665a'];
+function half(w) { return 13 + w * 2.6; }
+// (cx, cy) is where the toad's bottom rests
+function toad(cx, cy, t, scared) {
+  x.save(); x.translate(cx, cy); x.scale(isCover ? 1.45 : 1.25, isCover ? 1.45 : 1.25); cx = cy = 0;
+  var w = Math.abs(t.w), left = isCover ? 0 : t.left, kind = t.kind;
+  var rx = half(w), ry = 10 + w * 2, c = kind === 'balloon' ? '#d58cff' : SKIN[w - 1], y = cy - ry;
+  if (kind === 'balloon') { line([[0, y - ry + 3], [rx * 0.9, y - ry - 16]], '#fff', 1.5); oval(rx * 0.9, y - ry - 28, 11, 13, '#ff7aa8'); }
+  if (kind === 'leap') { x.fillStyle = '#ff5d5d'; x.beginPath(); x.moveTo(0, y - ry * 0.5); x.lineTo(-rx - 12, cy - 2); x.lineTo(-rx * 0.3, cy - 4); x.lineTo(rx + 12, cy - 2); x.fill(); }
+  oval(cx - rx * 0.72, cy - 3, rx * 0.42, 6, c); oval(cx + rx * 0.72, cy - 3, rx * 0.42, 6, c);
+  oval(cx, y, rx, ry, c);
+  oval(cx, y + ry * 0.3, rx * 0.66, ry * 0.62, 'rgba(255,255,240,.45)');
+  for (var i = -1; i <= 1; i += 2) {
+    var ex = cx + i * rx * 0.5, ey = y - ry * 0.82;
+    circle(ex, ey, 7, c);
+    if (kind === 'sleep' && !scared) line([[ex - 4, ey], [ex + 4, ey]], '#14232e', 2);
+    else { circle(ex, ey, 5, '#fff'); circle(ex, ey + (scared ? 0 : 1), scared ? 1.6 : 2.8, '#14232e'); }
+  }
+  if (kind === 'sleep') text('z', rx + 4, y - ry, 13, '#fff', '#14304a');
+  text(t.w < 0 ? '−' + w : String(w), cx, y + ry * 0.3, 15 + w, '#14232e');
+  if (left) {                        // hops left before it jumps off (or leaps across)
+    var by = y - ry - 13, soon = left === 1;
+    box(cx - 10, by - 9, 20, 18, 9, soon ? '#ff5d5d' : '#fff');
+    text(String(left), cx, by + 1, 13, soon ? '#fff' : '#14304a');
+  }
+  x.restore();
+}
+
+function scene(dt) {
+  var sky = x.createLinearGradient(0, 0, 0, H);
+  sky.addColorStop(0, '#1b2250'); sky.addColorStop(0.62, '#4a6fa5'); sky.addColorStop(1, '#f0a878');
+  x.fillStyle = sky; x.fillRect(0, 0, W, H);
+  var i;
+  for (i = 0; i < 40; i++) { x.globalAlpha = 0.35 + 0.3 * Math.sin(now * 1.3 + i); circle((i * 137.5) % W, (i * 71.3) % (H * 0.45), i % 5 ? 1 : 1.8, '#fff'); }
+  x.globalAlpha = 1;
+  var water = OY + (PIVOT + 62) * S;
+  x.fillStyle = '#1f5873'; x.fillRect(0, water, W, H - water);
+  x.strokeStyle = 'rgba(255,255,255,.14)'; x.lineWidth = 2;
+  for (i = 0; i < 16; i++) {
+    var rx = (i * 223 + now * 12) % (W + 80) - 40, ry = water + 10 + (i * 47) % Math.max(20, H - water - 14);
+    x.beginPath(); x.moveTo(rx, ry); x.lineTo(rx + 34, ry); x.stroke();
+  }
+}
+
+function line(pts, c, w) {
+  x.strokeStyle = c; x.lineWidth = w; x.lineCap = x.lineJoin = 'round'; x.beginPath();
+  pts.forEach(function (p, i) { x[i ? 'lineTo' : 'moveTo'](p[0], p[1]); }); x.stroke();
+}
+function heron(cx, cy, face) {
+  x.save(); x.translate(cx, cy); x.scale(face, 1);
+  line([[-4, 34], [-4, 8]], '#e8a13c', 3); line([[8, 34], [8, 8]], '#e8a13c', 3);
+  oval(0, 0, 22, 13, '#dfe8f5'); line([[12, -2], [24, -18], [18, -32]], '#dfe8f5', 7);
+  circle(19, -34, 7, '#dfe8f5'); line([[24, -35], [44, -30]], '#e8a13c', 4); circle(21, -36, 1.8, '#14232e');
+  line([[-12, -2], [-30, 8]], '#9fb0c8', 6);
+  x.restore();
+}
+function star(cx, cy, r, c) {
+  x.fillStyle = c; x.beginPath();
+  for (var i = 0; i < 10; i++) { var a = i * Math.PI / 5 - Math.PI / 2, q = i % 2 ? r * 0.45 : r; x[i ? 'lineTo' : 'moveTo'](cx + Math.cos(a) * q, cy + Math.sin(a) * q); }
+  x.fill();
+}
+function panel() { box(-190, 20, 380, 300, 22, 'rgba(10,24,44,.85)'); }
+
+var now = 0, last = null, acc = 0, STEP = 1 / 60;
+document.addEventListener('visibilitychange', function () { if (ac) ac[document.hidden ? 'suspend' : 'resume'](); });
+// the clock only moves in whole fixed steps
+function update() {
+  if (state !== 'play' || tut >= 0) return;
+  clock -= STEP;
+  if (clock <= 0) drop(Logic.auto(g));
+}
+function frame(ts) {
+  var dt = last === null || document.hidden ? 0 : Math.min(0.05, (ts - last) / 1000); last = ts; now += dt;
+  if (!cv.width || W !== cv.clientWidth || H !== cv.clientHeight) resize();
+  for (acc += dt; acc >= STEP; acc -= STEP) update();
+  var demo = [{ side: -1, w: 3, left: 4 }, { side: -1, w: 1, left: 2 }, { side: 1, w: 4, left: 3 }];
+  var sit = state === 'title' || !g ? demo : g.sit;
+  var wind = state === 'title' || !g ? 0 : Logic.wind(g), limit = g ? g.limit : 4;
+  var d = Logic.diff(sit) + wind;
+  var want = state === 'over' ? (tilt < 0 ? -0.55 : 0.55) : d * 0.032;
+  tilt += (want - tilt) * Math.min(1, dt * 7);
+
+  scene(dt);
+  x.save(); x.translate(OX, OY); x.scale(S, S);
+
+  if (state !== 'title' || isCover) {
+    // rock and log
+    x.fillStyle = '#56667a'; x.beginPath(); x.moveTo(0, PIVOT + 8); x.lineTo(52, PIVOT + 74); x.lineTo(-52, PIVOT + 74); x.fill();
+    oval(0, PIVOT + 74, 60, 8, 'rgba(255,255,255,.18)');
+    x.save(); x.translate(0, PIVOT); x.rotate(tilt);
+    var thick = limit < 4 ? 14 : 24;
+    box(-176, -13, 352, thick, thick / 2, '#8a5533'); box(-170, -10, 340, 7, 3.5, '#a8704a');
+    oval(-168, -13 + thick / 2, 7, thick * 0.42, '#d9a066'); oval(168, -13 + thick / 2, 7, thick * 0.42, '#d9a066'); circle(0, 0, 5, '#5c3820');
+    x.restore();
+
+    var bad = Math.abs(d) > limit;
+    seats(sit).forEach(function (s) {
+      var p = onLog(s.at);
+      toad(p.x, p.y + (bad ? Math.sin(now * 25 + p.x) * 1.5 : 0), s.t, bad);
+    });
+  }
+
+  hoppers = hoppers.filter(function (h) {
+    h.t += dt; h.vy += 700 * dt; h.x += h.vx * dt; h.y += h.vy * dt;
+    toad(h.x, h.y, h.toad, true);
+    return h.t < 1.6;
+  });
+
+  // balance meter: the white mark must stay out of the red
+  if (!isCover && state !== 'over' && state !== 'title') {
+    var my = PIVOT + 104, R = limit + 2, u = 130 / R;
+    box(-134, my - 9, 268, 18, 9, '#d8504f');
+    box(-(limit + 0.5) * u, my - 9, (limit + 0.5) * 2 * u, 18, 3, '#2f9e6f');
+    box(-u / 2, my - 9, u, 18, 2, '#ffd66b');
+    var m = Math.max(-R, Math.min(R, d)) * u;
+    box(m - 4, my - 15, 8, 30, 4, '#fff');
+    var L = 0, Rw = 0; sit.forEach(function (t) { if (t.side < 0) L += t.w; else Rw += t.w; });
+    if (wind < 0) L -= wind; else Rw += wind;
+    text(String(L), -162, my, 24, '#fff'); text(String(Rw), 162, my, 24, '#fff');
+  }
+
+  if (state === 'play') {
+    text(g.n + ' / ' + g.st.goal, 0, 40, 44, '#fff', '#14304a');
+    text('STAGE ' + (g.s + 1) + ' · ' + g.st.name, 0, 76, 14, '#cfe3ff');
+    var f = tut >= 0 ? 1 : Math.max(0, clock / g.st.time);
+    box(-70, 96, 140, 8, 4, 'rgba(0,0,0,.3)'); if (f > 0.03) box(-70, 96, 140 * f, 8, 4, f < 0.3 ? '#ff5d5d' : '#ffd66b');
+    toad(0, 182 + Math.sin(now * 6) * 3, g.cur, false);
+    var a = 0.55 + 0.45 * Math.sin(now * 5), block = Logic.blocked(g);
+    x.globalAlpha = a;
+    if (block !== -1 && !(tut === 1)) text('◀', -58, 148, 26, '#fff');
+    if (block !== 1 && !(tut === 0)) text('▶', 58, 148, 26, '#fff');
+    x.globalAlpha = 1;
+    if (block) heron(block * 120, 190, -block);
+    if (wind) {
+      var wd = wind < 0 ? -1 : 1, wx = wd * 130;
+      for (var k = 0; k < 3; k++) line([[wx - 26 * wd, 238 + k * 9], [wx + (20 - k * 6) * wd, 238 + k * 9]], '#cfe3ff', 3);
+      text('WIND +' + Math.abs(wind), wx, 270, 14, '#fff', '#14304a');
+    }
+    text('NEXT', 140, 112, 12, '#cfe3ff');
+    if (g.st.fog) text('?', 140, 150, 40, '#cfe3ff');
+    else if (g.next && g.n + 1 < g.st.goal) { x.save(); x.translate(140, 172); x.scale(0.72, 0.72); toad(0, 0, g.next, false); x.restore(); }
+    var say = tut === 0 ? [TAP + ' THE LEFT SIDE'] : tut === 1 ? [TAP + ' THE RIGHT SIDE'] :
+      tut === 2 ? ['BELLY NUMBER = WEIGHT', Logic.lean(g) ? 'FEED THE LIGHT END' : TAP + ' EITHER SIDE'] :
+      tut === 3 ? ['BUBBLE = TURNS TILL IT HOPS', 'ONE MORE'] : bad ? ['SAVE IT!'] : [];
+    say.forEach(function (s, i) { text(s, 0, 210 + i * 24, 19, bad ? '#ff8a7a' : '#fff', '#14304a'); });
+  } else if (state === 'title') {
+    text('TEETER', 0, 72, 64, '#fff', '#14304a');
+    text('TOADS', 0, 138, 76, '#b7e35a', '#14304a');
+    toad(0, 244 - Math.abs(Math.sin(now * 3)) * 16, { w: 2, left: 0 }, false);
+    if (!isCover) {
+      text(TAP + ' TO PLAY STAGE ' + (reached + 1), 0, 280, 22, '#fff', '#14304a');
+      for (var i = 0; i < 10; i++) {
+        var c = chip(i), open_ = i <= reached;
+        circle(c.x, c.y, 24, open_ ? (i === reached ? '#ffd66b' : '#35c2a6') : 'rgba(10,24,44,.55)');
+        text(String(i + 1), c.x, c.y + 1, 20, open_ ? '#14304a' : '#8aa0bd');
+        for (var j = 0; j < (stars[i] || 0); j++) star(c.x + (j - (stars[i] - 1) / 2) * 13, c.y + 29, 6, '#ffd66b');
+      }
+    }
+  } else if (state === 'card') {
+    panel();
+    text('STAGE ' + (g.s + 1), 0, 62, 24, '#cfe3ff');
+    text(g.st.name.toUpperCase(), 0, 100, 36, '#b7e35a', '#14304a');
+    var k_ = g.st;
+    if (k_.heron && g.s === 6) heron(0, 182, 1);
+    else toad(0, 206, { w: g.s === 1 ? 4 : g.s === 3 ? -2 : 2, left: g.s === 2 ? 9 : 3, kind: g.s === 2 ? 'sleep' : g.s === 3 ? 'balloon' : g.s === 5 ? 'leap' : '' }, false);
+    text(k_.line, 0, 238, 17, '#fff');
+    text('Seat ' + k_.goal + ' toads', 0, 264, 17, '#ffd66b');
+    text(TAP + ' TO START', 0, 298, 22, '#fff', '#14304a');
+  } else {
+    panel();
+    var win = state === 'won';
+    text(win ? (g.s === 9 ? 'POND CHAMPION!' : 'STAGE CLEAR!') : 'SPLASH!', 0, 80, win && g.s === 9 ? 34 : 46, '#fff', '#14304a');
+    if (win) for (var q = 0; q < 3; q++) star((q - 1) * 62, 160, 26, q < Logic.stars(g) ? '#ffd66b' : 'rgba(255,255,255,.2)');
+    else { text(g.n - 1 + ' / ' + g.st.goal, 0, 150, 54, '#ffd66b', '#14304a'); text('STAGE ' + (g.s + 1), 0, 196, 18, '#cfe3ff'); }
+    if (win) text('Level landings earn stars', 0, 214, 16, '#cfe3ff');
+    if (now - overAt > 0.6) text(TAP + (win ? (g.s === 9 ? ' FOR STAGES' : ' FOR STAGE ' + (g.s + 2)) : ' TO RETRY'), 0, 280, 22, '#fff', '#14304a');
+  }
+
+  floats = floats.filter(function (fl) {
+    fl.t += dt; x.globalAlpha = Math.max(0, 1 - fl.t / 1.3);
+    text(fl.s, 0, fl.y - fl.t * 30, 22, '#ffd66b', '#14304a'); x.globalAlpha = 1;
+    return fl.t < 1.3;
+  });
+  x.restore();
+
+  if (!isCover) {                    // top left: how to play / back to the stages. top right: mute
+    x.globalAlpha = 0.8;
+    if (state === 'title') text('?', 28, 28, 30, '#fff');
+    else for (var b = 0; b < 3; b++) line([[18, 19 + b * 9], [40, 19 + b * 9]], '#fff', 4);
+    text('♪', W - 28, 28, 30, '#fff');
+    if (mute) { x.strokeStyle = '#ff5d5d'; x.lineWidth = 4; x.beginPath(); x.moveTo(W - 40, 40); x.lineTo(W - 16, 16); x.stroke(); }
+    x.globalAlpha = 1;
+  }
+  requestAnimationFrame(frame);
+}
+window.__tt = {
+  Logic: Logic,
+  get state() { return state; }, get g() { return g; }, get tut() { return tut; }, get reached() { return reached; },
+  set cover(v) { isCover = v; }
+};
+resize();
+requestAnimationFrame(frame);
+</script>
+
+</body>
+</html>

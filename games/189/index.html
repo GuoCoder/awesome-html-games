@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Ball Breakout: Pick Your Colour</title>
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#0a0b14;color:#fff;font-family:system-ui,"Segoe UI",sans-serif;
+    touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+  body{display:flex;flex-direction:column;height:100vh;height:100dvh}
+  #top{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px;font-size:15px;font-weight:700}
+  #clock{font-size:34px;font-variant-numeric:tabular-nums;min-width:64px;text-align:center}
+  #count{text-align:center;font-size:17px;font-weight:800;line-height:1.2}#count b{display:block;font-size:76px;line-height:1;font-variant-numeric:tabular-nums}
+  button.go{animation:go .5s infinite alternate}@keyframes go{to{transform:scale(1.08)}}
+  #stage{flex:1;min-height:0;position:relative}
+  canvas{position:absolute;inset:0;width:100%;height:100%}
+  #bar{padding:6px 12px 14px;text-align:center;min-height:112px;box-sizing:border-box}
+  #msg{font-size:17px;font-weight:700;margin-bottom:8px;line-height:1.25}
+  #btns{display:flex;gap:10px;justify-content:center}
+  button{font:inherit;font-weight:800;border:0;border-radius:14px;cursor:pointer;color:#10101a;background:#fff;
+    min-height:54px;padding:8px 18px;flex:1;max-width:240px;font-size:18px}
+  button:disabled{opacity:.35;cursor:default}
+  #mute,#levels{flex:none;min-height:44px;min-width:92px;font-size:14px;padding:4px 8px;background:#2a2d45;color:#fff}
+  #list{position:absolute;inset:0;background:#0a0b14f2;display:grid;grid-template-columns:repeat(5,minmax(0,92px));grid-auto-rows:min(72px,44%);gap:8px;place-content:center;padding:8px}
+  #list[hidden]{display:none}
+  #list button{min-height:0;padding:0;font-size:22px;line-height:1.1}#list small{display:block;font-size:12px}
+  @media (max-height:520px){#count{font-size:13px}#count b{display:inline;font-size:28px;margin-right:8px;vertical-align:middle}#top{padding:4px 12px}#clock{font-size:24px}#bar{min-height:0;padding:2px 12px 6px}
+    #msg{font-size:13px;margin-bottom:4px}button{min-height:40px;font-size:15px}#mute,#levels{min-height:30px}}
+</style>
+</head>
+<body>
+<div id="top"><button id="levels">Levels</button><div id="clock">20.0</div><button id="mute">Sound on</button></div>
+<div id="count"><b id="balls">2</b>Every brick it breaks adds a ball.</div>
+<div id="stage"><canvas id="c"></canvas><div id="list" hidden></div></div>
+<div id="bar"><div id="msg"></div><div id="btns"></div></div>
+<script>
+// LOGIC-START
+var Game = (function () {
+  var TAU = Math.PI * 2;
+  var RINGS = [82, 126, 170, 214, 258, 302, 346, 390], NB = [6, 8, 10, 12, 14, 16, 18, 20];
+  var T = 18, BR = 11, SPEED = 120, HATCH = 2.2, LIMIT = 20, MAXB = 120;
+  var BOOSTS = 2, BOOST_S = 2.5, BOOST_X = 2;
+  var DT = 1 / 120, BEAT = 60;   // a boost starts on the next half second, so a winning plan can be learned
+  var HEAL = 3.5, STEEL = -1;
+
+  // rings: walls. rival: seconds at which the computer boosts. tough/steel/regrow: ring numbers (0 = inner).
+  // steel: every other brick of that ring never breaks. flip: walls change direction every so many seconds.
+  var LEVELS = [
+    { seed: 317, rings: 3, rival: [1.5], hint: 'Tap a colour: that is your team.' },
+    { seed: 37, rings: 4, rival: [4, 10], hint: 'NEW: the other team boosts twice.' },
+    { seed: 5, rings: 5, rival: [4, 10], tough: [1, 3], hint: 'NEW: striped bricks take two hits.' },
+    { seed: 304, rings: 5, rival: [3, 8], tough: [0, 2, 4], hint: 'More striped walls. Choose your moment.' },
+    { seed: 26, rings: 6, rival: [3, 9], steel: [3], tough: [1], hint: 'NEW: grey steel never breaks.' },
+    { seed: 22, rings: 6, rival: [3, 8], steel: [2, 4], tough: [0], hint: 'Two steel walls. Find the way through.' },
+    { seed: 129, rings: 6, rival: [3, 8], regrow: [1, 3, 5], tough: [2], hint: 'NEW: dashed walls grow back.' },
+    { seed: 1000, rings: 7, rival: [3, 8], flip: 3, steel: [3], tough: [5], hint: 'NEW: the walls change direction.' },
+    { seed: 7, rings: 7, rival: [3, 7, 12], long: 4, flip: 3, steel: [4], regrow: [1], tough: [2, 6], hint: 'NEW: the other team has three long boosts.' },
+    { seed: 441, rings: 8, rival: [2, 6.5, 11], long: 4.5, limit: 17, flip: 2.5, steel: [2, 5], regrow: [0, 4], tough: [3, 6], hint: 'NEW: a 17 second clock. Everything at once.' }
+  ];
+
+  function rng(seed) { // mulberry32
+    var s = seed >>> 0;
+    return function () {
+      s = (s + 0x6D2B79F5) >>> 0;
+      var t = Math.imul(s ^ (s >>> 15), 1 | s);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  function ball(x, y, vx, vy, team, born) { return { x: x, y: y, vx: vx, vy: vy, team: team, born: born }; }
+  function has(list, k) { return !!list && list.indexOf(k) >= 0; }
+
+  // Level n (0 = first) played as team `pick`. The same level and the same boosts always give the same round.
+  function round(n, pick, seed) {
+    var L = LEVELS[n], r = rng(seed === undefined ? L.seed : seed), a = r() * TAU, rings = RINGS.slice(0, L.rings), g = {
+      L: L, rand: r, t: 0, n: 0, over: false, winner: -1, escaped: false, limit: L.limit || LIMIT, rings: rings,
+      passed: [0, 0], boosts: [BOOSTS, BOOSTS], until: [0, 0], want: [false, false], events: [], balls: [],
+      phi: rings.map(function () { return r() * TAU; }),
+      om: rings.map(function (_, k) { return (k % 2 ? -1 : 1) * 0.7 * (1 - 0.6 * k / (RINGS.length - 1)); }),
+      hp: rings.map(function (_, k) {
+        var x = []; for (var i = 0; i < NB[k]; i++) x.push(has(L.steel, k) && i % 2 ? STEEL : has(L.tough, k) ? 2 : 1); return x;
+      }),
+      healing: [], rival: 1 - pick, rivalAt: L.rival.slice()
+    };
+    g.boosts[g.rival] = L.rival.length;
+    for (var j = 0; j < 2; j++) {
+      var d = a + j * Math.PI;
+      g.balls.push(ball(-30 * Math.sin(d), 30 * Math.cos(d), SPEED * Math.cos(d), SPEED * Math.sin(d), j, -HATCH / 2));
+    }
+    return g;
+  }
+
+  // How far the walls have turned: time itself, or back and forth on a flipping level.
+  function turned(g, t) {
+    var f = g.L.flip; if (!f) return t;
+    var p = t % (2 * f); return p < f ? p : 2 * f - p;
+  }
+
+  // Ask for a boost. It starts on the next half-second beat.
+  function boost(g, team) {
+    if (g.over || g.want[team] || g.boosts[team] < 1 || g.t < g.until[team] - 1e-9) return false;
+    g.want[team] = true;
+    return true;
+  }
+
+  function finish(g, winner, escaped) {
+    g.over = true; g.winner = winner; g.escaped = escaped;
+    g.events.push({ k: 'end' });
+  }
+
+  // Advance one fixed step of DT seconds.
+  function step(g) {
+    if (g.over) return;
+    if (g.rivalAt.length && g.n >= Math.round(g.rivalAt[0] / DT)) { g.rivalAt.shift(); boost(g, g.rival); }
+    if (g.n % BEAT === 0) for (var w = 0; w < 2; w++) if (g.want[w]) {
+      g.want[w] = false; g.boosts[w]--; g.until[w] = g.t + (w === g.rival && g.L.long || BOOST_S);
+      g.events.push({ k: 'boost', team: w });
+    }
+    g.n++; g.t = g.n * DT;
+    while (g.healing.length && g.healing[0].at <= g.t) { var z = g.healing.shift(); g.hp[z.k][z.s] = z.hp; }
+    var out = g.rings[g.rings.length - 1] + T / 2 + BR, n = g.balls.length, wt = turned(g, g.t);
+    for (var i = 0; i < n; i++) {
+      var b = g.balls[i];
+      if (g.t - b.born < HATCH) continue;          // a new ball grows before it moves
+      var h = DT * (g.t <= g.until[b.team] ? BOOST_X : 1);
+      b.x += b.vx * h; b.y += b.vy * h;
+      var rad = Math.hypot(b.x, b.y), tm = b.team;
+      while (g.passed[tm] < g.rings.length && rad > g.rings[g.passed[tm]] + T / 2 + BR) g.passed[tm]++;
+      if (rad > out) return finish(g, tm, true);
+      for (var k = 0; k < g.rings.length; k++) {
+        var R = g.rings[k];
+        if (Math.abs(rad - R) >= T / 2 + BR) continue;
+        var rel = (Math.atan2(b.y, b.x) - g.phi[k] - g.om[k] * wt) % TAU;
+        if (rel < 0) rel += TAU;
+        var s = Math.min(NB[k] - 1, Math.floor(rel / (TAU / NB[k]))), hp = g.hp[k][s];
+        if (!hp) continue;
+        var vr = (b.x * b.vx + b.y * b.vy) / rad;
+        if (!(rad < R ? vr > 0 : vr < 0)) continue;
+        b.vx -= 2 * vr * b.x / rad; b.vy -= 2 * vr * b.y / rad;
+        turn(b, (g.rand() - 0.5) * 0.24);
+        if (hp === STEEL) { g.events.push({ k: 'clank' }); break; }
+        if (--g.hp[k][s]) { g.events.push({ k: 'crack' }); break; }
+        if (has(g.L.regrow, k)) g.healing.push({ at: g.t + HEAL, k: k, s: s, hp: has(g.L.tough, k) ? 2 : 1 });
+        g.events.push({ k: 'break', team: tm, x: b.x, y: b.y });   // a broken brick = +1 ball
+        if (g.balls.length < MAXB) {
+          var c = ball(b.x, b.y, b.vx, b.vy, tm, g.t);
+          turn(c, (g.rand() < 0.5 ? -1 : 1) * (0.35 + 0.55 * g.rand()));
+          g.balls.push(c);
+        }
+        break;
+      }
+    }
+    if (g.t >= g.limit - 1e-9) {                    // clock out: furthest team wins
+      var d = g.passed[0] - g.passed[1];
+      finish(g, d > 0 ? 0 : d < 0 ? 1 : -1, false);
+    }
+  }
+
+  function turn(b, a) {
+    var c = Math.cos(a), s = Math.sin(a), x = b.vx;
+    b.vx = x * c - b.vy * s; b.vy = x * s + b.vy * c;
+  }
+
+  return { round: round, step: step, boost: boost, turned: turned, LEVELS: LEVELS, RINGS: RINGS, NB: NB, T: T, BR: BR,
+    HATCH: HATCH, BOOST_S: BOOST_S, STEEL: STEEL, DT: DT };
+})();
+// LOGIC-END
+</script>
+<script>
+(function () {
+'use strict';
+var TAU = Math.PI * 2;
+var TEAMS = [{ name: 'CYAN', c: '#27e0ff' }, { name: 'ORANGE', c: '#ffa032' }];
+var WALL = ['#7d7bff', '#9472f7', '#ab6aec', '#c562dc', '#df5ac6', '#f354aa', '#ff5c8a', '#ff6b6b'];
+var $ = function (id) { return document.getElementById(id); };
+var cv = $('c'), cx = cv.getContext('2d');
+var save = { level: 0, reached: 0, times: [], taught: false, muted: false };
+try { Object.assign(save, JSON.parse(localStorage.getItem('ballbreakout.v1')) || {}); } catch (e) {}
+function persist() { try { localStorage.setItem('ballbreakout.v1', JSON.stringify(save)); } catch (e) {} }
+
+var lv = 0, shownAt = [], g, pick = -1, state = 'pick', sparks = [], acc = 0, last = 0, lastTick = 0, lastPop = 0;
+
+// ---------- sound (made in code) ----------
+var ac = null;
+function audio() {
+  var A = window.AudioContext || window.webkitAudioContext;
+  if (!ac && A) ac = new A();
+  if (ac && ac.state !== 'running') ac.resume();
+}
+function tone(f, dur, type, vol, slide, delay) {
+  if (!ac || save.muted) return;
+  var t = ac.currentTime + (delay || 0), o = ac.createOscillator(), v = ac.createGain();
+  o.type = type; o.frequency.setValueAtTime(f, t);
+  if (slide) o.frequency.exponentialRampToValueAtTime(slide, t + dur);
+  v.gain.setValueAtTime(vol, t); v.gain.exponentialRampToValueAtTime(0.001, t + dur);
+  o.connect(v); v.connect(ac.destination); o.start(t); o.stop(t + dur);
+}
+
+// ---------- screens ----------
+function buttons(msg, list) {
+  $('msg').textContent = msg;
+  var box = $('btns'); box.textContent = '';
+  list.forEach(function (d) {
+    var b = document.createElement('button');
+    b.textContent = d[0]; if (d[1]) b.style.background = d[1]; b.onclick = d[2]; b.id = d[3] || '';
+    box.appendChild(b);
+  });
+}
+var touch = matchMedia('(pointer: coarse)').matches, TAP = touch ? 'Tap' : 'Click';
+function say(text) { return text.replace(/^Tap/, TAP); }
+function hud() { $('levels').textContent = 'Level ' + (lv + 1) + '/' + Game.LEVELS.length; }
+function newRound(n) {
+  if (n !== undefined) lv = n;
+  save.level = lv; persist();
+  g = Game.round(lv, 0); pick = -1; state = 'pick'; sparks = []; $('list').hidden = true;
+  $('clock').textContent = g.limit.toFixed(1); hud();
+  buttons(say(Game.LEVELS[lv].hint),
+    TEAMS.map(function (t, i) { return [t.name, t.c, function () { start(i); }]; }));
+}
+function start(i) {
+  audio(); g = Game.round(lv, i); pick = i; state = 'play'; acc = 0; lastTick = 0; shownAt = []; sparks = []; $('list').hidden = true;
+  buttons('', [['', TEAMS[i].c, useBoost, 'boost']]);
+  label(); tone(330, 0.15, 'triangle', 0.2, 660);
+}
+function retry() { if (state === 'over') start(pick); }
+function next() { if (state === 'over') newRound(Math.min(lv + 1, Game.LEVELS.length - 1)); }
+function useBoost() { audio(); if (state === 'play' && $('list').hidden && Game.boost(g, pick)) { shownAt.push(Math.ceil(g.t * 2 - 1e-6) / 2); label(); } }
+// First level, first time: the round waits until the player has boosted.
+function waiting() {
+  if (lv || save.taught || state !== 'play' || g.want[pick] || g.t < g.until[pick]) return false;
+  return (g.boosts[pick] === 2 && g.t >= 2.5 - 1e-6) || (g.boosts[pick] === 1 && g.t >= 4 - 1e-6);
+}
+function label() {
+  var b = $('boost'); if (!b) return;
+  var on = g.t < g.until[pick];
+  b.textContent = on ? 'BOOSTING!' : g.want[pick] ? 'READY...' : 'BOOST x' + g.boosts[pick];
+  b.disabled = on || g.want[pick] || g.boosts[pick] < 1;
+  b.classList.toggle('go', waiting());
+  var text = g.t < g.until[1 - pick] ? TEAMS[1 - pick].name + ' is boosting!' : 'You are ' + TEAMS[pick].name + ' (white dot). First ball out wins.';
+  if (!lv && !save.taught) {
+    if (waiting()) text = say(g.boosts[pick] === 2 ? 'Tap BOOST: your balls run faster.' : 'Tap BOOST again. Break out!');
+    else if (g.boosts[pick] === 2) text = 'Balls smash bricks. Each brick: one more ball.';
+    else text = on ? 'Faster! More bricks, more balls.' : 'First ball past the last wall wins.';
+  }
+  if ($('msg').textContent !== text) $('msg').textContent = text;
+}
+function over() {
+  state = 'over';
+  var won = g.winner === pick, last = lv === Game.LEVELS.length - 1, msg;
+  if (g.winner < 0) msg = 'Time! Dead level: not a win.';
+  else msg = (g.escaped ? TEAMS[g.winner].name + ' escaped' : 'Time! ' + TEAMS[g.winner].name + ' got further') + (won ? '. You win!' : '. You lose.');
+  if (!lv) save.taught = true;
+  var record = false;
+  if (won) {
+    record = save.times[lv] > 0 && g.t < save.times[lv];
+    if (!save.times[lv] || g.t < save.times[lv]) save.times[lv] = Math.round(g.t * 10) / 10;
+    save.reached = Math.max(save.reached, Math.min(lv + 1, Game.LEVELS.length - 1));
+    if (last) msg = 'All ' + Game.LEVELS.length + ' levels beaten!';
+  } else if (shownAt.length) msg += ' You boosted at ' + shownAt.map(function (t) { return (g.limit - t).toFixed(1); }).join(' and ') + '.';
+  else msg += ' Try boosting.';
+  (won ? [523, 659, 784, 1047] : [300, 250, 200]).forEach(function (f, i) { tone(f, 0.22, 'triangle', 0.22, 0, i * 0.12); });
+  persist();
+  var again = ['Retry', won ? '#8d90ad' : '', retry, 'retry'];
+  buttons(msg, won && !last ? [again, ['Next level', '', next, 'next']] : [again]);
+  return { won: won, record: record };
+}
+function levelList() {
+  var box = $('list');
+  if (!box.hidden) { box.hidden = true; return; }
+  box.textContent = '';
+  Game.LEVELS.forEach(function (_, i) {
+    var b = document.createElement('button'), note = document.createElement('small');
+    b.textContent = i + 1; b.disabled = i > save.reached; b.className = 'lvl';
+    note.textContent = save.times[i] ? '★ ' + save.times[i].toFixed(1) + 's' : i > save.reached ? 'locked' : 'play';
+    b.appendChild(note); b.onclick = function () { newRound(i); };
+    box.appendChild(b);
+  });
+  box.hidden = false;
+}
+
+function events() {
+  g.events.splice(0).forEach(function (e) {
+    if (e.k === 'break') {
+      for (var i = 0; i < 6; i++) sparks.push({ x: e.x, y: e.y, vx: (Math.random() - 0.5) * 260, vy: (Math.random() - 0.5) * 260, life: 0.5, c: TEAMS[e.team].c });
+      if (g.t - lastPop > 0.05) { lastPop = g.t; tone(e.team ? 440 : 587, 0.09, 'sine', 0.16, e.team ? 620 : 830); }
+    } else if (e.k === 'boost') tone(160, 0.35, 'sawtooth', 0.12, 640);
+    else if (e.k === 'clank' || e.k === 'crack') { if (g.t - lastPop > 0.08) { lastPop = g.t; tone(e.k === 'clank' ? 1500 : 220, 0.05, 'square', 0.05); } }
+    else over();
+  });
+  if (g.t < lastPop) lastPop = 0;
+}
+
+// ---------- drawing ----------
+function draw() {
+  if (+$('balls').textContent !== g.balls.length) $('balls').textContent = g.balls.length;
+  var dpr = Math.min(2, window.devicePixelRatio || 1), w = cv.clientWidth, h = cv.clientHeight;
+  if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(h * dpr)) { cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); }
+  var k = Math.min(w, h) / (2 * g.rings[g.rings.length - 1] + 70) * dpr;
+  cx.setTransform(1, 0, 0, 1, 0, 0); cx.clearRect(0, 0, cv.width, cv.height);
+  cx.setTransform(k, 0, 0, k, cv.width / 2, cv.height / 2);
+  var wt = Game.turned(g, g.t);
+  g.rings.forEach(function (R, r) {
+    var seg = TAU / Game.NB[r], gap = 5 / R, regrows = (g.L.regrow || []).indexOf(r) >= 0;
+    for (var i = 0; i < Game.NB[r]; i++) {
+      var hp = g.hp[r][i];
+      if (!hp) continue;
+      var a = g.phi[r] + g.om[r] * wt + i * seg;
+      var arc = function (radius, width, colour, dash) {
+        cx.lineWidth = width; cx.strokeStyle = colour; cx.setLineDash(dash || []);
+        cx.beginPath(); cx.arc(0, 0, radius, a + gap, a + seg - gap); cx.stroke();
+      };
+      if (hp === Game.STEEL) { arc(R, Game.T, '#8d93a6'); arc(R, 4, '#e8ecf5', [3, 14]); continue; }
+      arc(R, Game.T, WALL[r]);
+      if (hp === 2) { arc(R + 4, 3, '#fff'); arc(R - 4, 3, '#fff'); }   // two hits: striped
+      if (regrows) arc(R, 4, '#0a0b14', [12, 9]);                      // grows back: dashed
+    }
+  });
+  cx.setLineDash([]);
+  sparks.forEach(function (p) { cx.globalAlpha = Math.max(0, p.life * 2); cx.fillStyle = p.c; cx.fillRect(p.x - 3, p.y - 3, 6, 6); });
+  cx.globalAlpha = 1;
+  g.balls.forEach(function (b) {
+    var grow = state === 'pick' ? 1 : Math.min(1, (g.t - b.born) / Game.HATCH), rad = Game.BR * (0.35 + 0.65 * grow);
+    var on = g.t < g.until[b.team];
+    cx.fillStyle = TEAMS[b.team].c;
+    if (on) { cx.globalAlpha = 0.3; cx.beginPath(); cx.arc(b.x, b.y, rad * 2, 0, TAU); cx.fill(); cx.globalAlpha = 1; }
+    cx.beginPath(); cx.arc(b.x, b.y, rad, 0, TAU); cx.fill();
+    if (b.team === pick) { cx.fillStyle = '#fff'; cx.beginPath(); cx.arc(b.x, b.y, rad * 0.4, 0, TAU); cx.fill(); } // your balls have a white dot
+  });
+}
+
+function tick(dt) {
+  if (state === 'play' && $('list').hidden) {
+    acc += dt;
+    while (acc >= Game.DT && !g.over) {
+      if (waiting()) { acc = 0; break; }
+      Game.step(g); acc -= Game.DT;
+    }
+    var left = Math.max(0, g.limit - g.t);
+    $('clock').textContent = left.toFixed(1);
+    var s = Math.ceil(left);
+    if (s <= 5 && s > 0 && s !== lastTick) { lastTick = s; tone(1200, 0.05, 'square', 0.08); }
+    label(); events();
+  }
+  sparks = sparks.filter(function (p) { p.life -= dt; p.x += p.vx * dt; p.y += p.vy * dt; return p.life > 0; });
+}
+document.addEventListener('visibilitychange', function () { if (ac) ac[document.hidden ? 'suspend' : 'resume'](); });
+function frame(now) {
+  tick(document.hidden ? 0 : Math.min(0.05, (now - last) / 1000 || 0)); last = now;
+  draw(); requestAnimationFrame(frame);
+}
+
+$('levels').onclick = levelList;
+cv.onclick = function () { if (state === 'pick') start(0); };   // a tap on the picture starts too
+$('mute').onclick = function () { save.muted = !save.muted; persist(); this.textContent = save.muted ? 'Sound off' : 'Sound on'; audio(); };
+if (save.muted) $('mute').textContent = 'Sound off';
+addEventListener('keydown', function (e) {
+  if (e.key === 'm') $('mute').click();
+  if (e.key === 'l') levelList();
+  if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); if (e.repeat) return; if (state === 'play') useBoost(); else if (state === 'over') ($('next') || $('retry')).click(); }
+  if (state === 'pick' && (e.key === '1' || e.key === '2')) start(+e.key - 1);
+});
+newRound(Math.min(save.level, save.reached));
+requestAnimationFrame(frame);
+window.__bb = { get state() { return state; }, get g() { return g; }, get level() { return lv; }, get pick() { return pick; } };
+})();
+</script>
+
+</body>
+</html>

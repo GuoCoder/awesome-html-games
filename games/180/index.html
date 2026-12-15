@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Bumper Bloom</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+html,body{height:100%;overflow:hidden;background:#0d0f1c;color:#eef0ff;font:600 16px system-ui,sans-serif}
+body{display:flex;flex-direction:column;height:100vh;height:100dvh}
+header,footer{flex:none;display:flex;align-items:center;justify-content:center;gap:8px;padding:8px;width:100%;max-width:520px;margin:0 auto}
+button{min-width:48px;height:48px;padding:0 14px;border:1px solid #3a3f66;border-radius:14px;background:#1a1d33;color:#eef0ff;font:inherit;cursor:pointer;touch-action:manipulation}
+button:active{transform:scale(.95)}
+button:disabled{opacity:.35;cursor:default}
+#title{flex:1;text-align:center;line-height:1.25;min-width:0}
+#title small{display:block;font-weight:500;font-size:13px;color:#9ba1cf}
+#drop{flex:1;background:#7dffb2;border-color:#7dffb2;color:#08251a;font-size:20px;letter-spacing:.06em}
+#drop.pulse{animation:p 1s infinite}
+@keyframes p{50%{box-shadow:0 0 0 7px #7dffb244}}
+#stage{flex:1;min-height:0;position:relative}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+#win{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(280px,90%);background:#171a30f2;border:1px solid #7dffb2;border-radius:20px;padding:20px;text-align:center;display:none}
+#win b{display:block;font-size:24px}
+#stars{font-size:44px;color:#ffd35c;letter-spacing:6px}
+#win p{color:#9ba1cf;font-weight:500;margin-bottom:14px}
+#win button{margin:0 4px}
+#next{background:#7dffb2;color:#08251a;border-color:#7dffb2}
+</style>
+</head>
+<body>
+<header>
+  <button id="prev" aria-label="Previous level">&#8249;</button>
+  <div id="title"><span id="name"></span><small id="info"></small></div>
+  <button id="nxt" aria-label="Next level">&#8250;</button>
+  <button id="mute" aria-label="Sound on or off">&#9834;</button>
+</header>
+<div id="stage">
+  <canvas id="c" aria-label="Game field: draw bumpers here"></canvas>
+  <div id="win" role="dialog"><b id="wintitle">In bloom!</b><div id="stars"></div><p id="winink"></p><button id="again">Use less ink</button><button id="next">Next &#8250;</button></div>
+</div>
+<footer>
+  <button id="undo">Undo</button>
+  <button id="clear">Clear</button>
+  <button id="drop">DROP</button>
+</footer>
+<script>
+//SIM-START  (pure physics and level data; selfcheck.js runs this same code in node)
+const W=360,H=600,DT=1/240,G=700,R0=9,GROW=1.5,RMAX=24,MAXB=3,MAXLEN=170;
+// balls [x,y]; goal {x,y,fit,a(amplitude),p(period)}; walls [x1,y1,x2,y2]; ink = limit; par = ink for 3 stars
+const LEVELS=[
+ {name:'First bounce',tip:'Every bounce makes the ball grow',balls:[[90,60]],goal:{x:285,y:470,fit:26},walls:[]},
+ {name:'Other way',tip:'Too big for the ring? Bounce less',balls:[[280,60]],goal:{x:70,y:440,fit:18},walls:[]},
+ {name:'The wall',tip:'New: walls',balls:[[70,60]],goal:{x:290,y:520,fit:20},walls:[[180,260,180,600]]},
+ {name:'Under the shelf',tip:'Go around the shelf',balls:[[110,60]],goal:{x:110,y:500,fit:20},walls:[[40,300,200,300]]},
+ {name:'Slider',tip:'New: the ring moves after DROP',balls:[[70,60]],goal:{x:230,y:500,fit:20,a:90,p:4},walls:[]},
+ {name:'Tight fit',tip:'A small ring: only a few bounces',balls:[[60,60]],goal:{x:300,y:480,fit:13},walls:[[150,370,230,370]]},
+ {name:'Last drop of ink',tip:'New: limited ink',balls:[[100,60]],goal:{x:300,y:420,fit:18},walls:[],ink:60},
+ {name:'Twins',tip:'New: both balls must get in',balls:[[60,60],[300,60]],goal:{x:180,y:500,fit:22},walls:[]},
+ {name:'Moving gate',tip:'A wall and a moving ring',balls:[[300,60]],goal:{x:100,y:520,fit:19,a:60,p:3},walls:[[180,330,180,450]]},
+ {name:'Split twins',tip:'Two balls, one post',balls:[[70,60],[290,60]],goal:{x:250,y:520,fit:22},walls:[[180,200,180,330]]},
+ {name:'Thrifty slider',tip:'Moving ring, little ink',balls:[[300,60]],goal:{x:130,y:480,fit:18,a:80,p:3.5},walls:[],ink:70},
+ {name:'Full bloom',tip:'Everything at once',balls:[[60,60],[300,110]],goal:{x:180,y:520,fit:23,a:40,p:4},walls:[[130,300,230,300]],ink:150},
+];
+const goalX=(g,t)=>g.x+(g.a?g.a*Math.sin(2*Math.PI*t/g.p):0);
+const lineLen=p=>p.reduce((s,q,i)=>i?s+Math.hypot(q[0]-p[i-1][0],q[1]-p[i-1][1]):0,0);
+// a drawn line is spaced evenly and smoothed, so a shaky hand bounces the ball the way the line looks
+function smooth(p){
+  const L=lineLen(p),n=Math.max(2,Math.round(L/6)),seg=i=>Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]);
+  let q=[],i=1,done=0;
+  for(let k=0;k<=n;k++){
+    const t=L*k/n;while(i<p.length-1&&done+seg(i)<t)done+=seg(i++);
+    const u=Math.min(1,(t-done)/(seg(i)||1));q.push([0,1].map(m=>p[i-1][m]+(p[i][m]-p[i-1][m])*u));
+  }
+  for(let k=0;k<12;k++)q=q.map((c,j)=>j&&j<n?[0,1].map(m=>(q[j-1][m]+2*c[m]+q[j+1][m])/4):c);
+  return q;
+}
+const inkOf=b=>b.reduce((s,p)=>s+lineLen(p),0);
+function newSim(level,bumpers){
+  const segs=[];
+  for(const w of level.walls)segs.push([w[0],w[1],w[2],w[3],-1]);
+  bumpers.forEach((p,k)=>{for(let i=1;i<p.length;i++)segs.push([p[i-1][0],p[i-1][1],p[i][0],p[i][1],k])});
+  return {level,segs,t:0,state:'run',balls:level.balls.map(b=>({x:b[0],y:b[1],vx:0,vy:0,r:R0,n:0,cool:0,in:false,out:false}))};
+}
+// one fixed step; returns events [{type:'bounce'|'in'|'full', ball, bumper}]
+function step(s){
+  const ev=[],g=s.level.goal;s.t+=DT;
+  const gx=goalX(g,s.t);
+  for(const b of s.balls){
+    if(b.in||b.out)continue;
+    b.vy+=G*DT;b.x+=b.vx*DT;b.y+=b.vy*DT;b.cool-=DT;
+    let hit=0,hk=-1;
+    for(const [x1,y1,x2,y2,k] of s.segs){
+      const dx=x2-x1,dy=y2-y1,u=Math.max(0,Math.min(1,((b.x-x1)*dx+(b.y-y1)*dy)/(dx*dx+dy*dy||1)));
+      let nx=b.x-x1-dx*u,ny=b.y-y1-dy*u;const d=Math.hypot(nx,ny),min=b.r+4;
+      if(d>=min||d===0)continue;
+      nx/=d;ny/=d;b.x+=nx*(min-d);b.y+=ny*(min-d);
+      const vn=b.vx*nx+b.vy*ny;
+      if(vn<0){const e=vn<-60?(k<0?.7:.85):0;b.vx-=(1+e)*vn*nx;b.vy-=(1+e)*vn*ny;if(-vn>hit){hit=-vn;hk=k}}
+    }
+    if(b.x<b.r){b.x=b.r;if(b.vx<0){hit=Math.max(hit,-b.vx);b.vx*=-.7}}
+    if(b.x>W-b.r){b.x=W-b.r;if(b.vx>0){hit=Math.max(hit,b.vx);b.vx*=-.7}}
+    if(hit>60&&b.cool<=0){b.cool=.1;b.n++;b.r=Math.min(RMAX,b.r+GROW);ev.push({type:'bounce',ball:b,bumper:hk})}
+    const d=Math.hypot(b.x-gx,b.y-g.y),ring=g.fit+7;
+    if(b.r<=g.fit){if(d<ring){b.in=true;ev.push({type:'in',ball:b})}}
+    else if(d<ring+b.r&&d>0){ // too big: the ring is solid
+      const nx=(b.x-gx)/d,ny=(b.y-g.y)/d,vn=b.vx*nx+b.vy*ny;b.x=gx+nx*(ring+b.r);b.y=g.y+ny*(ring+b.r);
+      if(vn<0){b.vx-=1.6*vn*nx;b.vy-=1.6*vn*ny;if(b.cool<=0){b.cool=.4;ev.push({type:'full',ball:b})}}
+    }
+    if(b.y>H+40)b.out=true;
+  }
+  if(s.balls.every(b=>b.in))s.state='win';
+  else if(s.balls.some(b=>b.out)||s.t>10)s.state='lose';
+  return ev;
+}
+function play(level,bumpers){const s=newSim(level,bumpers);while(s.state==='run')step(s);return s}
+const starsFor=(level,ink)=>ink<=level.par*1.6?3:ink<=level.par*2.6?2:1;
+const PAR=[41,31,46,63,40,37,34,195,33,141,34,121];/*PAR*/
+LEVELS.forEach((l,i)=>l.par=PAR[i]);
+//SIM-END
+
+const $=id=>document.getElementById(id),cv=$('c'),ctx=cv.getContext('2d');
+const COL=['#7dffb2','#5cd2ff','#ff7bd0'],BALL=['#ffd35c','#ff8a5c'],NOTES=[262,294,330,392,440,523,587,659,784,880,1047];
+let save={};try{save=JSON.parse(localStorage.getItem('bumperbloom'))||{}}catch(e){}
+const store=()=>{try{localStorage.setItem('bumperbloom',JSON.stringify(save))}catch(e){}};
+let li=Math.min(LEVELS.length-1,save.at||0),L,bumpers,cur=null,sim=null,trail=[],fx=[],flash=[],msg='',msgT=0,view={s:1,x:0,y:0},ac=null,mute=!!save.mute,acc=0,last=0;
+
+function note(f,d=.18,type='triangle',vol=.15){
+  if(mute||!ac)return;const o=ac.createOscillator(),a=ac.createGain(),t=ac.currentTime;
+  o.type=type;o.frequency.value=f;a.gain.setValueAtTime(vol,t);a.gain.exponentialRampToValueAtTime(.001,t+d);
+  o.connect(a).connect(ac.destination);o.start(t);o.stop(t+d);
+}
+function wake(){if(!ac){const A=window.AudioContext||window.webkitAudioContext;if(A)ac=new A()}else if(ac.state==='suspended')ac.resume()}
+function load(i){
+  li=i;L=LEVELS[i];bumpers=[];cur=null;sim=null;trail=[];fx=[];msg='';save.at=i;store();ui();
+}
+function ui(){
+  const running=sim&&sim.state==='run';
+  $('name').textContent=`${li+1}/${LEVELS.length}  ${L.name}`;
+  const used=Math.round(inkOf(bumpers)+(cur?lineLen(cur):0)),best=save['s'+li]||0;
+  $('info').textContent=(L.ink?`ink ${Math.max(0,L.ink-used)} left`:`ink used ${used}`)+'  ·  '+'★'.repeat(best)+'☆'.repeat(3-best);
+  $('prev').disabled=!li;$('nxt').disabled=li===LEVELS.length-1;
+  $('undo').disabled=$('clear').disabled=!bumpers.length;
+  $('drop').textContent=running?'STOP':'DROP';
+  $('drop').classList.toggle('pulse',!running&&!sim&&bumpers.length>=L.balls.length);
+  $('mute').textContent=mute?'✕':'♪';
+  if(!sim||sim.state!=='win')$('win').style.display='none';
+}
+const stop=()=>{if(sim){sim=null;fx=[]}};
+function drop(){
+  wake();
+  if(sim&&sim.state==='run'){stop();ui();return}
+  cur=null;sim=newSim(L,bumpers);trail=sim.balls.map(()=>[]);acc=0;msg='';ui();
+}
+function finish(){
+  if(sim.state==='win'){
+    const ink=inkOf(bumpers),n=starsFor(L,ink);
+    save['s'+li]=Math.max(save['s'+li]||0,n);store();ui();
+    const end=li===LEVELS.length-1,total=LEVELS.reduce((a,_,i)=>a+(save['s'+i]||0),0);
+    $('wintitle').textContent=end?'Full bloom!':'In bloom!';
+    $('stars').textContent='★'.repeat(n)+'☆'.repeat(3-n);
+    $('winink').textContent=`Ink ${Math.round(ink)}`+(n<3?` · 3 stars at ${Math.floor(L.par*1.6)}`:'')+(end?` · ${total}/${LEVELS.length*3} stars`:'');
+    $('next').textContent=end?'Level 1 ›':'Next ›';
+    $('win').style.display='block';
+    [0,1,2,3].forEach(i=>setTimeout(()=>note(NOTES[5+i*1]*1,.35),i*90));
+    for(let i=0;i<60;i++){const a=Math.random()*7,v=60+Math.random()*220;fx.push({x:goalX(L.goal,sim.t),y:L.goal.y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-80,life:1.2,c:COL[i%3]})}
+  }else{
+    msg=sim.balls.some(b=>b.r>L.goal.fit)?'Grew too big! Bounce less':'Missed! Change a bumper';msgT=2.5;
+    note(130,.3,'sine',.2);sim=null;ui();
+  }
+}
+
+function pos(e){const r=cv.getBoundingClientRect();return [Math.max(4,Math.min(W-4,(e.clientX-r.left-view.x)/view.s)),Math.max(4,Math.min(H-4,(e.clientY-r.top-view.y)/view.s))].map(v=>Math.round(v*10)/10)}
+cv.addEventListener('pointerdown',e=>{
+  e.preventDefault();wake();
+  if(sim&&sim.state==='win')return;
+  stop();msg='';cv.setPointerCapture(e.pointerId);cur=[pos(e)];ui();
+});
+cv.addEventListener('pointermove',e=>{
+  if(!cur)return;
+  const p=pos(e),q=cur[cur.length-1],d=Math.hypot(p[0]-q[0],p[1]-q[1]);if(d<3)return;
+  // the oldest bumper makes room for a fourth, so its ink is free again
+  const spent=inkOf(bumpers.length<MAXB?bumpers:bumpers.slice(1));
+  const room=Math.min(MAXLEN,L.ink?L.ink-spent:MAXLEN)-lineLen(cur);if(room<=0)return;
+  const k=Math.min(1,room/d);cur.push([q[0]+(p[0]-q[0])*k,q[1]+(p[1]-q[1])*k]);ui();
+});
+function end(){
+  if(!cur)return;
+  if(lineLen(cur)>=12){bumpers.push(smooth(cur));if(bumpers.length>MAXB)bumpers.shift();note(392,.1)}
+  cur=null;ui();
+}
+cv.addEventListener('pointerup',end);cv.addEventListener('pointercancel',end);
+$('drop').onclick=drop;
+$('undo').onclick=()=>{stop();bumpers.pop();ui()};
+$('clear').onclick=()=>{stop();bumpers=[];trail=[];ui()};
+$('prev').onclick=()=>load(li-1);
+$('nxt').onclick=()=>load(li+1);
+$('next').onclick=()=>load((li+1)%LEVELS.length);
+$('again').onclick=()=>{sim=null;bumpers=[];fx=[];ui()};
+$('mute').onclick=()=>{mute=!mute;save.mute=mute;store();wake();ui()};
+addEventListener('keydown',e=>{
+  if(e.code==='Space'||e.key==='Enter'){e.preventDefault();if(sim&&sim.state==='win')$('next').click();else drop()}
+  if(e.key==='z'||e.key==='Backspace')$('undo').click();
+});
+
+function stroke(p,color,w){
+  ctx.strokeStyle=color;ctx.lineWidth=w;ctx.lineCap=ctx.lineJoin='round';ctx.beginPath();
+  p.forEach((q,i)=>i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1]));ctx.stroke();
+}
+function circle(x,y,r,fill,line,w){ctx.beginPath();ctx.arc(x,y,r,0,7);if(fill){ctx.fillStyle=fill;ctx.fill()}if(line){ctx.strokeStyle=line;ctx.lineWidth=w||2;ctx.stroke()}}
+function text(t,y,size,color){ctx.font=`700 ${size}px system-ui,sans-serif`;ctx.textAlign='center';ctx.fillStyle=color;ctx.fillText(t,W/2,y)}
+
+function draw(now){
+  const dpr=devicePixelRatio||1,cw=cv.clientWidth,ch=cv.clientHeight;
+  if(cv.width!==Math.round(cw*dpr)||cv.height!==Math.round(ch*dpr)){cv.width=Math.round(cw*dpr);cv.height=Math.round(ch*dpr)}
+  const s=Math.min((cw-12)/W,ch/H);view={s,x:(cw-W*s)/2,y:(ch-H*s)/2};
+  ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,cv.width,cv.height);
+  ctx.setTransform(dpr*s,0,0,dpr*s,dpr*view.x,dpr*view.y);
+  ctx.fillStyle='#131629';ctx.beginPath();ctx.roundRect(0,0,W,H,18);ctx.fill();
+  ctx.save();ctx.clip();
+  for(let y=30;y<H;y+=30)for(let x=30;x<W;x+=30){ctx.fillStyle='#232747';ctx.fillRect(x-1,y-1,2,2)}
+  text(L.tip,24,14,'#9ba1cf');
+  const g=L.goal,t=sim?sim.t:0,gx=goalX(g,t),won=sim&&sim.state==='win';
+  if(g.a){ctx.setLineDash([3,8]);stroke([[g.x-g.a,g.y],[g.x+g.a,g.y]],'#4a5088',3);ctx.setLineDash([])}
+  // ring: a flower that opens when the balls arrive
+  for(let i=0;i<8;i++){const a=i*Math.PI/4+now/3000,d=g.fit+(won?16:10);circle(gx+Math.cos(a)*d,g.y+Math.sin(a)*d,won?9:5,won?COL[2]:'#ff7bd088')}
+  circle(gx,g.y,g.fit+7,'#2a1836','#ff7bd0',3);
+  ctx.setLineDash([4,4]);circle(gx,g.y,g.fit,null,'#ff7bd099',1.5);ctx.setLineDash([]);
+  for(const w of L.walls){stroke([[w[0],w[1]],[w[2],w[3]]],'#8a90c0',8)}
+  bumpers.forEach((p,k)=>{const lit=Math.max(0,(flash[k]||0)-now)/180;stroke(p,COL[k]+'44',13+lit*14);stroke(p,lit?'#fff':COL[k],8)});
+  if(cur&&cur.length>1)stroke(cur,'#ffffff',8);
+  trail.forEach((tr,i)=>tr.forEach((p,j)=>{if(j%2===0)circle(p[0],p[1],2,BALL[i]+(sim?'aa':'55'))}));
+  const balls=sim?sim.balls:L.balls.map(b=>({x:b[0],y:b[1],r:R0,n:0}));
+  balls.forEach((b,i)=>{
+    if(b.out)return;
+    const x=b.in?gx+(i?6:-6)*(balls.length-1):b.x,y=b.in?g.y:b.y;
+    if(!sim){ctx.setLineDash([2,7]);stroke([[x,y+16],[x,y+60]],BALL[i],3);ctx.setLineDash([])}
+    circle(x,y,b.r+5,BALL[i]+'33');circle(x,y,b.r,BALL[i],b.r>g.fit?'#ff4d5e':'#fff',b.r>g.fit?3:1.5);
+    circle(x-b.r*.3,y-b.r*.3,b.r*.25,'#fff9');
+  });
+  for(const p of fx){ctx.globalAlpha=Math.max(0,Math.min(1,p.life));circle(p.x,p.y,p.s||3.5,p.c)}
+  ctx.globalAlpha=1;
+  if(msg)text(msg,H/2,21,'#ffd35c');
+  if(li===0&&!sim&&!bumpers.length&&!cur){ // first-run coach: a finger draws an example curve
+    // this exact curve wins level 1, with room for a shaky hand
+    const G1=[[67,397],[70,409],[74,419],[80,428],[87,435],[96,440],[105,443],[116,445],[129,445]];
+    const pts=G1.slice(0,2+Math.floor(Math.min(1,(now%2000)/1400)*(G1.length-2)));
+    ctx.setLineDash([2,12]);stroke(pts,'#fff',6);ctx.setLineDash([]);
+    const tip=pts[pts.length-1];circle(tip[0],tip[1],13,'#ffffff55','#fff',2);
+    text('Draw a curve to bounce the ball',160,19,'#fff');text('into the flower, then press DROP',186,19,'#fff');
+  }else if(li===0&&!sim&&bumpers.length)text('Now press DROP ▼',H-30,21,'#7dffb2');
+  ctx.restore();
+}
+document.addEventListener('visibilitychange', function () { if (ac) ac[document.hidden ? 'suspend' : 'resume'](); });
+function frame(now){
+  const dt=document.hidden?0:Math.min(.05,(now-last)/1000||0);last=now;
+  if(sim&&sim.state==='run'){
+    acc+=dt;
+    while(acc>=DT&&sim.state==='run'){
+      acc-=DT;
+      for(const e of step(sim)){
+        const b=e.ball;
+        if(e.type==='bounce'){note(NOTES[Math.min(NOTES.length-1,b.n-1)]);if(e.bumper>=0)flash[e.bumper]=now+180;
+          for(let i=0;i<8;i++){const a=i*.8;fx.push({x:b.x,y:b.y,vx:Math.cos(a)*110,vy:Math.sin(a)*110,life:.45,c:COL[Math.max(0,e.bumper)],s:2.5})}}
+        else if(e.type==='in')note(880,.3);
+        else note(110,.12,'square',.08);
+      }
+      const k=Math.round(sim.t/DT);
+      if(k%8===0)sim.balls.forEach((b,i)=>{if(!b.in&&!b.out)trail[i].push([b.x,b.y])});
+    }
+    if(sim.state!=='run')finish();
+  }
+  if(msg&&(msgT-=dt)<=0)msg='';
+  fx=fx.filter(p=>(p.life-=dt)>0);for(const p of fx){p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=250*dt}
+  draw(now);requestAnimationFrame(frame);
+}
+load(li);requestAnimationFrame(frame);
+</script>
+
+</body>
+</html>
