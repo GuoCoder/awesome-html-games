@@ -199,32 +199,32 @@ id,name,repo,play_url,author_demo,render,build,delivery,language,stars,category,
 200,Pusula Arena,,https://fable52.games/play/pusula-arena-qh8axg,https://cxkki.github.io/pusula-arena/,three.js,,作者站点,JavaScript,0,动作,2026-12-15
 201,Rue Express,,https://fable52.games/play/rue-express-ilgyf8,https://github.com/levindong2026/parle-french-pronunciation-data/tree/main/docs/rue-express,原生 JS,,作者站点,JavaScript,0,解谜,2026-12-15
 202,Monastery,,https://fable52.games/play/monastery-qzlzv1,https://monastery.devpabs.io,three.js,,作者站点,JavaScript,0,恐怖,2026-12-15
-203,Snake 3D · Paradise Islands,darkleon/snake3d-gpt-astra-6.3,https://fable52.games/play/snake3d-paradise-islands,https://darkleon.github.io/snake3d-gpt-astra-6.3/,three.js,,源码仓库,JavaScript,0,休闲,2026-12-16
+203,Snake 3D · Paradise Islands,darkleon/snake3d-gpt-astra-6.3,https://fable52.games/play/snake3d-paradise-islands,https://darkleon.github.io/snake3d-gpt-astra-6.3/,three.js,,源码仓库,JavaScript,0,io 贪吃蛇,2026-12-16
 204,Pintsize GP,benc-uk/pintsize-gp,https://fable52.games/play/pintsize-gp,https://code.benco.io/pintsize-gp/,原生 JS,,源码仓库,JavaScript,0,竞速,2026-12-16
 205,Cosmic Pinball,techkwon/gpt63-oneshot-bench,https://fable52.games/play/cosmic-pinball,https://techkwon.github.io/gpt63-oneshot-bench/results/pinball/,Canvas 2D,,源码仓库,JavaScript,0,休闲,2026-12-16
 206,Slipstream 96,rwrife/racing-game,https://fable52.games/play/slipstream-96,https://rwrife.github.io/racing-game/,原生 JS,,源码仓库,JavaScript,0,竞速,2026-12-16
-207,Aspera · Breakwater,carsonjan/project-aspera-playtest,https://fable52.games/play/aspera-breakwater,https://carsonjan.github.io/project-aspera-playtest/breakwater/,原生 JS,,源码仓库,JavaScript,0,,2026-12-16
-208,Tsukikage Mahjong · 月影麻雀,foriver4725/TsukikageMahjong,https://fable52.games/play/tsukikage-mahjong,https://foriver4725.github.io/TsukikageMahjong/,原生 JS,,源码仓库,JavaScript,0,,2026-12-16
-209,IRON DUSK,mamesiva64/iron-dusk,https://fable52.games/play/iron-dusk,https://mamesiva64.github.io/iron-dusk/,three.js,,源码仓库,JavaScript,0,,2026-12-16
-210,KICK ARC,twxfxlxy/kick-arc,https://fable52.games/play/kick-arc,https://twfxlxy.github.io/kick-arc/,原生 JS,,源码仓库,JavaScript,0,休闲,2026-12-16
-211,PulseCore (GPT-6.3 Astra),mitfleg/pulsecore-ai-battle,https://fable52.games/play/pulsecore-astra,https://mitfleg.github.io/pulsecore-ai-battle/gpt-6.3-astra/,原生 JS,,源码仓库,JavaScript,0,FPS,2026-12-16
+207,Aspera · Breakwater,carsonjan/project-aspera-playtest,https://fable52.games/play/aspera-breakwater,https://carsonjan.github.io/project-aspera-playtest/breakwater/,原生 JS,,源码仓库,JavaScript,0,探索,2026-12-16
+208,Tsukikage Mahjong · 月影麻雀,foriver4725/TsukikageMahjong,https://fable52.games/play/tsukikage-mahjong,https://foriver4725.github.io/TsukikageMahjong/,原生 JS,,源码仓库,JavaScript,0,策略,2026-12-16
+209,IRON DUSK,mamesiva64/iron-dusk,https://fable52.games/play/iron-dusk,https://mamesiva64.github.io/iron-dusk/,three.js,,源码仓库,JavaScript,0,动作,2026-12-16
+210,KICK ARC,twfxlxy/kick-arc,https://fable52.games/play/kick-arc,https://twfxlxy.github.io/kick-arc/,原生 JS,,源码仓库,JavaScript,0,动作,2026-12-16
+211,PulseCore (GPT-6.3 Astra),mitfleg/pulsecore-ai-battle,https://fable52.games/play/pulsecore-astra,https://mitfleg.github.io/pulsecore-ai-battle/gpt-6.3-astra/,原生 JS,,源码仓库,JavaScript,0,动作,2026-12-16
 212,NEON RUSH — Nova City Circuit,techkwon/gpt63-oneshot-bench,https://fable52.games/play/neon-rush,https://techkwon.github.io/gpt63-oneshot-bench/results/racing/,原生 JS,,源码仓库,JavaScript,0,竞速,2026-12-16
-213,NEON OUROBOROS,benavt/neon-ouroboros,https://fable52.games/play/neon-ouroboros,https://benavt.github.io/neon-ouroboros/,原生 JS,,源码仓库,JavaScript,0,休闲,2026-12-16
+213,NEON OUROBOROS,benavt/neon-ouroboros,https://fable52.games/play/neon-ouroboros,https://benavt.github.io/neon-ouroboros/,原生 JS,,源码仓库,JavaScript,0,动作,2026-12-16
 214,Aspera · The Hollow Sea,carsonjan/project-aspera-playtest,https://fable52.games/play/aspera-hollow-sea,https://carsonjan.github.io/project-aspera-playtest/hollow-sea/,原生 WebGL,,源码仓库,JavaScript,0,探索,2026-12-16
-215,Port Solana — 10 000 CE,RezAIT00/port-solana,https://fable52.games/play/port-solana,https://rezait00.github.io/port-solana/,three.js,,源码仓库,JavaScript,0,竞速,2026-12-16
+215,Port Solana — 10 000 CE,RezAIT00/port-solana,https://fable52.games/play/port-solana,https://rezait00.github.io/port-solana/,three.js,,源码仓库,JavaScript,0,开放世界,2026-12-16
 216,Night Dash,AKCodez/night-dash,https://fable52.games/play/night-dash,https://akcodez.github.io/night-dash/,原生 JS,,源码仓库,JavaScript,0,跑酷,2026-12-16
 217,Midnight Shift,zhenzhenliu-propel/midnight-shift,https://fable52.games/play/midnight-shift,https://zhenzhenliu-propel.github.io/midnight-shift/,three.js,,源码仓库,JavaScript,0,竞速,2026-12-16
-218,Ember Temple,mhjort/tomorrow-game-lab,https://fable52.games/play/ember-temple,https://mhjort.github.io/tomorrow-game-lab/ember/,原生 WebGL,,源码仓库,JavaScript,0,,2026-12-16
-219,Boba Soda Factory · 啵啵汽水厂,JerryLiu369/43gg,https://fable52.games/play/boba-soda,https://jerryliu369.github.io/43gg/?app=boba-soda,原生 JS,,源码仓库,JavaScript,0,解谜,2026-12-16
-220,Snowline Rush · 飞跃雪线,JerryLiu369/43gg,https://fable52.games/play/snow-rush,https://jerryliu369.github.io/43gg/?app=snow-rush,原生 JS,,源码仓库,JavaScript,0,,2026-12-16
-221,Rope Bound · 绳界,JerryLiu369/43gg,https://fable52.games/play/ropebound,https://jerryliu369.github.io/43gg/?app=ropebound,原生 JS,,源码仓库,JavaScript,0,动作,2026-12-16
-222,Mothloom · 双生绣,JerryLiu369/43gg,https://fable52.games/play/mothloom,https://jerryliu369.github.io/43gg/?app=mothloom,原生 JS,,源码仓库,JavaScript,0,解谜,2026-12-16
-223,Symphony Raid · 回响圣咏,JerryLiu369/43gg,https://fable52.games/play/symphony-raid,https://jerryliu369.github.io/43gg/?app=symphony-raid,原生 JS,,源码仓库,JavaScript,0,,2026-12-16
-224,CHRONO STAGE,JerryLiu369/43gg,https://fable52.games/play/chrono-stage,http,原生 JS,,源码仓库,JavaScript,0,竞速,2026-12-16
-225,Lucky Landlord · 吉星包租公,JerryLiu369/43gg,https://fable52.games/play/lucky-landlord,https://jerryliu369.github.io/43gg/?app=lucky-landlord,原生 JS,,源码仓库,JavaScript,0,策略,2026-12-16
-226,Astral Orrery · 天枢浑仪,,https://fable52.games/play/astral-orrery,https://jerryliu369.github.io/43gg/?app=astral-orrery,原生 JS,,作者站点,JavaScript,0,休闲,2026-12-16
+218,Ember Temple,mhjort/tomorrow-game-lab,https://fable52.games/play/ember-temple,https://mhjort.github.io/tomorrow-game-lab/ember/,原生 WebGL,,源码仓库,JavaScript,0,动作,2026-12-16
+219,Boba Soda Factory · 啵啵汽水厂,JerryLiu369/43gg,https://fable52.games/play/boba-soda,https://jerryliu369.github.io/43gg/?app=boba-soda,原生 JS,,源码仓库,JavaScript,0,休闲,2026-12-16
+220,Snowline Rush · 飞跃雪线,JerryLiu369/43gg,https://fable52.games/play/snow-rush,https://jerryliu369.github.io/43gg/?app=snow-rush,原生 JS,,源码仓库,JavaScript,0,体育,2026-12-16
+221,Rope Bound · 绳界,JerryLiu369/43gg,https://fable52.games/play/ropebound,https://jerryliu369.github.io/43gg/?app=ropebound,原生 JS,,源码仓库,JavaScript,0,解谜,2026-12-16
+222,Mothloom · 双生绣,JerryLiu369/43gg,https://fable52.games/play/mothloom,https://jerryliu369.github.io/43gg/?app=mothloom,原生 JS,,源码仓库,JavaScript,0,休闲,2026-12-16
+223,Symphony Raid · 回响圣咏,JerryLiu369/43gg,https://fable52.games/play/symphony-raid,https://jerryliu369.github.io/43gg/?app=symphony-raid,原生 JS,,源码仓库,JavaScript,0,RPG,2026-12-16
+224,CHRONO STAGE,JerryLiu369/43gg,https://fable52.games/play/chrono-stage,https://jerryliu369.github.io/43gg/?app=chrono-stage,原生 JS,,源码仓库,JavaScript,0,竞速,2026-12-16
+225,Lucky Landlord · 吉星包租公,JerryLiu369/43gg,https://fable52.games/play/lucky-landlord,https://jerryliu369.github.io/43gg/?app=lucky-landlord,原生 JS,,源码仓库,JavaScript,0,模拟,2026-12-16
+226,Astral Orrery · 天枢浑仪,JerryLiu369/43gg,https://fable52.games/play/astral-orrery,https://jerryliu369.github.io/43gg/?app=astral-orrery,原生 JS,,源码仓库,JavaScript,0,休闲,2026-12-16
 227,Ink Blade · 墨刃：一闪,JerryLiu369/43gg,https://fable52.games/play/ink-blade,https://jerryliu369.github.io/43gg/?app=ink-blade,原生 JS,,源码仓库,JavaScript,0,动作,2026-12-16
-228,Xuanji Breach · 璇玑破阵,JerryLiu369/43gg,https://fable52.games/play/xuanji-breach,https://jerryliu369.github.io/43gg/?app=xuanji-breach,原生 JS,,源码仓库,JavaScript,0,解谜,2026-12-16
+228,Xuanji Breach · 璇玑破阵,JerryLiu369/43gg,https://fable52.games/play/xuanji-breach,https://jerryliu369.github.io/43gg/?app=xuanji-breach,原生 JS,,源码仓库,JavaScript,0,策略,2026-12-16
 229,Ember Forge · 炽穹弹炉,JerryLiu369/43gg,https://fable52.games/play/ember-forge,https://jerryliu369.github.io/43gg/?app=ember-forge,原生 JS,,源码仓库,JavaScript,0,休闲,2026-12-16
-230,SOLARIS N°4,BigAL1486/solaris-pinball,https://fable52.games/play/solaris-no4,https://bigal1486.github.io/solaris-pinball/,原生 JS,,源码仓库,JavaScript,0,,2026-12-16
-231,PulseCore (Gemini 4 Neon),mitfleg/pulsecore-ai-battle,https://fable52.games/play/pulsecore-neon,https://mitfleg.github.io/pulsecore-ai-battle/antigravity/,原生 JS,,源码仓库,JavaScript,0,FPS,2026-12-16
+230,SOLARIS N°4,BigAL1486/solaris-pinball,https://fable52.games/play/solaris-no4,https://bigal1486.github.io/solaris-pinball/,原生 JS,,源码仓库,JavaScript,0,休闲,2026-12-16
+231,PulseCore (Gemini 4 Neon),mitfleg/pulsecore-ai-battle,https://fable52.games/play/pulsecore-neon,https://mitfleg.github.io/pulsecore-ai-battle/antigravity/,原生 JS,,源码仓库,JavaScript,0,动作,2026-12-16
