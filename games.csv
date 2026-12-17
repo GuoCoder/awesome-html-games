@@ -230,10 +230,10 @@ id,name,repo,play_url,author_demo,render,build,delivery,language,stars,category,
 231,PulseCore (Gemini 4 Neon),mitfleg/pulsecore-ai-battle,https://fable52.games/play/pulsecore-neon,https://mitfleg.github.io/pulsecore-ai-battle/antigravity/,原生 JS,,源码仓库,JavaScript,0,动作,2026-12-16
 232,Bellweather: Bramble \u0026 the Skyfish,RyanBowie/bellweather,https://fable52.games/play/bellweather,https://ryanbow230.com/bellweather/play/,原生 JS,,源码仓库,JavaScript,0,平台,2026-12-17
 233,Eclipse Tokyo · 月蝕トーキョー,shim0114/eclipse-tokyo,https://fable52.games/play/eclipse-tokyo-astra,https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/,原生 JS,,源码仓库,JavaScript,0,动作,2026-12-17
-234,Alpine Rush,,https://fable52.games/play/alpine-rush-tco7eo,https://alpine-rush-exr.pages.dev/,原生 WebGL,,作者站点,JavaScript,0,休闲,2026-12-17
+234,Alpine Rush,JungleLiu-LHJ/alpine-rush,https://fable52.games/play/alpine-rush-tco7eo,https://alpine-rush-exr.pages.dev/,原生 WebGL,,源码仓库,JavaScript,0,体育,2026-12-17
 235,Neon Bay,,https://fable52.games/play/neon-bay-hyb6gv,,原生 JS,,单文件 HTML,HTML,0,模拟,2026-12-17
 236,"PicWar: Three Bosses, Three Moves",,https://fable52.games/play/picwar-three-bosses-three-moves-jvvpfs,https://picwar.secondwindltd.xyz/arcade/play,原生 JS,,作者站点,JavaScript,0,解谜,2026-12-17
-237,Midnight Tavern · 零时酒馆,KaihuaTang/MidnightTavern.game,https://fable52.games/play/midnight-tavern,https://kaihuatang.github.io/MidnightTavern.game/?lang=en,原生 WebGL,,源码仓库,JavaScript,0,,2026-12-17
+237,Midnight Tavern · 零时酒馆,KaihuaTang/MidnightTavern.game,https://fable52.games/play/midnight-tavern,https://kaihuatang.github.io/MidnightTavern.game/?lang=en,原生 WebGL,,源码仓库,JavaScript,0,策略,2026-12-17
 238,Daily Geo Quiz,,https://fable52.games/play/daily-geo-quiz-slw5uw,https://nookbits.com/games/geo-quiz,原生 JS,,作者站点,JavaScript,0,,2026-12-17
-239,MindWink,,https://fable52.games/play/mindwink-z5baih,https://playmindwink.com/,原生 JS,,作者站点,JavaScript,0,休闲,2026-12-17
-240,FrostFive,,https://fable52.games/play/frostfive-ktfkvf,https://frostfive.pages.dev/?src=arcade,原生 JS,,作者站点,JavaScript,0,休闲,2026-12-17
+239,MindWink,,https://fable52.games/play/mindwink-z5baih,,原生 JS,,作者站点,JavaScript,0,,2026-12-17
+240,FrostFive,ibizzzaaaa/frostfive,https://fable52.games/play/frostfive-ktfkvf,https://frostfive.pages.dev/?src=arcade,原生 JS,,源码仓库,JavaScript,0,休闲,2026-12-17
