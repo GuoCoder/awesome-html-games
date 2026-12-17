@@ -4,10 +4,10 @@
 
 ### 多款 AI 编程模型生成、可直接在浏览器打开的网页小游戏合集
 
-[![收录 229](https://img.shields.io/badge/收录-229-6b4eff)](#toc)
-[![离线归档 29](https://img.shields.io/badge/离线归档-29-2ea44f)]()
-[![附源码 186](https://img.shields.io/badge/附源码-186-ff7a59)]()
-[![快照 2026-12-16](https://img.shields.io/badge/快照-2026--12--16-8b949e)]()
+[![收录 238](https://img.shields.io/badge/收录-238-6b4eff)](#toc)
+[![离线归档 30](https://img.shields.io/badge/离线归档-30-2ea44f)]()
+[![附源码 189](https://img.shields.io/badge/附源码-189-ff7a59)]()
+[![快照 2026-12-17](https://img.shields.io/badge/快照-2026--12--17-8b949e)]()
 
 </div>
 
@@ -15,12 +15,12 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：229 款（本地离线归档 29 款，其余为在线演示或源码链接） · 数据快照：2026-12-16
+**收录**：238 款（本地离线归档 30 款，其余为在线演示或源码链接） · 数据快照：2026-12-17
 
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（17）](#fps) · [动作（28）](#action) · [射击（1）](#shooter) · [竞速（22）](#racing) · [驾驶（2）](#driving) · [体育（5）](#sports) · [平台（7）](#platform) · [跑酷（5）](#runner) · [RPG（6）](#rpg) · [策略（14）](#strategy) · [RTS（1）](#rts) · [回合制（2）](#turn-based) · [解谜（26）](#puzzle) · [休闲（23）](#casual) · [模拟（9）](#simulation) · [开放世界（6）](#open-world) · [探索（13）](#exploration) · [冒险（1）](#adventure) · [恐怖（3）](#horror) · [仙侠（1）](#xianxia) · [MOBA（2）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（2）](#io-snake) · [未分类（31）](#misc)
+[FPS（17）](#fps) · [动作（29）](#action) · [射击（1）](#shooter) · [竞速（22）](#racing) · [驾驶（2）](#driving) · [体育（5）](#sports) · [平台（8）](#platform) · [跑酷（5）](#runner) · [RPG（6）](#rpg) · [策略（14）](#strategy) · [RTS（1）](#rts) · [回合制（2）](#turn-based) · [解谜（27）](#puzzle) · [休闲（26）](#casual) · [模拟（10）](#simulation) · [开放世界（6）](#open-world) · [探索（13）](#exploration) · [冒险（1）](#adventure) · [恐怖（3）](#horror) · [仙侠（1）](#xianxia) · [MOBA（2）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（2）](#io-snake) · [未分类（33）](#misc)
 
 <a id="fps"></a>
 ## FPS（17）
@@ -177,7 +177,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="action"></a>
-## 动作（28）
+## 动作（29）
 
 <table>
 <tr>
@@ -423,7 +423,14 @@
 <sub><a href="https://fable52.games/play/pulsecore-neon">在线试玩</a> · <a href="https://mitfleg.github.io/pulsecore-ai-battle/antigravity/">作者演示站</a> · <a href="https://github.com/mitfleg/pulsecore-ai-battle">源码</a></sub><br>
 <sub>感谢作者 @mitfleg 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/eclipse-tokyo-astra"><img src="screenshots/233.jpg" width="100%" alt="Eclipse Tokyo · 月蝕トーキョー"></a><br>
+<b><a href="https://fable52.games/play/eclipse-tokyo-astra">Eclipse Tokyo · 月蝕トーキョー</a></b><br>
+<sub>类别：动作 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>Slash, parry and dodge through six locked-down Tokyo wards, or duel five knights in three forms, to break the Lunar Empire's grip. Play free, no download.</sub><br>
+<sub><a href="https://fable52.games/play/eclipse-tokyo-astra">在线试玩</a> · <a href="https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/">作者演示站</a> · <a href="https://github.com/shim0114/eclipse-tokyo">源码</a></sub><br>
+<sub>感谢作者 @shim0114 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -733,7 +740,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="platform"></a>
-## 平台（7）
+## 平台（8）
 
 <table>
 <tr>
@@ -797,7 +804,14 @@
 <sub><a href="https://fable52.games/play/pips-great-escape-6ere2x">在线试玩</a> · <a href="https://www.playskillslab.com/games/pips-great-escape/">作者演示站</a></sub><br>
 <sub>感谢作者 Play Skills Lab 的分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/bellweather"><img src="screenshots/232.jpg" width="100%" alt="Bellweather: Bramble \u0026 the Skyfish"></a><br>
+<b><a href="https://fable52.games/play/bellweather">Bellweather: Bramble \u0026 the Skyfish</a></b><br>
+<sub>类别：平台 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>Guide a striped cat across five harbour trails, catch thirty skyfish, ring four wind bells and recover seven lost keepsakes. Free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/bellweather">在线试玩</a> · <a href="https://ryanbow230.com/bellweather/play/">作者演示站</a> · <a href="https://github.com/RyanBowie/bellweather">源码</a></sub><br>
+<sub>感谢作者 @RyanBowie 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -1095,7 +1109,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="puzzle"></a>
-## 解谜（26）
+## 解谜（27）
 
 <table>
 <tr>
@@ -1323,14 +1337,21 @@
 <sub><a href="https://fable52.games/play/ropebound">在线试玩</a> · <a href="https://jerryliu369.github.io/43gg/?app=ropebound">作者演示站</a> · <a href="https://github.com/JerryLiu369/43gg">源码</a></sub><br>
 <sub>感谢作者 @JerryLiu369 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/picwar-three-bosses-three-moves-jvvpfs"><img src="screenshots/236.jpg" width="100%" alt="PicWar: Three Bosses, Three Moves"></a><br>
+<b><a href="https://fable52.games/play/picwar-three-bosses-three-moves-jvvpfs">PicWar: Three Bosses, Three Moves</a></b><br>
+<sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript · 游玩量：4</sub><br>
+<sub>A bronze giant with glass joints. Pick one of 24 mythic heroes and beat three bosses in just three moves. Free in your browser, no download. No sign-up needed.</sub><br>
+<sub><a href="https://fable52.games/play/picwar-three-bosses-three-moves-jvvpfs">在线试玩</a> · <a href="https://picwar.secondwindltd.xyz/arcade/play">作者演示站</a></sub><br>
+<sub>感谢作者 PicWar Team / Second Wind Limited 的分享</sub>
+</td>
 </tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="casual"></a>
-## 休闲（23）
+## 休闲（26）
 
 <table>
 <tr>
@@ -1532,6 +1553,32 @@
 <sub><a href="https://fable52.games/play/solaris-no4">在线试玩</a> · <a href="https://bigal1486.github.io/solaris-pinball/">作者演示站</a> · <a href="https://github.com/BigAL1486/solaris-pinball">源码</a></sub><br>
 <sub>感谢作者 @BigAL1486 的开源分享</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/alpine-rush-tco7eo"><img src="screenshots/234.jpg" width="100%" alt="Alpine Rush"></a><br>
+<b><a href="https://fable52.games/play/alpine-rush-tco7eo">Alpine Rush</a></b><br>
+<sub>类别：休闲 · 技术：原生 WebGL · 语言：JavaScript · 游玩量：11</sub><br>
+<sub>Carve down an alpine slope, slide-tackle rival skiers and chain takedowns to trigger an invincible rush. Play Alpine Rush free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/alpine-rush-tco7eo">在线试玩</a> · <a href="https://alpine-rush-exr.pages.dev/">作者演示站</a></sub><br>
+<sub>感谢作者 JungleLiu-LHJ 的分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/mindwink-z5baih"><img src="screenshots/239.jpg" width="100%" alt="MindWink"></a><br>
+<b><a href="https://fable52.games/play/mindwink-z5baih">MindWink</a></b><br>
+<sub>类别：休闲 · 技术：原生 JS · 语言：JavaScript · 游玩量：1</sub><br>
+<sub>Answer a new daily trivia challenge with four choices per question, three strikes, and lifelines to keep the run alive. Free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/mindwink-z5baih">在线试玩</a> · <a href="https://playmindwink.com/">作者演示站</a></sub><br>
+<sub>感谢作者 MindWink 的分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/frostfive-ktfkvf"><img src="screenshots/240.jpg" width="100%" alt="FrostFive"></a><br>
+<b><a href="https://fable52.games/play/frostfive-ktfkvf">FrostFive</a></b><br>
+<sub>类别：休闲 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>Tap to freeze a hidden timer at exactly five seconds across three rounds; the lower median error wins. Play FrostFive free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/frostfive-ktfkvf">在线试玩</a> · <a href="https://frostfive.pages.dev/?src=arcade">作者演示站</a></sub><br>
+<sub>感谢作者 ibizzzaaaa 的分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -1539,7 +1586,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="simulation"></a>
-## 模拟（9）
+## 模拟（10）
 
 <table>
 <tr>
@@ -1618,6 +1665,17 @@
 <sub><a href="https://fable52.games/play/lucky-landlord">在线试玩</a> · <a href="https://jerryliu369.github.io/43gg/?app=lucky-landlord">作者演示站</a> · <a href="https://github.com/JerryLiu369/43gg">源码</a></sub><br>
 <sub>感谢作者 @JerryLiu369 的开源分享</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/neon-bay-hyb6gv"><img src="screenshots/235.jpg" width="100%" alt="Neon Bay"></a><br>
+<b><a href="https://fable52.games/play/neon-bay-hyb6gv">Neon Bay</a></b><br>
+<sub>类别：模拟 · 技术：原生 JS · 语言：HTML · 体量：486 KB · 游玩量：5</sub><br>
+<sub>Run a pixel-art café, haggle over daily latte orders, follow customers across town and buy out your rivals. Play Neon Bay free in your browser, no download.</sub><br>
+<sub><a href="games/235/">离线归档</a> · <a href="https://fable52.games/play/neon-bay-hyb6gv">在线试玩</a></sub><br>
+</td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
@@ -1980,7 +2038,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="misc"></a>
-## 未分类（31）
+## 未分类（33）
 
 <table>
 <tr>
@@ -2250,8 +2308,22 @@
 <sub><a href="https://fable52.games/play/quiz-rush-party-7dxzxs">在线试玩</a> · <a href="https://games.betterthanhtml.com/401-quiz-rush-party-12-team-icebreakers.html">作者演示站</a></sub><br>
 <sub>感谢作者 全场接招 的分享</sub>
 </td>
-<td></td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/midnight-tavern"><img src="screenshots/237.jpg" width="100%" alt="Midnight Tavern · 零时酒馆"></a><br>
+<b><a href="https://fable52.games/play/midnight-tavern">Midnight Tavern · 零时酒馆</a></b><br>
+<sub>技术：原生 WebGL · 语言：JavaScript · 游玩量：3</sub><br>
+<sub>Pick one of four heroes, recruit minions and outlast seven rivals in a 3D single-player card battler across six tavern tables. Play free, no download.</sub><br>
+<sub><a href="https://fable52.games/play/midnight-tavern">在线试玩</a> · <a href="https://kaihuatang.github.io/MidnightTavern.game/?lang=en">作者演示站</a> · <a href="https://github.com/KaihuaTang/MidnightTavern.game">源码</a></sub><br>
+<sub>感谢作者 @KaihuaTang 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/daily-geo-quiz-slw5uw"><img src="screenshots/238.jpg" width="100%" alt="Daily Geo Quiz"></a><br>
+<b><a href="https://fable52.games/play/daily-geo-quiz-slw5uw">Daily Geo Quiz</a></b><br>
+<sub>技术：原生 JS · 语言：JavaScript · 游玩量：2</sub><br>
+<sub>Guess five countries from their outlines in a daily four-choice quiz, with a 147-country practice mode. Play Daily Geo Quiz free in your browser, no download.</sub><br>
+<sub><a href="https://fable52.games/play/daily-geo-quiz-slw5uw">在线试玩</a> · <a href="https://nookbits.com/games/geo-quiz">作者演示站</a></sub><br>
+<sub>感谢作者 Nookbits 的分享</sub>
+</td>
 </tr>
 </table>
 
