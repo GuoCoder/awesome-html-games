@@ -6,7 +6,7 @@
 
 [![收录 264](https://img.shields.io/badge/收录-264-6b4eff)](#toc)
 [![离线归档 33](https://img.shields.io/badge/离线归档-33-2ea44f)]()
-[![附源码 210](https://img.shields.io/badge/附源码-210-ff7a59)]()
+[![附源码 211](https://img.shields.io/badge/附源码-211-ff7a59)]()
 [![快照 2026-12-18](https://img.shields.io/badge/快照-2026--12--18-8b949e)]()
 
 </div>
@@ -20,7 +20,7 @@
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（27）](#fps) · [动作（30）](#action) · [射击（1）](#shooter) · [竞速（25）](#racing) · [驾驶（2）](#driving) · [体育（6）](#sports) · [平台（8）](#platform) · [跑酷（5）](#runner) · [RPG（7）](#rpg) · [策略（16）](#strategy) · [RTS（1）](#rts) · [回合制（2）](#turn-based) · [解谜（35）](#puzzle) · [休闲（25）](#casual) · [模拟（11）](#simulation) · [开放世界（6）](#open-world) · [探索（13）](#exploration) · [冒险（1）](#adventure) · [恐怖（3）](#horror) · [仙侠（1）](#xianxia) · [MOBA（2）](#moba) · [竞技（1）](#arena) · [建造（2）](#building) · [io 贪吃蛇（2）](#io-snake) · [未分类（33）](#misc)
+[FPS（27）](#fps) · [动作（29）](#action) · [射击（1）](#shooter) · [竞速（23）](#racing) · [驾驶（2）](#driving) · [体育（6）](#sports) · [平台（8）](#platform) · [跑酷（5）](#runner) · [RPG（7）](#rpg) · [策略（17）](#strategy) · [RTS（1）](#rts) · [回合制（2）](#turn-based) · [解谜（35）](#puzzle) · [休闲（26）](#casual) · [模拟（11）](#simulation) · [开放世界（6）](#open-world) · [探索（13）](#exploration) · [冒险（1）](#adventure) · [恐怖（3）](#horror) · [仙侠（1）](#xianxia) · [MOBA（2）](#moba) · [竞技（2）](#arena) · [建造（2）](#building) · [io 贪吃蛇（2）](#io-snake) · [未分类（33）](#misc)
 
 <a id="fps"></a>
 ## FPS（27）
@@ -174,7 +174,7 @@
 <a href="https://fable52.games/play/signal-04-astra"><img src="screenshots/242.jpg" width="100%" alt="零時電台 II · 逆光航線・破拍"></a><br>
 <b><a href="https://fable52.games/play/signal-04-astra">零時電台 II · 逆光航線・破拍</a></b><br>
 <sub>类别：FPS · 技术：原生 JS · 语言：JavaScript · 游玩量：5</sub><br>
-<sub>Fly a shared fighter across five neon stages in Traditional Chinese, swapping four pilots and dashing gold hexagons to break locks. Play free, no download.</sub><br>
+<sub>驾驶一架共用战机穿越五个霓虹关卡，可轮换四名飞行员，冲刺金色六边形打破封锁。源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/signal-04-astra">在线试玩</a> · <a href="https://gasxgun.github.io/signal-04/astra.html">作者演示站</a> · <a href="https://github.com/GasXGun/signal-04">源码</a></sub><br>
 <sub>感谢作者 @GasXGun 的开源分享</sub>
 </td>
@@ -184,7 +184,7 @@
 <a href="https://fable52.games/play/signal-lost"><img src="screenshots/243.jpg" width="100%" alt="Signal Lost · 深空失联"></a><br>
 <b><a href="https://fable52.games/play/signal-lost">Signal Lost · 深空失联</a></b><br>
 <sub>类别：FPS · 技术：three.js · 语言：JavaScript · 游玩量：2</sub><br>
-<sub>Fight through the starship New Earth as its last awake CTO, with three weapons and a scanner, to reach nine survivors before it is too late. No sign-up needed.</sub><br>
+<sub>作为星舰「新地球」上最后一名清醒的 CTO，操三种武器与扫描仪杀出重围，在为时已晚前找到九名幸存者。MIT 开源。</sub><br>
 <sub><a href="https://fable52.games/play/signal-lost">在线试玩</a> · <a href="https://fangchenantek.github.io/signal-lost/?lang=en">作者演示站</a> · <a href="https://github.com/fangchenantek/signal-lost">源码</a></sub><br>
 <sub>感谢作者 @fangchenantek 的开源分享</sub>
 </td>
@@ -192,7 +192,7 @@
 <a href="https://fable52.games/play/celik-firtina-opus-5-5"><img src="screenshots/258.jpg" width="100%" alt="Çelik Fırtına"></a><br>
 <b><a href="https://fable52.games/play/celik-firtina-opus-5-5">Çelik Fırtına</a></b><br>
 <sub>类别：FPS · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Three weapons, grenades, a crouch and a boss called Titan every fifth wave: Claude Opus 5.5's round-two build from one sentence. Play free, no download.</sub><br>
+<sub>三种武器、手雷、蹲伏身法，每五波迎来 Boss「泰坦」；由 Claude Opus 5.5 一句话提示二轮构建。FPS，源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/celik-firtina-opus-5-5">在线试玩</a> · <a href="https://zafylmz.github.io/yapay-zeka-fps-testi/tur2/opus-5.5/">作者演示站</a> · <a href="https://github.com/zafylmz/yapay-zeka-fps-testi">源码</a></sub><br>
 <sub>感谢作者 @zafylmz 的开源分享</sub>
 </td>
@@ -200,7 +200,7 @@
 <a href="https://fable52.games/play/carsi-opus-5-5"><img src="screenshots/259.jpg" width="100%" alt="Çarşı"></a><br>
 <b><a href="https://fable52.games/play/carsi-opus-5-5">Çarşı</a></b><br>
 <sub>类别：FPS · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Five bots hold an Istanbul bazaar for 1:55 and you clear A and B alone — Claude Opus 5.5's build of the detailed four-model prompt. Play free, no download.</sub><br>
+<sub>五名 bot 据守伊斯坦布尔集市 1 分 55 秒，单人清剿 A、B 两点；Claude Opus 5.5 按多模型详细提示构建。FPS，源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/carsi-opus-5-5">在线试玩</a> · <a href="https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/opus-5.5/">作者演示站</a> · <a href="https://github.com/zafylmz/yapay-zeka-fps-testi">源码</a></sub><br>
 <sub>感谢作者 @zafylmz 的开源分享</sub>
 </td>
@@ -210,7 +210,7 @@
 <a href="https://fable52.games/play/solaris-breach"><img src="screenshots/260.jpg" width="100%" alt="Solaris Breach"></a><br>
 <b><a href="https://fable52.games/play/solaris-breach">Solaris Breach</a></b><br>
 <sub>类别：FPS · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Hold a space station as a shielded operator who dashes, jumps and picks one of three mods after every wave — Gemini 4 Neon's one-sentence build.</sub><br>
+<sub>扮演护盾操作员守住空间站，冲刺、跳跃，每波结束三选一改装；Gemini 4 Neon 一句话提示构建。FPS，源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/solaris-breach">在线试玩</a> · <a href="https://zafylmz.github.io/yapay-zeka-fps-testi/tur2/neon-4/">作者演示站</a> · <a href="https://github.com/zafylmz/yapay-zeka-fps-testi">源码</a></sub><br>
 <sub>感谢作者 @zafylmz 的开源分享</sub>
 </td>
@@ -218,7 +218,7 @@
 <a href="https://fable52.games/play/carsi-harekati"><img src="screenshots/261.jpg" width="100%" alt="Çarşı Harekâtı"></a><br>
 <b><a href="https://fable52.games/play/carsi-harekati">Çarşı Harekâtı</a></b><br>
 <sub>类别：FPS · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Sweep five patrolling bots out of an Istanbul bazaar in 1:55 with a 5.56 tactical rifle — Gemini 4 Neon's build of the detailed prompt. Play free, no download.</sub><br>
+<sub>持 5.56 战术步枪在 1 分 55 秒内清扫伊斯坦布尔集市街的五名巡逻 bot；Gemini 4 Neon 按详细提示构建。FPS，源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/carsi-harekati">在线试玩</a> · <a href="https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/neon-4/">作者演示站</a> · <a href="https://github.com/zafylmz/yapay-zeka-fps-testi">源码</a></sub><br>
 <sub>感谢作者 @zafylmz 的开源分享</sub>
 </td>
@@ -226,7 +226,7 @@
 <a href="https://fable52.games/play/karbon-protokolu"><img src="screenshots/262.jpg" width="100%" alt="Karbon Protokolü"></a><br>
 <b><a href="https://fable52.games/play/karbon-protokolu">Karbon Protokolü</a></b><br>
 <sub>类别：FPS · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Defend Sector 09 as a shielded operator who double-jumps, dashes, slides and fires four weapons at waves of drones and mechs — Gemini 4 Carbon.</sub><br>
+<sub>护盾操作员守卫 09 区，双跳、冲刺、滑铲，操四种武器迎战一波波无人机与机甲；Gemini 4 Carbon 构建。FPS，源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/karbon-protokolu">在线试玩</a> · <a href="https://zafylmz.github.io/yapay-zeka-fps-testi/tur2/neon-carbon/">作者演示站</a> · <a href="https://github.com/zafylmz/yapay-zeka-fps-testi">源码</a></sub><br>
 <sub>感谢作者 @zafylmz 的开源分享</sub>
 </td>
@@ -236,7 +236,7 @@
 <a href="https://fable52.games/play/carsi-operasyonu"><img src="screenshots/263.jpg" width="100%" alt="Çarşı Operasyonu"></a><br>
 <b><a href="https://fable52.games/play/carsi-operasyonu">Çarşı Operasyonu</a></b><br>
 <sub>类别：FPS · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Five bots guard Istanbul's historical bazaar street and you have 1:55 to clear A and B — Gemini 4 Carbon's build of the detailed prompt. Play free, no download.</sub><br>
+<sub>五名 bot 把守伊斯坦布尔历史集市街，1 分 55 秒内清掉 A、B 两点；Gemini 4 Carbon 按详细提示构建。FPS，源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/carsi-operasyonu">在线试玩</a> · <a href="https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/neon-carbon/">作者演示站</a> · <a href="https://github.com/zafylmz/yapay-zeka-fps-testi">源码</a></sub><br>
 <sub>感谢作者 @zafylmz 的开源分享</sub>
 </td>
@@ -244,7 +244,7 @@
 <a href="https://fable52.games/play/son-karakol"><img src="screenshots/264.jpg" width="100%" alt="Son Karakol"></a><br>
 <b><a href="https://fable52.games/play/son-karakol">Son Karakol</a></b><br>
 <sub>类别：FPS · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Hold the last outpost against waves of bots with five weapons, a dash and a kill combo — Fable 5.2's round-two build from one sentence. Play free, no download.</sub><br>
+<sub>操五把武器、冲刺与连杀加成守住最后前哨，迎战一波波 bot；Fable 5.2 一句话提示二轮构建。FPS，源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/son-karakol">在线试玩</a> · <a href="https://zafylmz.github.io/yapay-zeka-fps-testi/tur2/fable-5.2/">作者演示站</a> · <a href="https://github.com/zafylmz/yapay-zeka-fps-testi">源码</a></sub><br>
 <sub>感谢作者 @zafylmz 的开源分享</sub>
 </td>
@@ -252,7 +252,7 @@
 <a href="https://fable52.games/play/carsi-baskini"><img src="screenshots/265.jpg" width="100%" alt="Çarşı Baskını"></a><br>
 <b><a href="https://fable52.games/play/carsi-baskini">Çarşı Baskını</a></b><br>
 <sub>类别：FPS · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Five bots patrol an Istanbul bazaar street and you have 1:55 to drop all five — Claude Fable 5.2's round-one build of the same prompt. Play free, no download.</sub><br>
+<sub>五名 bot 巡逻伊斯坦布尔集市街，1 分 55 秒内将其全部击倒；Claude Fable 5.2 同一提示一轮构建。FPS，源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/carsi-baskini">在线试玩</a> · <a href="https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/fable-5.2/">作者演示站</a> · <a href="https://github.com/zafylmz/yapay-zeka-fps-testi">源码</a></sub><br>
 <sub>感谢作者 @zafylmz 的开源分享</sub>
 </td>
@@ -262,7 +262,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="action"></a>
-## 动作（30）
+## 动作（29）
 
 <table>
 <tr>
@@ -516,14 +516,7 @@
 <sub><a href="https://fable52.games/play/eclipse-tokyo-astra">在线试玩</a> · <a href="https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/">作者演示站</a> · <a href="https://github.com/shim0114/eclipse-tokyo">源码</a></sub><br>
 <sub>感谢作者 @shim0114 的开源分享</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://fable52.games/play/rot-run-neon-777"><img src="screenshots/241.jpg" width="100%" alt="ROT RUN · Neon 777"></a><br>
-<b><a href="https://fable52.games/play/rot-run-neon-777">ROT RUN · Neon 777</a></b><br>
-<sub>类别：动作 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Hold the five lanes of casino Neon 777 for seven zombie waves with three tower types, a nitro muscle car and a sword-swinging knight. Play free, no download.</sub><br>
-<sub><a href="https://fable52.games/play/rot-run-neon-777">在线试玩</a> · <a href="https://deathknowing-boop.github.io/rot-run/">作者演示站</a> · <a href="https://github.com/deathknowing-boop/rot-run">源码</a></sub><br>
-<sub>感谢作者 @deathknowing-boop 的开源分享</sub>
-</td>
+<td></td>
 </tr>
 </table>
 
@@ -550,7 +543,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="racing"></a>
-## 竞速（25）
+## 竞速（23）
 
 <table>
 <tr>
@@ -748,29 +741,10 @@
 <a href="https://fable52.games/play/riviera-rush"><img src="screenshots/244.jpg" width="100%" alt="Riviera Rush"></a><br>
 <b><a href="https://fable52.games/play/riviera-rush">Riviera Rush</a></b><br>
 <sub>类别：竞速 · 技术：原生 JS · 语言：JavaScript · 游玩量：2</sub><br>
-<sub>Choose one of four cars, set the paint and wing, and beat seven rivals across a coastal circuit, a mountain run and a countryside sprint. Works on phones too.</sub><br>
+<sub>从四辆赛车中选一辆，调校车漆与尾翼，在海岸环线、山地拉力与乡间冲刺三条赛道上击败七名对手。源码已开源，手机亦可游玩。</sub><br>
 <sub><a href="https://fable52.games/play/riviera-rush">在线试玩</a> · <a href="https://riviera-rush.vercel.app/">作者演示站</a> · <a href="https://github.com/codemircan/My-GPT6.3-Astra-Demos">源码</a></sub><br>
 <sub>感谢作者 @codemircan 的开源分享</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://fable52.games/play/splitlight-250-lights-out-ula4zp"><img src="screenshots/250.jpg" width="100%" alt="Splitlight 250 — Lights Out"></a><br>
-<b><a href="https://fable52.games/play/splitlight-250-lights-out-ula4zp">Splitlight 250 — Lights Out</a></b><br>
-<sub>类别：竞速 · 技术：原生 JS · 语言：HTML · 体量：11 KB · 游玩量：0</sub><br>
-<sub>Tap or press Space when all five start lights go dark; three starts and your median reaction time decides the race. Free in your browser, no download.</sub><br>
-<sub><a href="games/250/">离线归档</a> · <a href="https://fable52.games/play/splitlight-250-lights-out-ula4zp">在线试玩</a></sub><br>
-<sub>感谢作者 Splitlight Grid Lab 的分享</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://fable52.games/play/rocket-arena-claude"><img src="screenshots/266.jpg" width="100%" alt="Rocket Arena 3D · Night Circuit (Claude Opus 5.5)"></a><br>
-<b><a href="https://fable52.games/play/rocket-arena-claude">Rocket Arena 3D · Night Circuit (Claude Opus 5.5)</a></b><br>
-<sub>类别：竞速 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>The same 1v1 car-soccer brief from Claude Opus 5.5: wall riding, supersonic speed, demolitions and a 2:30 sudden-death match against a bot. No sign-up needed.</sub><br>
-<sub><a href="https://fable52.games/play/rocket-arena-claude">在线试玩</a> · <a href="https://mausertheking.github.io/ai-rocket-battle/claude/">作者演示站</a> · <a href="https://github.com/Mausertheking/ai-rocket-battle">源码</a></sub><br>
-<sub>感谢作者 @Mausertheking 的开源分享</sub>
-</td>
-<td></td>
 <td></td>
 </tr>
 </table>
@@ -1056,8 +1030,8 @@
 <a href="https://fable52.games/play/zeeqit-icitnf"><img src="screenshots/246.jpg" width="100%" alt="Zeeqit"></a><br>
 <b><a href="https://fable52.games/play/zeeqit-icitnf">Zeeqit</a></b><br>
 <sub>类别：RPG · 技术：原生 WebGL · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Weaken wild creatures to half HP, time your vial seal to catch them, then ride and battle with new companions in a 3D valley. Free in your browser, no download.</sub><br>
-<sub><a href="https://fable52.games/play/zeeqit-icitnf">在线试玩</a> · <a href="https://www.zeeqit.com/rise/?utm_source=aiarcade">作者演示站</a></sub><br>
+<sub>把野生生物打到半血，掐准时机用药瓶封印捕捉，随后骑乘新伙伴在 3D 山谷中并肩作战。含云存档与好友决斗等在线能力；外部演示站当前被 Cloudflare 封锁，可经平台页试玩，作者未公开源码。</sub><br>
+<sub><a href="https://fable52.games/play/zeeqit-icitnf">在线试玩</a></sub><br>
 <sub>感谢作者 Zeeqit 的分享</sub>
 </td>
 <td></td>
@@ -1068,7 +1042,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="strategy"></a>
-## 策略（16）
+## 策略（17）
 
 <table>
 <tr>
@@ -1203,14 +1177,21 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://fable52.games/play/rot-run-neon-777"><img src="screenshots/241.jpg" width="100%" alt="ROT RUN · Neon 777"></a><br>
+<b><a href="https://fable52.games/play/rot-run-neon-777">ROT RUN · Neon 777</a></b><br>
+<sub>类别：策略 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>在霓虹 777 赌场的五条车道上顶住七波僵尸进攻，可动用三种防御塔、一辆氮气肌肉车与一名挥剑骑士。塔防，源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/rot-run-neon-777">在线试玩</a> · <a href="https://deathknowing-boop.github.io/rot-run/">作者演示站</a> · <a href="https://github.com/deathknowing-boop/rot-run">源码</a></sub><br>
+<sub>感谢作者 @deathknowing-boop 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://fable52.games/play/cotton-and-tide"><img src="screenshots/257.jpg" width="100%" alt="Cotton and Tide"></a><br>
 <b><a href="https://fable52.games/play/cotton-and-tide">Cotton and Tide</a></b><br>
 <sub>类别：策略 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Live one of four lives in Peru's Supe Valley around 2600 BCE: fish, farm cotton, build a terrace or keep the cords, across five years of seasons.</sub><br>
+<sub>公元前 2600 年秘鲁苏佩河谷，在渔猎、种棉、修梯田与守绳结四种生活之间选择，历经五季。历史经营策略，源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/cotton-and-tide">在线试玩</a> · <a href="https://smkou.github.io/model-liberty-fable/">作者演示站</a> · <a href="https://github.com/SmKou/model-liberty-fable">源码</a></sub><br>
 <sub>感谢作者 @SmKou 的开源分享</sub>
 </td>
-<td></td>
 <td></td>
 </tr>
 </table>
@@ -1507,7 +1488,7 @@
 <a href="https://fable52.games/play/seven-seconds-early-nsqdth"><img src="screenshots/245.jpg" width="100%" alt="Seven Seconds Early"></a><br>
 <b><a href="https://fable52.games/play/seven-seconds-early-nsqdth">Seven Seconds Early</a></b><br>
 <sub>类别：解谜 · 技术：原生 JS · 语言：HTML · 体量：18 KB · 游玩量：0</sub><br>
-<sub>Two players trade clues from a radio logbook and four tape reels to restore a father and daughter's final whistle duet. Free in your browser, no download.</sub><br>
+<sub>两名玩家交换收音机日志与四盘磁带中的线索，合力还原一对父女最后的口哨二重奏。合作叙事解谜，已离线归档。</sub><br>
 <sub><a href="games/245/">离线归档</a> · <a href="https://fable52.games/play/seven-seconds-early-nsqdth">在线试玩</a></sub><br>
 <sub>感谢作者 DeolClick 的分享</sub>
 </td>
@@ -1515,7 +1496,7 @@
 <a href="https://fable52.games/play/pips-gift-hunt-3-riddles-e7kd9x"><img src="screenshots/247.jpg" width="100%" alt="Pip’s Gift Hunt – 3 Riddles"></a><br>
 <b><a href="https://fable52.games/play/pips-gift-hunt-3-riddles-e7kd9x">Pip’s Gift Hunt – 3 Riddles</a></b><br>
 <sub>类别：解谜 · 技术：原生 JS · 语言：HTML · 体量：2.5 MB · 游玩量：0</sub><br>
-<sub>Solve three picture riddles with Pip the night post fox, collect the letters F, O and X, and open his parcel. Free in your browser, no download.</sub><br>
+<sub>和夜行邮递狐狸 Pip 一起解开三道图画谜题，集齐 F、O、X 三个字母，打开他的包裹。儿童解谜，已离线归档。</sub><br>
 <sub><a href="games/247/">离线归档</a> · <a href="https://fable52.games/play/pips-gift-hunt-3-riddles-e7kd9x">在线试玩</a></sub><br>
 <sub>感谢作者 Starwhisk Post 的分享</sub>
 </td>
@@ -1523,7 +1504,7 @@
 <a href="https://fable52.games/play/bellwater-last-crossing-edd9pb"><img src="screenshots/249.jpg" width="100%" alt="Bellwater: Last Crossing"></a><br>
 <b><a href="https://fable52.games/play/bellwater-last-crossing-edd9pb">Bellwater: Last Crossing</a></b><br>
 <sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Carry a lantern to the lighthouse across three flooded harbor boards where current arrows drag you one extra tile. Free in your browser, no download.</sub><br>
+<sub>提一盏灯笼穿越三块被洪水淹没的港口棋盘，水流箭头会把你多拖一格，一路走到灯塔。作者托管演示站，未公开独立源码。</sub><br>
 <sub><a href="https://fable52.games/play/bellwater-last-crossing-edd9pb">在线试玩</a> · <a href="https://bellwater.t1r2g490.chatgpt.site/">作者演示站</a></sub><br>
 <sub>感谢作者 Hardcoal Games 的分享</sub>
 </td>
@@ -1533,7 +1514,7 @@
 <a href="https://fable52.games/play/luma-shoals-ptbbiq"><img src="screenshots/251.jpg" width="100%" alt="Luma Shoals"></a><br>
 <b><a href="https://fable52.games/play/luma-shoals-ptbbiq">Luma Shoals</a></b><br>
 <sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Flip mirrors to bend a lighthouse beam across the grid and light every buoy on 36 charts plus a daily puzzle. Free in your browser, no download.</sub><br>
+<sub>翻转镜子把灯塔光束弯折穿过网格，点亮 36 张海图上的每只浮标，另含每日谜题。作者托管演示站，未公开源码。</sub><br>
 <sub><a href="https://fable52.games/play/luma-shoals-ptbbiq">在线试玩</a> · <a href="https://chilly-soul-q8pw.here.now/">作者演示站</a></sub><br>
 <sub>感谢作者 Rivulamp 的分享</sub>
 </td>
@@ -1541,7 +1522,7 @@
 <a href="https://fable52.games/play/pinball-ricochet"><img src="screenshots/252.jpg" width="100%" alt="Pinball Ricochet"></a><br>
 <b><a href="https://fable52.games/play/pinball-ricochet">Pinball Ricochet</a></b><br>
 <sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>A nine-table pinball puzzle in Neo-Geo colours: drag back anywhere on the table to aim, release to fire, and clear every hole in par strokes. No sign-up needed.</sub><br>
+<sub>新格调弹珠台解谜：在台面上任意后拉瞄准、松手发射，用标准杆数以内清掉每一处球洞，共九张台面。源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/pinball-ricochet">在线试玩</a> · <a href="https://mehditalebi.dev/showcase/gemini-4-neon/pinball-ricochet/">作者演示站</a> · <a href="https://github.com/mehditalebidev/gemini-4-neon-showcase">源码</a></sub><br>
 <sub>感谢作者 @mehditalebidev 的开源分享</sub>
 </td>
@@ -1549,7 +1530,7 @@
 <a href="https://fable52.games/play/signal-junction"><img src="screenshots/253.jpg" width="100%" alt="Signal Junction"></a><br>
 <b><a href="https://fable52.games/play/signal-junction">Signal Junction</a></b><br>
 <sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Throw the numbered switches and set the hold signals so every train pulls into a platform of its own colour before three mistakes end the shift.</sub><br>
+<sub>扳动编号开关、设好闭塞信号，让每列火车驶入对应颜色的站台；错三次就下班。铁路调度解谜，源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/signal-junction">在线试玩</a> · <a href="https://mehditalebi.dev/showcase/gemini-4-neon/signal-junction/">作者演示站</a> · <a href="https://github.com/mehditalebidev/gemini-4-neon-showcase">源码</a></sub><br>
 <sub>感谢作者 @mehditalebidev 的开源分享</sub>
 </td>
@@ -1559,7 +1540,7 @@
 <a href="https://fable52.games/play/silicon-breadboard"><img src="screenshots/254.jpg" width="100%" alt="Silicon Breadboard"></a><br>
 <b><a href="https://fable52.games/play/silicon-breadboard">Silicon Breadboard</a></b><br>
 <sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Snap logic gates onto a breadboard, wire the pins and pass eight truth tables — from a NOT gate to a 3-bit even-parity circuit in as few gates as par.</sub><br>
+<sub>把逻辑门扣到面包板上、接好引脚，从非门到三位偶校验电路完成八张真值表，尽量用最少的门通过。电路解谜，源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/silicon-breadboard">在线试玩</a> · <a href="https://mehditalebi.dev/showcase/gemini-4-neon/silicon-breadboard/">作者演示站</a> · <a href="https://github.com/mehditalebidev/gemini-4-neon-showcase">源码</a></sub><br>
 <sub>感谢作者 @mehditalebidev 的开源分享</sub>
 </td>
@@ -1567,7 +1548,7 @@
 <a href="https://fable52.games/play/prism-relay"><img src="screenshots/255.jpg" width="100%" alt="Prism Relay"></a><br>
 <b><a href="https://fable52.games/play/prism-relay">Prism Relay</a></b><br>
 <sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Place mirrors, splitters, prisms and filters on ten optical benches and steer red, green and blue beams into every target crystal within par. No sign-up needed.</sub><br>
+<sub>在十条光轨上摆放镜子、分光镜、棱镜与滤镜，把红绿蓝三色光束在标准步数内引入每一块目标晶体。光学解谜，源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/prism-relay">在线试玩</a> · <a href="https://mehditalebi.dev/showcase/gemini-4-neon/prism-relay/">作者演示站</a> · <a href="https://github.com/mehditalebidev/gemini-4-neon-showcase">源码</a></sub><br>
 <sub>感谢作者 @mehditalebidev 的开源分享</sub>
 </td>
@@ -1578,7 +1559,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="casual"></a>
-## 休闲（25）
+## 休闲（26）
 
 <table>
 <tr>
@@ -1794,11 +1775,18 @@
 <a href="https://fable52.games/play/after-hours-arcade-oktdfz"><img src="screenshots/248.jpg" width="100%" alt="After Hours Arcade"></a><br>
 <b><a href="https://fable52.games/play/after-hours-arcade-oktdfz">After Hours Arcade</a></b><br>
 <sub>类别：休闲 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Sort parcels, keep a crowded ferry level and haul the drowned sun from 1,200 metres in three browser mini games. Free in your browser, no download.</sub><br>
-<sub><a href="https://fable52.games/play/after-hours-arcade-oktdfz">在线试玩</a> · <a href="https://armendq.github.io/after-hours-playtest/?from=arcade">作者演示站</a></sub><br>
-<sub>感谢作者 After Hours Arcade 的分享</sub>
+<sub>三个浏览器小游戏合集：分拣包裹、维持拥挤渡轮的等级，以及从 1200 米深处打捞沉没的太阳。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/after-hours-arcade-oktdfz">在线试玩</a> · <a href="https://armendq.github.io/after-hours-playtest/?from=arcade">作者演示站</a> · <a href="https://github.com/armendq/after-hours-playtest">源码</a></sub><br>
+<sub>感谢作者 @armendq 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/splitlight-250-lights-out-ula4zp"><img src="screenshots/250.jpg" width="100%" alt="Splitlight 250 — Lights Out"></a><br>
+<b><a href="https://fable52.games/play/splitlight-250-lights-out-ula4zp">Splitlight 250 — Lights Out</a></b><br>
+<sub>类别：休闲 · 技术：原生 JS · 语言：HTML · 体量：11 KB · 游玩量：0</sub><br>
+<sub>五盏起跑灯全部熄灭时点按或按空格，三次起步后取中位反应时间决胜负。反应力小游戏，已离线归档。</sub><br>
+<sub><a href="games/250/">离线归档</a> · <a href="https://fable52.games/play/splitlight-250-lights-out-ula4zp">在线试玩</a></sub><br>
+<sub>感谢作者 Splitlight Grid Lab 的分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -1898,7 +1886,7 @@
 <a href="https://fable52.games/play/orbital-slingshot-telemetry"><img src="screenshots/256.jpg" width="100%" alt="Orbital Slingshot Telemetry"></a><br>
 <b><a href="https://fable52.games/play/orbital-slingshot-telemetry">Orbital Slingshot Telemetry</a></b><br>
 <sub>类别：模拟 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
-<sub>Aim a probe's launch handle, pick an azimuth and injection speed, and thread six orbital-mechanics missions — from a Hohmann transfer to a three-body chain.</sub><br>
+<sub>瞄准探针发射手柄、选定方位角与注入速度，完成六条轨道力学任务——从霍曼转移到三体接力。源码已开源。</sub><br>
 <sub><a href="https://fable52.games/play/orbital-slingshot-telemetry">在线试玩</a> · <a href="https://mehditalebi.dev/showcase/gemini-4-neon/orbital-slingshot/">作者演示站</a> · <a href="https://github.com/mehditalebidev/gemini-4-neon-showcase">源码</a></sub><br>
 <sub>感谢作者 @mehditalebidev 的开源分享</sub>
 </td>
@@ -2191,7 +2179,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="arena"></a>
-## 竞技（1）
+## 竞技（2）
 
 <table>
 <tr>
@@ -2203,7 +2191,14 @@
 <sub><a href="games/26/">离线归档</a> · <a href="https://fable52.games/play/harvest-standoff">在线试玩</a> · <a href="https://harvest-standoff.vercel.app/">作者演示站</a> · <a href="https://github.com/andreteow/farm-ca">源码</a></sub><br>
 <sub>感谢作者 @andreteow 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/rocket-arena-claude"><img src="screenshots/266.jpg" width="100%" alt="Rocket Arena 3D · Night Circuit (Claude Opus 5.5)"></a><br>
+<b><a href="https://fable52.games/play/rocket-arena-claude">Rocket Arena 3D · Night Circuit (Claude Opus 5.5)</a></b><br>
+<sub>类别：竞技 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>Claude Opus 5.5 的 1v1 车球命题：贴墙骑行、超音速冲撞与破坏，与 bot 打一场 2 分 30 秒猝死赛。竞技对战，源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/rocket-arena-claude">在线试玩</a> · <a href="https://mausertheking.github.io/ai-rocket-battle/claude/">作者演示站</a> · <a href="https://github.com/Mausertheking/ai-rocket-battle">源码</a></sub><br>
+<sub>感谢作者 @Mausertheking 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>

@@ -237,16 +237,16 @@ id,name,repo,play_url,author_demo,render,build,delivery,language,stars,category,
 238,Daily Geo Quiz,,https://fable52.games/play/daily-geo-quiz-slw5uw,https://nookbits.com/games/geo-quiz,原生 JS,,作者站点,JavaScript,0,,2026-12-17
 239,MindWink,,https://fable52.games/play/mindwink-z5baih,,原生 JS,,作者站点,JavaScript,0,,2026-12-17
 240,FrostFive,ibizzzaaaa/frostfive,https://fable52.games/play/frostfive-ktfkvf,https://frostfive.pages.dev/?src=arcade,原生 JS,,源码仓库,JavaScript,0,休闲,2026-12-17
-241,ROT RUN · Neon 777,deathknowing-boop/rot-run,https://fable52.games/play/rot-run-neon-777,https://deathknowing-boop.github.io/rot-run/,原生 JS,,源码仓库,JavaScript,0,动作,2026-12-18
+241,ROT RUN · Neon 777,deathknowing-boop/rot-run,https://fable52.games/play/rot-run-neon-777,https://deathknowing-boop.github.io/rot-run/,原生 JS,,源码仓库,JavaScript,0,策略,2026-12-18
 242,零時電台 II · 逆光航線・破拍,GasXGun/signal-04,https://fable52.games/play/signal-04-astra,https://gasxgun.github.io/signal-04/astra.html,原生 JS,,源码仓库,JavaScript,0,FPS,2026-12-18
 243,Signal Lost · 深空失联,fangchenantek/signal-lost,https://fable52.games/play/signal-lost,https://fangchenantek.github.io/signal-lost/?lang=en,three.js,,源码仓库,JavaScript,0,FPS,2026-12-18
 244,Riviera Rush,codemircan/My-GPT6.3-Astra-Demos,https://fable52.games/play/riviera-rush,https://riviera-rush.vercel.app/,原生 JS,,源码仓库,JavaScript,0,竞速,2026-12-18
 245,Seven Seconds Early,,https://fable52.games/play/seven-seconds-early-nsqdth,,原生 JS,,单文件 HTML,HTML,0,解谜,2026-12-18
-246,Zeeqit,,https://fable52.games/play/zeeqit-icitnf,https://www.zeeqit.com/rise/?utm_source=aiarcade,原生 WebGL,,作者站点,JavaScript,0,RPG,2026-12-18
+246,Zeeqit,,https://fable52.games/play/zeeqit-icitnf,,原生 WebGL,,作者站点,JavaScript,0,RPG,2026-12-18
 247,Pip’s Gift Hunt – 3 Riddles,,https://fable52.games/play/pips-gift-hunt-3-riddles-e7kd9x,,原生 JS,,单文件 HTML,HTML,0,解谜,2026-12-18
-248,After Hours Arcade,,https://fable52.games/play/after-hours-arcade-oktdfz,https://armendq.github.io/after-hours-playtest/?from=arcade,原生 JS,,作者站点,JavaScript,0,休闲,2026-12-18
+248,After Hours Arcade,armendq/after-hours-playtest,https://fable52.games/play/after-hours-arcade-oktdfz,https://armendq.github.io/after-hours-playtest/?from=arcade,原生 JS,,源码仓库,JavaScript,0,休闲,2026-12-18
 249,Bellwater: Last Crossing,,https://fable52.games/play/bellwater-last-crossing-edd9pb,https://bellwater.t1r2g490.chatgpt.site/,原生 JS,,作者站点,JavaScript,0,解谜,2026-12-18
-250,Splitlight 250 — Lights Out,,https://fable52.games/play/splitlight-250-lights-out-ula4zp,,原生 JS,,单文件 HTML,HTML,0,竞速,2026-12-18
+250,Splitlight 250 — Lights Out,,https://fable52.games/play/splitlight-250-lights-out-ula4zp,,原生 JS,,单文件 HTML,HTML,0,休闲,2026-12-18
 251,Luma Shoals,,https://fable52.games/play/luma-shoals-ptbbiq,https://chilly-soul-q8pw.here.now/,原生 JS,,作者站点,JavaScript,0,解谜,2026-12-18
 252,Pinball Ricochet,mehditalebidev/gemini-4-neon-showcase,https://fable52.games/play/pinball-ricochet,https://mehditalebi.dev/showcase/gemini-4-neon/pinball-ricochet/,原生 JS,,源码仓库,JavaScript,0,解谜,2026-12-18
 253,Signal Junction,mehditalebidev/gemini-4-neon-showcase,https://fable52.games/play/signal-junction,https://mehditalebi.dev/showcase/gemini-4-neon/signal-junction/,原生 JS,,源码仓库,JavaScript,0,解谜,2026-12-18
@@ -262,4 +262,4 @@ id,name,repo,play_url,author_demo,render,build,delivery,language,stars,category,
 263,Çarşı Operasyonu,zafylmz/yapay-zeka-fps-testi,https://fable52.games/play/carsi-operasyonu,https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/neon-carbon/,原生 JS,,源码仓库,JavaScript,0,FPS,2026-12-18
 264,Son Karakol,zafylmz/yapay-zeka-fps-testi,https://fable52.games/play/son-karakol,https://zafylmz.github.io/yapay-zeka-fps-testi/tur2/fable-5.2/,原生 JS,,源码仓库,JavaScript,0,FPS,2026-12-18
 265,Çarşı Baskını,zafylmz/yapay-zeka-fps-testi,https://fable52.games/play/carsi-baskini,https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/fable-5.2/,原生 JS,,源码仓库,JavaScript,0,FPS,2026-12-18
-266,Rocket Arena 3D · Night Circuit (Claude Opus 5.5),Mausertheking/ai-rocket-battle,https://fable52.games/play/rocket-arena-claude,https://mausertheking.github.io/ai-rocket-battle/claude/,原生 JS,,源码仓库,JavaScript,0,竞速,2026-12-18
+266,Rocket Arena 3D · Night Circuit (Claude Opus 5.5),Mausertheking/ai-rocket-battle,https://fable52.games/play/rocket-arena-claude,https://mausertheking.github.io/ai-rocket-battle/claude/,原生 JS,,源码仓库,JavaScript,0,竞技,2026-12-18
