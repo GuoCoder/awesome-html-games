@@ -1,0 +1,97 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Splitlight | 五灯起步 · Racing reaction test</title><meta name="description" content="Five lights, three starts. Test your reaction time and challenge a friend. 五灯熄灭，点击起步。三次取中位数，看看谁更快。">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c1018;color:#f5f5ee;font:15px Arial,"Microsoft YaHei",sans-serif;--lime:#daff53}main{width:min(900px,94%);margin:auto}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:9px}header{padding:20px 0}b,h1{font-weight:1000;font-style:italic;letter-spacing:-1px}b{font-size:24px}i{color:var(--lime)}button{background:#202635;color:inherit;font:inherit;font-weight:bold;border:0;border-radius:9px;padding:12px 16px;cursor:pointer;touch-action:manipulation}button:hover{filter:brightness(1.14)}button:focus-visible{outline:3px solid #54cdfb}small,footer,p{color:#a9b3c5;font-size:13px}h1{font-size:clamp(29px,5vw,54px);margin:0}p{margin:8px 0 18px;line-height:1.6}#stage{display:flex;align-items:center;flex-direction:column;justify-content:space-between;width:100%;height:clamp(315px,48vh,510px);position:relative;overflow:hidden;background:#212c46;border-radius:17px;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;padding:24px 0;isolation:isolate}#stage:hover{filter:none}svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}#lamps{display:flex;gap:1.6vw;padding:13px;background:#090d15;border-radius:14px;box-shadow:0 5px #343a46,0 9px 15px #1116;border:1px solid #59606b}em{width:clamp(40px,10vw,83px);aspect-ratio:1;background:radial-gradient(#40232d,#201921);border:4px solid #02050c;box-shadow:0 2px #525361;border-radius:100%}em.on{background:radial-gradient(#ff9c80,#ff2817 55%,#b00);box-shadow:0 0 30px #ff371799}strong{font:bold italic clamp(29px,6vw,65px) Arial,sans-serif;text-shadow:0 3px 10px #000,1px 1px 3px #000}#cue{background:var(--lime);color:#121627;border-radius:9px;padding:15px 25px;font-size:18px}section{display:flex;gap:9px;margin:14px 0}article{flex:1;border-top:2px solid #333d51;padding:11px 4px}article:last-child{border-color:var(--lime);color:var(--lime)}output{display:block;font:bold italic clamp(18px,4vw,30px) Arial;margin-top:6px}footer{margin:20px 0 10px;flex-wrap:wrap}#share{background:var(--lime);color:#111}#actions{flex-wrap:wrap;justify-content:start}#note{overflow-wrap:anywhere;color:var(--lime)}[hidden]{display:none!important}@media(max-width:550px){button{padding:10px;font-size:13px}b{font-size:19px}header{padding:14px 0}small{font-size:11px}#lamps{gap:6px}#actions button{flex:auto}}
+</style><main>
+<header><b><i>///</i> SPLITLIGHT</b><div class="row"><button id="sound">♪ OFF</button><button id="lang">EN</button></div></header>
+<h1 id="title"></h1><p id="intro"></p>
+<button id="stage">
+<svg aria-hidden="true" viewBox="0 0 900 450" preserveAspectRatio="xMidYMid slice">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#142240"/><stop offset=".44" stop-color="#a6628a"/><stop offset=".61" stop-color="#ffae72"/></linearGradient><linearGradient id="road" x2="0" y2="1"><stop stop-color="#64617a"/><stop offset="1" stop-color="#111526"/></linearGradient><pattern id="pit" width="31" height="21" patternUnits="userSpaceOnUse"><path fill="#ffc687" d="M2 3h26v4H2z"/><path fill="#354261" d="M2 10h26v8H2z"/></pattern></defs>
+<path fill="url(#sky)" d="M0 0H900V450H0z"/><circle cx="450" cy="258" r="68" fill="#ffdf9f"/>
+<path fill="#594565" d="M0 268L240 185 276 221 329 206 404 249 462 254 557 213 601 222 756 174 900 220V330H0Z"/>
+<path fill="#172036" d="M0 51L396 250V287H0ZM900 101L507 248V287H900Z"/><path fill="url(#pit)" d="M0 85L372 246V265H0ZM900 141L530 248V265H900Z"/>
+<path stroke="#ffd6b3" stroke-width="5" d="M0 52L385 245M900 103L513 245"/><path fill="#252e44" d="M0 244L450 263 900 244V450H0Z"/>
+<path fill="url(#road)" d="M421 262H479L1050 450H-150Z"/><path fill="#fc785a" d="M421 262L0 398V373ZM479 262L900 398V373Z"/>
+<path stroke="#ffede1" opacity=".8" stroke-width="4" fill="none" d="M151 387l36-23h119l-20 23m463 0-36-23H594l20 23M307 317l16-10h59l-10 10m221 0-16-10h-59l10 10M0 422H900"/>
+<path stroke="#141928" stroke-width="15" d="M0 85H900"/><path stroke="#667084" stroke-width="2" d="M0 78H900"/>
+</svg><span id="lamps"><em></em><em></em><em></em><em></em><em></em></span><strong id="status" aria-live="polite"></strong><span id="cue"></span></button>
+<section><article><small>01</small><output>—</output></article><article><small>02</small><output>—</output></article><article><small>03</small><output>—</output></article><article><small id="best"></small><output>—</output></article></section>
+<div id="actions" class="row"><button id="share" hidden></button><button id="card" hidden></button><button id="reset"></button><button id="follow"></button></div>
+<p id="note" role="status"></p><footer><span id="stats"></span><span id="rule"></span></footer><p id="privacy"></p></main><script>const $=id=>document.getElementById(id), lamps=[...document.querySelectorAll('em')], scores=document.querySelectorAll('output')
+const local=true
+function mem(k,v){try{if(v!=null)localStorage.setItem('sl_'+k,v);return localStorage.getItem('sl_'+k)}catch{}}
+let en=(mem('lang')||navigator.language).slice(0,2)!=='zh',sound=false,audio,phase='ready',runs=[],timer,start,following=mem('follow')==='1',stats=null
+const rival=Number(new URLSearchParams(location.search).get('beat')),goal=Number.isInteger(rival)&&rival>=1&&rival<1500?rival:250
+const t=(zh,eng)=>en?eng:zh, median=()=>runs.slice().sort((a,b)=>a-b)[1],fmt=n=>n>=1500?t('罚时','PEN') : n+' ms'
+function render(){
+ document.documentElement.lang=en?'en':'zh'
+ $('lang').textContent=t('EN','中文')
+ $('title').textContent=goal?t('你能跑赢 ','Can you beat ')+goal+' ms?':t('五灯熄灭，立刻起步。','Lights out. Go!')
+ $('intro').textContent=t('点击赛道开始。等五盏红灯全部熄灭，再点一次或按空格。三次取中位数，越低越快。','Tap to start. When all five red lights go dark, tap again or press Space. Median of three starts wins. Lower is faster.')
+ $('best').textContent=t('最佳中位数','BEST MEDIAN')
+ scores.forEach((v,i)=>{let n=i<3?runs[i]:Number(mem('best'));v.textContent=n?fmt(n):'—'})
+ $('reset').textContent=t('重新开始','Reset')
+ $('follow').hidden=true
+ $('follow').textContent=following?t('已关注 · 取消','Following · Undo'):t('＋ 关注下一场','+ Follow series')
+ $('rule').textContent=t('抢跑或超时按 1500 ms 计','Early or late = 1,500 ms')
+ $('privacy').textContent=t('成绩受设备延迟影响。最佳成绩保存在本机。','Device latency affects timing. Best time stays on this device. ')+(true?'':t('完赛或关注时，站点用随机标识的哈希值记录完赛、挑战链接来源和关注状态。关注仅在本站生效，无推送。','Finishing or following stores a hashed random ID with completion, challenge-link and follow flags. On-site follows only. No notifications.'))
+ $('stats').textContent=stats?stats.plays+t(' 台设备完赛 · ',' devices finished · ')+stats.fans+t(' 站内关注',' following'):'SPLITLIGHT  /  GRID LAB'
+ const end=runs.length===3,n=runs.at(-1),m=median()
+ $('share').hidden=$('card').hidden=!end||m>=1500
+ $('share').textContent=t('分享成绩 ↗','Share time ↗')
+ $('card').textContent=t('保存战报','Save result')
+ let labels={ready:[t('第 1 / 3 轮','START 1 / 3'),t('点击开始','Tap to start')],wait:[t('等灯灭','Hold…'),t('不要抢跑','Wait for dark')],go:[t('起步！','GO!'),t('点这里','Tap now')],result:[end?fmt(m):fmt(n),end?t('再跑一场','Race again'):t('开始下一轮','Next start')]}
+ let [label,cta]=labels[phase]
+ if(end)label=t('中位数 ','Median ')+fmt(m)
+ $('status').textContent=label;$('cue').textContent=cta
+}
+function light(n){lamps.forEach((l,i)=>l.classList.toggle('on',i<n))}
+function beep(){if(!sound||!audio)return;let o=audio.createOscillator(),g=audio.createGain();o.connect(g).connect(audio.destination);o.frequency.value=540;g.gain.value=.075;g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+.12);o.start();o.stop(audio.currentTime+.13)}
+function reset(){clearTimeout(timer);phase='ready';runs=[];light(0);$('note').textContent='';render()}
+function finish(n,why){
+ clearTimeout(timer);light(0);phase='result';runs.push(n)
+ let msg=why||t('本轮 ','Last start ')+fmt(n)
+ if(runs.length===3){
+ let m=median()
+ if(m<1500&&(!Number(mem('best'))||m<Number(mem('best'))))mem('best',m)
+ if(goal)msg+=' · '+(m===goal?t('平手','Tie'):Math.abs(m-goal)+' ms '+(m<goal?t('领先','ahead'):t('落后','behind')))
+ 
+ }
+ $('note').textContent=msg;render()
+}
+function hit(){
+ if(phase==='wait')return finish(1500,t('抢跑！罚时 1500 ms','False start! 1,500 ms'))
+ if(phase==='go'){let n=Math.max(1,Math.round(performance.now()-start));return n>=1500?finish(1500,t('超时','Too late')):finish(n)}
+ if(runs.length===3)reset()
+ phase='wait';$('note').textContent='';render()
+ let count=0
+ function next(){light(++count);beep()
+ if(count<5)timer=setTimeout(next,560)
+ else timer=setTimeout(()=>{light(0);phase='go';render();start=performance.now();timer=setTimeout(()=>finish(1500,t('超时','Too late')),1500)},700+Math.random()*2500)}
+ next()
+}
+$('stage').onpointerdown=e=>{if(e.isPrimary&&e.button===0){e.preventDefault();hit()}}
+$('stage').onclick=e=>{if(!e.detail)hit()}
+document.onkeydown=e=>{if(e.code==='Space'&&!e.altKey&&!e.ctrlKey){e.preventDefault();if(!e.repeat)hit()}}
+document.onvisibilitychange=()=>{if(document.hidden&&['go','wait'].includes(phase))reset()}
+$('reset').onclick=reset
+$('lang').onclick=()=>{en=!en;mem('lang',en?'en':'zh');$('note').textContent='';render()}
+$('sound').onclick=()=>{sound=!sound;if(sound){audio??=new AudioContext();audio.resume();beep()}$('sound').textContent=sound?'♪ ON':'♪ OFF'}
+
+function link(){return window.top===window && location.protocol==='https:' && !location.search ? location.origin+location.pathname+'?beat='+median() : ''}
+$('share').onclick=async()=>{let text=t('五灯起步，我的三轮中位数是 ','My Splitlight median is ')+fmt(median())+t('，你能赢吗？ ',' — beat me! ')+link()
+ try{if(navigator.share)await navigator.share({text});else{await navigator.clipboard.writeText(text);$('note').textContent=t('挑战已复制','Challenge copied')}}catch(e){if(e.name!=='AbortError')$('note').textContent=text}}
+$('card').onclick=()=>{
+ let c=document.createElement('canvas');c.width=1080;c.height=1350;let x=c.getContext('2d')
+ x.fillStyle='#0d1423';x.fillRect(0,0,1080,1350)
+ function line(s,y,size,color='white'){x.fillStyle=color;x.font='italic 900 '+size+'px Arial';x.textAlign='center';x.fillText(s,540,y,980)}
+ line('/// SPLITLIGHT',150,74,'#daff53')
+ for(let i=0;i<5;i++){x.beginPath();x.arc(180+180*i,335,69,0,7);x.fillStyle='#ff432e';x.fill()}
+ line(t('三轮中位数','MEDIAN OF THREE'),555,54);line(fmt(median()),790,200,'#daff53');line(runs.map(fmt).join('   /   '),936,53)
+ line(t('五灯熄灭，你能比我快吗？','Lights out. Can you beat me?'),1125,55);line(link()||'SPLITLIGHT',1240,35,'#bec9dd')
+ let a=document.createElement('a');a.download='splitlight-'+median()+'.png';a.href=c.toDataURL();a.click()
+}
+render()</script></html>
+
+
+
