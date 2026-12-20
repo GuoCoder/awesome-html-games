@@ -263,3 +263,38 @@ id,name,repo,play_url,author_demo,render,build,delivery,language,stars,category,
 264,Son Karakol,zafylmz/yapay-zeka-fps-testi,https://fable52.games/play/son-karakol,https://zafylmz.github.io/yapay-zeka-fps-testi/tur2/fable-5.2/,原生 JS,,源码仓库,JavaScript,0,FPS,2026-12-18
 265,Çarşı Baskını,zafylmz/yapay-zeka-fps-testi,https://fable52.games/play/carsi-baskini,https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/fable-5.2/,原生 JS,,源码仓库,JavaScript,0,FPS,2026-12-18
 266,Rocket Arena 3D · Night Circuit (Claude Opus 5.5),Mausertheking/ai-rocket-battle,https://fable52.games/play/rocket-arena-claude,https://mausertheking.github.io/ai-rocket-battle/claude/,原生 JS,,源码仓库,JavaScript,0,竞技,2026-12-18
+267,Dust and Deception · Kayıp Tapular,codemircan/My-GPT6.3-Astra-Demos,https://fable52.games/play/dust-and-deception,https://dust-and-deception.vercel.app/,原生 WebGL,,源码仓库,JavaScript,0,策略,2026-12-20
+268,Rocket Arena 3D · Night Circuit,Mausertheking/ai-rocket-battle,https://fable52.games/play/rocket-arena-codex,https://mausertheking.github.io/ai-rocket-battle/codex/,原生 WebGL,,源码仓库,JavaScript,0,竞技,2026-12-20
+269,Snapwreck,,https://fable52.games/play/snapwreck-azbgei,,原生 JS,,单文件 HTML,HTML,0,解谜,2026-12-20
+270,口袋精灵·Click,,https://fable52.games/play/click-4ivca4,https://koudaiclick.com/,原生 JS,,作者站点,JavaScript,0,休闲,2026-12-20
+271,RIFT,Emiryz-162/kb-oyunlari,https://fable52.games/play/kb-rift,https://emiryz-162.github.io/kb-oyunlari/1kb/,Canvas 2D,,源码仓库,JavaScript,0,休闲,2026-12-20
+272,Son Yörünge,Emiryz-162/kb-oyunlari,https://fable52.games/play/son-yorunge,https://emiryz-162.github.io/kb-oyunlari/10kb/,Canvas 2D,,源码仓库,JavaScript,0,休闲,2026-12-20
+273,Bubble Reef · 泡泡珊瑚礁,tingfeng347/windart,https://fable52.games/play/bubble-reef,https://tingfeng347.github.io/windart/?demo=arcade,Canvas 2D,,源码仓库,JavaScript,0,休闲,2026-12-20
+274,Sand Vault · 黄沙宝库,tingfeng347/windart,https://fable52.games/play/sand-vault,https://tingfeng347.github.io/windart/?demo=arcade,Canvas 2D,,源码仓库,JavaScript,0,解谜,2026-12-20
+275,Cloud Chaser · 追云者,tingfeng347/windart,https://fable52.games/play/cloud-chaser,https://tingfeng347.github.io/windart/?demo=arcade,Canvas 2D,,源码仓库,JavaScript,0,平台,2026-12-20
+276,Bento Beat · 便当节拍,tingfeng347/windart,https://fable52.games/play/bento-beat,https://tingfeng347.github.io/windart/?demo=arcade,Canvas 2D,,源码仓库,JavaScript,0,休闲,2026-12-20
+277,Lunar Guard · 月球卫士,tingfeng347/windart,https://fable52.games/play/lunar-guard,https://tingfeng347.github.io/windart/?demo=arcade,Canvas 2D,,源码仓库,JavaScript,0,策略,2026-12-20
+278,Polar Post · 极地邮差,tingfeng347/windart,https://fable52.games/play/polar-post,https://tingfeng347.github.io/windart/?demo=arcade,Canvas 2D,,源码仓库,JavaScript,0,跑酷,2026-12-20
+279,Neon Drive · 霓虹飞驰,tingfeng347/windart,https://fable52.games/play/neon-drive,https://tingfeng347.github.io/windart/?demo=arcade,Canvas 2D,,源码仓库,JavaScript,0,竞速,2026-12-20
+280,Sunset Skip · 落日冲浪,tingfeng347/windart,https://fable52.games/play/sunset-skip,https://tingfeng347.github.io/windart/?demo=arcade,Canvas 2D,,源码仓库,JavaScript,0,跑酷,2026-12-20
+281,Neon Rush · 100 KB,Emiryz-162/kb-oyunlari,https://fable52.games/play/neon-rush-100kb,https://emiryz-162.github.io/kb-oyunlari/100kb/,Canvas 2D,,源码仓库,JavaScript,0,竞速,2026-12-20
+282,Neon Maze · 霓虹迷宫,tingfeng347/windart,https://fable52.games/play/neon-maze,https://tingfeng347.github.io/windart/?demo=arcade,Canvas 2D,,源码仓库,JavaScript,0,解谜,2026-12-20
+283,Mossbound · 苔原奇旅,tingfeng347/windart,https://fable52.games/play/mossbound,https://tingfeng347.github.io/windart/?demo=arcade,Canvas 2D,,源码仓库,JavaScript,0,平台,2026-12-20
+284,家系樹 · きみの木陰で、また会おう,shioa2006-game/ONE_PROMPT_WORLDS,https://fable52.games/play/kakeiju,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game48/,Canvas 2D,,源码仓库,JavaScript,0,模拟,2026-12-20
+285,一手泥棒 · 黒猫は夜明けを盗み返す,shioa2006-game/ONE_PROMPT_WORLDS,https://fable52.games/play/itte-dorobo,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game46/,Canvas 2D,,源码仓库,JavaScript,0,策略,2026-12-20
+286,鈴狐夜行,shioa2006-game/ONE_PROMPT_WORLDS,https://fable52.games/play/suzugitsune-yakou,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game44/,Canvas 2D,,源码仓库,JavaScript,0,休闲,2026-12-20
+287,Astra Adventures · 星际奇航,tingfeng347/windart,https://fable52.games/play/astra-adventures,https://tingfeng347.github.io/windart/?demo=arcade,Canvas 2D,,源码仓库,JavaScript,0,FPS,2026-12-20
+288,棕榈海湾 · Palmline,tingfeng347/windart,https://fable52.games/play/palmline,https://tingfeng347.github.io/windart/?demo=palmline,原生 WebGL,,源码仓库,JavaScript,0,竞速,2026-12-20
+289,欢乐掼蛋,ktmud/guandan,https://fable52.games/play/huanle-guandan,https://ktmud.github.io/guandan/huanle/,原生 JS,,源码仓库,JavaScript,0,休闲,2026-12-20
+290,星夜大掼蛋,ktmud/guandan,https://fable52.games/play/xingye-guandan,https://ktmud.github.io/guandan/xingye/,原生 JS,,源码仓库,JavaScript,0,休闲,2026-12-20
+291,Кибер-Осада 3D · Carbon,mitfleg/cyber-siege-3d-ai-battle,https://fable52.games/play/cyber-siege-carbon,https://mitfleg.github.io/cyber-siege-3d-ai-battle/carbon/,原生 WebGL,,源码仓库,JavaScript,0,FPS,2026-12-20
+292,Кибер-Осада 3D · Astra,mitfleg/cyber-siege-3d-ai-battle,https://fable52.games/play/cyber-siege-astra,https://mitfleg.github.io/cyber-siege-3d-ai-battle/astra/,原生 WebGL,,源码仓库,JavaScript,0,FPS,2026-12-20
+293,República Zombie,josemarindelafuente/Republica-Zombie-Tucuman,https://fable52.games/play/republica-zombie,https://josemarindelafuente.github.io/Republica-Zombie-Tucuman/,原生 WebGL,,源码仓库,JavaScript,0,FPS,2026-12-20
+294,雪栖小镇 · Winter Haven,3496669617-code/winter-haven-gpt,https://fable52.games/play/winter-haven,https://3496669617-code.github.io/winter-haven-gpt/,原生 WebGL,,源码仓库,JavaScript,0,解谜,2026-12-20
+295,Housemouse,andeplane/housemouse,https://fable52.games/play/housemouse,https://andeplane.github.io/demos/housemouse/,原生 WebGL,,源码仓库,JavaScript,0,解谜,2026-12-20
+296,Moonwake · 달고래의 바다,wing0828/moonwake,https://fable52.games/play/moonwake,https://wing0828.github.io/moonwake/,原生 WebGL,,源码仓库,JavaScript,0,解谜,2026-12-20
+297,Volcano Run,StarKnightt/volcano-run,https://fable52.games/play/volcano-run,https://starknightt.github.io/volcano-run/,three.js,,源码仓库,JavaScript,0,模拟,2026-12-20
+298,长夜回声 · Echoes of Aeons,Epsilon07Lab/long-night-echoes,https://fable52.games/play/long-night-echoes,https://epsilon07lab.github.io/long-night-echoes/,原生 JS,,源码仓库,JavaScript,0,策略,2026-12-20
+299,The Ninth Shop · 第九间商店,workingyuanyuan/the-ninth-shop,https://fable52.games/play/the-ninth-shop,https://yuanaruru.com/the-ninth-shop/,原生 WebGL,,源码仓库,JavaScript,0,解谜,2026-12-20
+300,Dustwake · Freeride Descent,ammosu/dustwake,https://fable52.games/play/dustwake,https://ammosu.github.io/dustwake/,three.js,,源码仓库,JavaScript,0,体育,2026-12-20
+301,Rimefall,ammosu/rimefall,https://fable52.games/play/rimefall,https://ammosu.github.io/rimefall/,three.js,,源码仓库,JavaScript,0,体育,2026-12-20

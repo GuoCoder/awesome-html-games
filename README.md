@@ -4,10 +4,10 @@
 
 ### 多款 AI 编程模型生成、可直接在浏览器打开的网页小游戏合集
 
-[![收录 264](https://img.shields.io/badge/收录-264-6b4eff)](#toc)
-[![离线归档 33](https://img.shields.io/badge/离线归档-33-2ea44f)]()
-[![附源码 211](https://img.shields.io/badge/附源码-211-ff7a59)]()
-[![快照 2026-12-18](https://img.shields.io/badge/快照-2026--12--18-8b949e)]()
+[![收录 299](https://img.shields.io/badge/收录-299-6b4eff)](#toc)
+[![离线归档 34](https://img.shields.io/badge/离线归档-34-2ea44f)]()
+[![附源码 244](https://img.shields.io/badge/附源码-244-ff7a59)]()
+[![快照 2026-12-20](https://img.shields.io/badge/快照-2026--12--20-8b949e)]()
 
 </div>
 
@@ -15,15 +15,15 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：264 款（本地离线归档 33 款，其余为在线演示或源码链接） · 数据快照：2026-12-18
+**收录**：299 款（本地离线归档 34 款，其余为在线演示或源码链接） · 数据快照：2026-12-20
 
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（27）](#fps) · [动作（29）](#action) · [射击（1）](#shooter) · [竞速（23）](#racing) · [驾驶（2）](#driving) · [体育（6）](#sports) · [平台（8）](#platform) · [跑酷（5）](#runner) · [RPG（7）](#rpg) · [策略（17）](#strategy) · [RTS（1）](#rts) · [回合制（2）](#turn-based) · [解谜（35）](#puzzle) · [休闲（26）](#casual) · [模拟（11）](#simulation) · [开放世界（6）](#open-world) · [探索（13）](#exploration) · [冒险（1）](#adventure) · [恐怖（3）](#horror) · [仙侠（1）](#xianxia) · [MOBA（2）](#moba) · [竞技（2）](#arena) · [建造（2）](#building) · [io 贪吃蛇（2）](#io-snake) · [未分类（33）](#misc)
+[FPS（31）](#fps) · [动作（29）](#action) · [射击（1）](#shooter) · [竞速（26）](#racing) · [驾驶（2）](#driving) · [体育（8）](#sports) · [平台（10）](#platform) · [跑酷（7）](#runner) · [RPG（7）](#rpg) · [策略（21）](#strategy) · [RTS（1）](#rts) · [回合制（2）](#turn-based) · [解谜（42）](#puzzle) · [休闲（34）](#casual) · [模拟（13）](#simulation) · [开放世界（6）](#open-world) · [探索（13）](#exploration) · [冒险（1）](#adventure) · [恐怖（3）](#horror) · [仙侠（1）](#xianxia) · [MOBA（2）](#moba) · [竞技（3）](#arena) · [建造（2）](#building) · [io 贪吃蛇（2）](#io-snake) · [未分类（33）](#misc)
 
 <a id="fps"></a>
-## FPS（27）
+## FPS（31）
 
 <table>
 <tr>
@@ -256,6 +256,44 @@
 <sub><a href="https://fable52.games/play/carsi-baskini">在线试玩</a> · <a href="https://zafylmz.github.io/yapay-zeka-fps-testi/tur1/fable-5.2/">作者演示站</a> · <a href="https://github.com/zafylmz/yapay-zeka-fps-testi">源码</a></sub><br>
 <sub>感谢作者 @zafylmz 的开源分享</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/astra-adventures"><img src="screenshots/287.jpg" width="100%" alt="Astra Adventures · 星际奇航"></a><br>
+<b><a href="https://fable52.games/play/astra-adventures">Astra Adventures · 星际奇航</a></b><br>
+<sub>类别：FPS · 技术：Canvas 2D · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>WindArt 十二款口袋街机卡带之一：太空射击，方向键移动、A 开火、B 举盾。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/astra-adventures">在线试玩</a> · <a href="https://tingfeng347.github.io/windart/?demo=arcade">作者演示站</a> · <a href="https://github.com/tingfeng347/windart">源码</a></sub><br>
+<sub>感谢作者 @tingfeng347 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/cyber-siege-carbon"><img src="screenshots/291.jpg" width="100%" alt="Кибер-Осада 3D · Carbon"></a><br>
+<b><a href="https://fable52.games/play/cyber-siege-carbon">Кибер-Осада 3D · Carbon</a></b><br>
+<sub>类别：FPS · 技术：原生 WebGL · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>Gemini 4 Carbon 构建：轰击四座设防城区，分裂集束炮弹、引爆连锁反应击退守卫。FPS，源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/cyber-siege-carbon">在线试玩</a> · <a href="https://mitfleg.github.io/cyber-siege-3d-ai-battle/carbon/">作者演示站</a> · <a href="https://github.com/mitfleg/cyber-siege-3d-ai-battle">源码</a></sub><br>
+<sub>感谢作者 @mitfleg 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/cyber-siege-astra"><img src="screenshots/292.jpg" width="100%" alt="Кибер-Осада 3D · Astra"></a><br>
+<b><a href="https://fable52.games/play/cyber-siege-astra">Кибер-Осада 3D · Astra</a></b><br>
+<sub>类别：FPS · 技术：原生 WebGL · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>轨道炮瞄准四座设防城区，用三种炮弹击破反应堆城堡，推翻守卫。FPS，源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/cyber-siege-astra">在线试玩</a> · <a href="https://mitfleg.github.io/cyber-siege-3d-ai-battle/astra/">作者演示站</a> · <a href="https://github.com/mitfleg/cyber-siege-3d-ai-battle">源码</a></sub><br>
+<sub>感谢作者 @mitfleg 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/republica-zombie"><img src="screenshots/293.jpg" width="100%" alt="República Zombie"></a><br>
+<b><a href="https://fable52.games/play/republica-zombie">República Zombie</a></b><br>
+<sub>类别：FPS · 技术：原生 WebGL · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>守住图库曼独立广场，顶住三波僵尸，拾取三明治强化，奔向历史故居。FPS，源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/republica-zombie">在线试玩</a> · <a href="https://josemarindelafuente.github.io/Republica-Zombie-Tucuman/">作者演示站</a> · <a href="https://github.com/josemarindelafuente/Republica-Zombie-Tucuman">源码</a></sub><br>
+<sub>感谢作者 @josemarindelafuente 的开源分享</sub>
+</td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
@@ -543,7 +581,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="racing"></a>
-## 竞速（23）
+## 竞速（26）
 
 <table>
 <tr>
@@ -745,6 +783,32 @@
 <sub><a href="https://fable52.games/play/riviera-rush">在线试玩</a> · <a href="https://riviera-rush.vercel.app/">作者演示站</a> · <a href="https://github.com/codemircan/My-GPT6.3-Astra-Demos">源码</a></sub><br>
 <sub>感谢作者 @codemircan 的开源分享</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/neon-drive"><img src="screenshots/279.jpg" width="100%" alt="Neon Drive · 霓虹飞驰"></a><br>
+<b><a href="https://fable52.games/play/neon-drive">Neon Drive · 霓虹飞驰</a></b><br>
+<sub>类别：竞速 · 技术：Canvas 2D · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>WindArt 十二款口袋街机卡带之一：夜间车道躲避驾驶，左右转向超过前方车辆。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/neon-drive">在线试玩</a> · <a href="https://tingfeng347.github.io/windart/?demo=arcade">作者演示站</a> · <a href="https://github.com/tingfeng347/windart">源码</a></sub><br>
+<sub>感谢作者 @tingfeng347 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/neon-rush-100kb"><img src="screenshots/281.jpg" width="100%" alt="Neon Rush · 100 KB"></a><br>
+<b><a href="https://fable52.games/play/neon-rush-100kb">Neon Rush · 100 KB</a></b><br>
+<sub>类别：竞速 · 技术：Canvas 2D · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>92,762 字节的土耳其语合成波赛车：油门自动踩下冲下霓虹公路，在倒计时内穿过三道闸门，贴身超车连击，按住空格释放氮气。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/neon-rush-100kb">在线试玩</a> · <a href="https://emiryz-162.github.io/kb-oyunlari/100kb/">作者演示站</a> · <a href="https://github.com/Emiryz-162/kb-oyunlari">源码</a></sub><br>
+<sub>感谢作者 @Emiryz-162 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/palmline"><img src="screenshots/288.jpg" width="100%" alt="棕榈海湾 · Palmline"></a><br>
+<b><a href="https://fable52.games/play/palmline">棕榈海湾 · Palmline</a></b><br>
+<sub>类别：竞速 · 技术：原生 WebGL · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>日落时分驾 Corsa GT 巡游索拉纳湾：赶时间跑城市赛程、送货赚酬，或停下车在沙滩上寻四枚金币徽章。手机亦可游玩，源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/palmline">在线试玩</a> · <a href="https://tingfeng347.github.io/windart/?demo=palmline">作者演示站</a> · <a href="https://github.com/tingfeng347/windart">源码</a></sub><br>
+<sub>感谢作者 @tingfeng347 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -779,7 +843,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="sports"></a>
-## 体育（6）
+## 体育（8）
 
 <table>
 <tr>
@@ -834,12 +898,31 @@
 <sub>感谢作者 @JungleLiu-LHJ 的开源分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/dustwake"><img src="screenshots/300.jpg" width="100%" alt="Dustwake · Freeride Descent"></a><br>
+<b><a href="https://fable52.games/play/dustwake">Dustwake · Freeride Descent</a></b><br>
+<sub>类别：体育 · 技术：three.js · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>骑山地车沿维斯珀台地三条雪道速降，衔接落差与技巧动作，在两轮赛段中击败九名对手。体育，源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/dustwake">在线试玩</a> · <a href="https://ammosu.github.io/dustwake/">作者演示站</a> · <a href="https://github.com/ammosu/dustwake">源码</a></sub><br>
+<sub>感谢作者 @ammosu 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/rimefall"><img src="screenshots/301.jpg" width="100%" alt="Rimefall"></a><br>
+<b><a href="https://fable52.games/play/rimefall">Rimefall</a></b><br>
+<sub>类别：体育 · 技术：three.js · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>降落在韦拉山北坡，三条自由滑线路任选其一，干净利落滑完全程赢取奖牌与新装备。体育，源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/rimefall">在线试玩</a> · <a href="https://ammosu.github.io/rimefall/">作者演示站</a> · <a href="https://github.com/ammosu/rimefall">源码</a></sub><br>
+<sub>感谢作者 @ammosu 的开源分享</sub>
+</td>
+<td></td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="platform"></a>
-## 平台（8）
+## 平台（10）
 
 <table>
 <tr>
@@ -911,6 +994,25 @@
 <sub><a href="https://fable52.games/play/bellweather">在线试玩</a> · <a href="https://ryanbow230.com/bellweather/play/">作者演示站</a> · <a href="https://github.com/RyanBowie/bellweather">源码</a></sub><br>
 <sub>感谢作者 @RyanBowie 的开源分享</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/cloud-chaser"><img src="screenshots/275.jpg" width="100%" alt="Cloud Chaser · 追云者"></a><br>
+<b><a href="https://fable52.games/play/cloud-chaser">Cloud Chaser · 追云者</a></b><br>
+<sub>类别：平台 · 技术：Canvas 2D · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>WindArt 十二款口袋街机卡带之一：爬云跳跃，左右转向落到云朵上，一直往上攀。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/cloud-chaser">在线试玩</a> · <a href="https://tingfeng347.github.io/windart/?demo=arcade">作者演示站</a> · <a href="https://github.com/tingfeng347/windart">源码</a></sub><br>
+<sub>感谢作者 @tingfeng347 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/mossbound"><img src="screenshots/283.jpg" width="100%" alt="Mossbound · 苔原奇旅"></a><br>
+<b><a href="https://fable52.games/play/mossbound">Mossbound · 苔原奇旅</a></b><br>
+<sub>类别：平台 · 技术：Canvas 2D · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>WindArt 十二款口袋街机卡带之一：二段跳平台游戏，左右移动、A 连跳两次或踩踏敌人，按住 B 奔跑。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/mossbound">在线试玩</a> · <a href="https://tingfeng347.github.io/windart/?demo=arcade">作者演示站</a> · <a href="https://github.com/tingfeng347/windart">源码</a></sub><br>
+<sub>感谢作者 @tingfeng347 的开源分享</sub>
+</td>
+<td></td>
 <td></td>
 </tr>
 </table>
@@ -918,7 +1020,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="runner"></a>
-## 跑酷（5）
+## 跑酷（7）
 
 <table>
 <tr>
@@ -963,6 +1065,25 @@
 <sub><a href="https://fable52.games/play/night-dash">在线试玩</a> · <a href="https://akcodez.github.io/night-dash/">作者演示站</a> · <a href="https://github.com/AKCodez/night-dash">源码</a></sub><br>
 <sub>感谢作者 @AKCodez 的开源分享</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/polar-post"><img src="screenshots/278.jpg" width="100%" alt="Polar Post · 极地邮差"></a><br>
+<b><a href="https://fable52.games/play/polar-post">Polar Post · 极地邮差</a></b><br>
+<sub>类别：跑酷 · 技术：Canvas 2D · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>WindArt 十二款口袋街机卡带之一：冰面滑行送货，方向键在冰面上滑向信件。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/polar-post">在线试玩</a> · <a href="https://tingfeng347.github.io/windart/?demo=arcade">作者演示站</a> · <a href="https://github.com/tingfeng347/windart">源码</a></sub><br>
+<sub>感谢作者 @tingfeng347 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/sunset-skip"><img src="screenshots/280.jpg" width="100%" alt="Sunset Skip · 落日冲浪"></a><br>
+<b><a href="https://fable52.games/play/sunset-skip">Sunset Skip · 落日冲浪</a></b><br>
+<sub>类别：跑酷 · 技术：Canvas 2D · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>WindArt 十二款口袋街机卡带之一：冲浪跑酷，按 A 跳过浮标，沿途收集金币。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/sunset-skip">在线试玩</a> · <a href="https://tingfeng347.github.io/windart/?demo=arcade">作者演示站</a> · <a href="https://github.com/tingfeng347/windart">源码</a></sub><br>
+<sub>感谢作者 @tingfeng347 的开源分享</sub>
+</td>
+<td></td>
 <td></td>
 </tr>
 </table>
@@ -1042,7 +1163,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="strategy"></a>
-## 策略（17）
+## 策略（21）
 
 <table>
 <tr>
@@ -1192,7 +1313,40 @@
 <sub><a href="https://fable52.games/play/cotton-and-tide">在线试玩</a> · <a href="https://smkou.github.io/model-liberty-fable/">作者演示站</a> · <a href="https://github.com/SmKou/model-liberty-fable">源码</a></sub><br>
 <sub>感谢作者 @SmKou 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/dust-and-deception"><img src="screenshots/267.jpg" width="100%" alt="Dust and Deception · Kayıp Tapular"></a><br>
+<b><a href="https://fable52.games/play/dust-and-deception">Dust and Deception · Kayıp Tapular</a></b><br>
+<sub>类别：策略 · 技术：原生 WebGL · 语言：JavaScript · 游玩量：23</sub><br>
+<sub>俯视角 3D 铜岭潜行：带三名亡命之徒躲过巡逻，寻回三份遗失地契，再押送到红牧场。浏览器免费即玩，无需下载。</sub><br>
+<sub><a href="https://fable52.games/play/dust-and-deception">在线试玩</a> · <a href="https://dust-and-deception.vercel.app/">作者演示站</a> · <a href="https://github.com/codemircan/My-GPT6.3-Astra-Demos">源码</a></sub><br>
+<sub>感谢作者 @codemircan 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/lunar-guard"><img src="screenshots/277.jpg" width="100%" alt="Lunar Guard · 月球卫士"></a><br>
+<b><a href="https://fable52.games/play/lunar-guard">Lunar Guard · 月球卫士</a></b><br>
+<sub>类别：策略 · 技术：Canvas 2D · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>WindArt 十二款口袋街机卡带之一：轨道护盾，左右转向挡下来袭的彗星。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/lunar-guard">在线试玩</a> · <a href="https://tingfeng347.github.io/windart/?demo=arcade">作者演示站</a> · <a href="https://github.com/tingfeng347/windart">源码</a></sub><br>
+<sub>感谢作者 @tingfeng347 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/itte-dorobo"><img src="screenshots/285.jpg" width="100%" alt="一手泥棒 · 黒猫は夜明けを盗み返す"></a><br>
+<b><a href="https://fable52.games/play/itte-dorobo">一手泥棒 · 黒猫は夜明けを盗み返す</a></b><br>
+<sub>类别：策略 · 技术：Canvas 2D · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>黑猫贼攀上钟楼夺回时间：12 层 5×5 回合制战术，先借走敌人的招式，再让他们无法使出。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/itte-dorobo">在线试玩</a> · <a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game46/">作者演示站</a> · <a href="https://github.com/shioa2006-game/ONE_PROMPT_WORLDS">源码</a></sub><br>
+<sub>感谢作者 @shioa2006-game 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/long-night-echoes"><img src="screenshots/298.jpg" width="100%" alt="长夜回声 · Echoes of Aeons"></a><br>
+<b><a href="https://fable52.games/play/long-night-echoes">长夜回声 · Echoes of Aeons</a></b><br>
+<sub>类别：策略 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>观看八个文明为 128 个星域征战六千年，再在第 800 年介入促成停火。文明策略，源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/long-night-echoes">在线试玩</a> · <a href="https://epsilon07lab.github.io/long-night-echoes/">作者演示站</a> · <a href="https://github.com/Epsilon07Lab/long-night-echoes">源码</a></sub><br>
+<sub>感谢作者 @Epsilon07Lab 的开源分享</sub>
+</td>
 </tr>
 </table>
 
@@ -1246,7 +1400,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="puzzle"></a>
-## 解谜（35）
+## 解谜（42）
 
 <table>
 <tr>
@@ -1552,14 +1706,73 @@
 <sub><a href="https://fable52.games/play/prism-relay">在线试玩</a> · <a href="https://mehditalebi.dev/showcase/gemini-4-neon/prism-relay/">作者演示站</a> · <a href="https://github.com/mehditalebidev/gemini-4-neon-showcase">源码</a></sub><br>
 <sub>感谢作者 @mehditalebidev 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/snapwreck-azbgei"><img src="screenshots/269.jpg" width="100%" alt="Snapwreck"></a><br>
+<b><a href="https://fable52.games/play/snapwreck-azbgei">Snapwreck</a></b><br>
+<sub>类别：解谜 · 技术：原生 JS · 语言：HTML · 体量：685 KB · 游玩量：5</sub><br>
+<sub>把咧嘴笑的破坏球砸向九座破破烂烂的机器塔，崩断支撑、再把球拉回来触发连锁反应。物理破坏解谜，已离线归档。</sub><br>
+<sub><a href="games/269/">离线归档</a> · <a href="https://fable52.games/play/snapwreck-azbgei">在线试玩</a></sub><br>
+<sub>感谢作者 Starwhisk Post 的分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/sand-vault"><img src="screenshots/274.jpg" width="100%" alt="Sand Vault · 黄沙宝库"></a><br>
+<b><a href="https://fable52.games/play/sand-vault">Sand Vault · 黄沙宝库</a></b><br>
+<sub>类别：解谜 · 技术：Canvas 2D · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>WindArt 十二款口袋街机卡带之一：沙迷宫，方向键走走廊寻找宝石。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/sand-vault">在线试玩</a> · <a href="https://tingfeng347.github.io/windart/?demo=arcade">作者演示站</a> · <a href="https://github.com/tingfeng347/windart">源码</a></sub><br>
+<sub>感谢作者 @tingfeng347 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/neon-maze"><img src="screenshots/282.jpg" width="100%" alt="Neon Maze · 霓虹迷宫"></a><br>
+<b><a href="https://fable52.games/play/neon-maze">Neon Maze · 霓虹迷宫</a></b><br>
+<sub>类别：解谜 · 技术：Canvas 2D · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>WindArt 十二款口袋街机卡带之一：迷宫追逐，方向键转弯、A 冲刺，吃掉粉色格子反转追逐关系。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/neon-maze">在线试玩</a> · <a href="https://tingfeng347.github.io/windart/?demo=arcade">作者演示站</a> · <a href="https://github.com/tingfeng347/windart">源码</a></sub><br>
+<sub>感谢作者 @tingfeng347 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/winter-haven"><img src="screenshots/294.jpg" width="100%" alt="雪栖小镇 · Winter Haven"></a><br>
+<b><a href="https://fable52.games/play/winter-haven">雪栖小镇 · Winter Haven</a></b><br>
+<sub>类别：解谜 · 技术：原生 WebGL · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>亲手转动一座雪景小岛微缩模型，在黄昏、月光与极光之间切换，找出八处隐藏奇观。解谜，源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/winter-haven">在线试玩</a> · <a href="https://3496669617-code.github.io/winter-haven-gpt/">作者演示站</a> · <a href="https://github.com/3496669617-code/winter-haven-gpt">源码</a></sub><br>
+<sub>感谢作者 @3496669617-code 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/housemouse"><img src="screenshots/295.jpg" width="100%" alt="Housemouse"></a><br>
+<b><a href="https://fable52.games/play/housemouse">Housemouse</a></b><br>
+<sub>类别：解谜 · 技术：原生 WebGL · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>在 3D 房子里缩到老鼠大小，循着失窃八音盒的故事，钻过地板下的密道。解谜，源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/housemouse">在线试玩</a> · <a href="https://andeplane.github.io/demos/housemouse/">作者演示站</a> · <a href="https://github.com/andeplane/housemouse">源码</a></sub><br>
+<sub>感谢作者 @andeplane 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/moonwake"><img src="screenshots/296.jpg" width="100%" alt="Moonwake · 달고래의 바다"></a><br>
+<b><a href="https://fable52.games/play/moonwake">Moonwake · 달고래의 바다</a></b><br>
+<sub>类别：解谜 · 技术：原生 WebGL · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>划小船穿行三座韩国小岛，每座点亮一盏灯，把夜海中的月鲸唤醒。解谜，源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/moonwake">在线试玩</a> · <a href="https://wing0828.github.io/moonwake/">作者演示站</a> · <a href="https://github.com/wing0828/moonwake">源码</a></sub><br>
+<sub>感谢作者 @wing0828 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/the-ninth-shop"><img src="screenshots/299.jpg" width="100%" alt="The Ninth Shop · 第九间商店"></a><br>
+<b><a href="https://fable52.games/play/the-ninth-shop">The Ninth Shop · 第九间商店</a></b><br>
+<sub>类别：解谜 · 技术：原生 WebGL · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>黄昏走进被雨洗过的东京商店街，逛进八家开门店铺，找出第九家藏在哪。第一人称解谜，源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/the-ninth-shop">在线试玩</a> · <a href="https://yuanaruru.com/the-ninth-shop/">作者演示站</a> · <a href="https://github.com/workingyuanyuan/the-ninth-shop">源码</a></sub><br>
+<sub>感谢作者 @workingyuanyuan 的开源分享</sub>
+</td>
 </tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="casual"></a>
-## 休闲（26）
+## 休闲（34）
 
 <table>
 <tr>
@@ -1787,6 +2000,77 @@
 <sub><a href="games/250/">离线归档</a> · <a href="https://fable52.games/play/splitlight-250-lights-out-ula4zp">在线试玩</a></sub><br>
 <sub>感谢作者 Splitlight Grid Lab 的分享</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/click-4ivca4"><img src="screenshots/270.jpg" width="100%" alt="口袋精灵·Click"></a><br>
+<b><a href="https://fable52.games/play/click-4ivca4">口袋精灵·Click</a></b><br>
+<sub>类别：休闲 · 技术：原生 JS · 语言：JavaScript · 游玩量：4</sub><br>
+<sub>选一只初始波姆，每局胜利后朝野生生物掷球捕捉，像素小队挂机自动农场。放置抓宠，作者托管演示站，未公开独立源码。</sub><br>
+<sub><a href="https://fable52.games/play/click-4ivca4">在线试玩</a> · <a href="https://koudaiclick.com/">作者演示站</a></sub><br>
+<sub>感谢作者 卷死得了工作室 的分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/kb-rift"><img src="screenshots/271.jpg" width="100%" alt="RIFT"></a><br>
+<b><a href="https://fable52.games/play/kb-rift">RIFT</a></b><br>
+<sub>类别：休闲 · 技术：Canvas 2D · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>单个 HTML 文件仅 1,017 字节：让指针待在缺口里，发光圆环不断收拢，每穿过一圈速度再加快。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/kb-rift">在线试玩</a> · <a href="https://emiryz-162.github.io/kb-oyunlari/1kb/">作者演示站</a> · <a href="https://github.com/Emiryz-162/kb-oyunlari">源码</a></sub><br>
+<sub>感谢作者 @Emiryz-162 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/son-yorunge"><img src="screenshots/272.jpg" width="100%" alt="Son Yörünge"></a><br>
+<b><a href="https://fable52.games/play/son-yorunge">Son Yörünge</a></b><br>
+<sub>类别：休闲 · 技术：Canvas 2D · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>9,272 字节的土耳其语月球着陆器：调整姿态、消耗燃料，接住三块水晶，三项仪表全绿时降落到绿色停机坪。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/son-yorunge">在线试玩</a> · <a href="https://emiryz-162.github.io/kb-oyunlari/10kb/">作者演示站</a> · <a href="https://github.com/Emiryz-162/kb-oyunlari">源码</a></sub><br>
+<sub>感谢作者 @Emiryz-162 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/bubble-reef"><img src="screenshots/273.jpg" width="100%" alt="Bubble Reef · 泡泡珊瑚礁"></a><br>
+<b><a href="https://fable52.games/play/bubble-reef">Bubble Reef · 泡泡珊瑚礁</a></b><br>
+<sub>类别：休闲 · 技术：Canvas 2D · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>WindArt 十二款口袋街机卡带之一：潜水小游戏，按住 A 上浮，沿途收集泡泡。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/bubble-reef">在线试玩</a> · <a href="https://tingfeng347.github.io/windart/?demo=arcade">作者演示站</a> · <a href="https://github.com/tingfeng347/windart">源码</a></sub><br>
+<sub>感谢作者 @tingfeng347 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/bento-beat"><img src="screenshots/276.jpg" width="100%" alt="Bento Beat · 便当节拍"></a><br>
+<b><a href="https://fable52.games/play/bento-beat">Bento Beat · 便当节拍</a></b><br>
+<sub>类别：休闲 · 技术：Canvas 2D · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>WindArt 十二款口袋街机卡带之一：单行节拍游戏，音符落到线上时点按对应的方向键。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/bento-beat">在线试玩</a> · <a href="https://tingfeng347.github.io/windart/?demo=arcade">作者演示站</a> · <a href="https://github.com/tingfeng347/windart">源码</a></sub><br>
+<sub>感谢作者 @tingfeng347 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/suzugitsune-yakou"><img src="screenshots/286.jpg" width="100%" alt="鈴狐夜行"></a><br>
+<b><a href="https://fable52.games/play/suzugitsune-yakou">鈴狐夜行</a></b><br>
+<sub>类别：休闲 · 技术：Canvas 2D · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>日式回合制弹珠：把白狐在妖怪间弹射，一次瞄准一发，赢回夜路上的灯火。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/suzugitsune-yakou">在线试玩</a> · <a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game44/">作者演示站</a> · <a href="https://github.com/shioa2006-game/ONE_PROMPT_WORLDS">源码</a></sub><br>
+<sub>感谢作者 @shioa2006-game 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/huanle-guandan"><img src="screenshots/289.jpg" width="100%" alt="欢乐掼蛋"></a><br>
+<b><a href="https://fable52.games/play/huanle-guandan">欢乐掼蛋</a></b><br>
+<sub>类别：休闲 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>Claude Opus 5.5 版掼蛋：两副牌、两队，从 2 级打到 A，三个 AI 房间，含红心级牌与可选进贡。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/huanle-guandan">在线试玩</a> · <a href="https://ktmud.github.io/guandan/huanle/">作者演示站</a> · <a href="https://github.com/ktmud/guandan">源码</a></sub><br>
+<sub>感谢作者 @ktmud 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/xingye-guandan"><img src="screenshots/290.jpg" width="100%" alt="星夜大掼蛋"></a><br>
+<b><a href="https://fable52.games/play/xingye-guandan">星夜大掼蛋</a></b><br>
+<sub>类别：休闲 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>与四只可爱同伴角色离线打三局掼蛋，从 2 级打到 A，带提示与牌谱报告。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/xingye-guandan">在线试玩</a> · <a href="https://ktmud.github.io/guandan/xingye/">作者演示站</a> · <a href="https://github.com/ktmud/guandan">源码</a></sub><br>
+<sub>感谢作者 @ktmud 的开源分享</sub>
+</td>
+<td></td>
 <td></td>
 </tr>
 </table>
@@ -1794,7 +2078,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="simulation"></a>
-## 模拟（11）
+## 模拟（13）
 
 <table>
 <tr>
@@ -1890,6 +2174,25 @@
 <sub><a href="https://fable52.games/play/orbital-slingshot-telemetry">在线试玩</a> · <a href="https://mehditalebi.dev/showcase/gemini-4-neon/orbital-slingshot/">作者演示站</a> · <a href="https://github.com/mehditalebidev/gemini-4-neon-showcase">源码</a></sub><br>
 <sub>感谢作者 @mehditalebidev 的开源分享</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/kakeiju"><img src="screenshots/284.jpg" width="100%" alt="家系樹 · きみの木陰で、また会おう"></a><br>
+<b><a href="https://fable52.games/play/kakeiju">家系樹 · きみの木陰で、また会おう</a></b><br>
+<sub>类别：模拟 · 技术：Canvas 2D · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>把三株幼苗后代一代代送入荒野，直到家族树荫遮蔽干涸的泉眼。世代经营模拟，源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/kakeiju">在线试玩</a> · <a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game48/">作者演示站</a> · <a href="https://github.com/shioa2006-game/ONE_PROMPT_WORLDS">源码</a></sub><br>
+<sub>感谢作者 @shioa2006-game 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/volcano-run"><img src="screenshots/297.jpg" width="100%" alt="Volcano Run"></a><br>
+<b><a href="https://fable52.games/play/volcano-run">Volcano Run</a></b><br>
+<sub>类别：模拟 · 技术：three.js · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>驾救援直升机穿越喷发的火山口，在灰烬毁掉引擎前清出三道环，降落到 09 号山脊。飞行模拟，源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/volcano-run">在线试玩</a> · <a href="https://starknightt.github.io/volcano-run/">作者演示站</a> · <a href="https://github.com/StarKnightt/volcano-run">源码</a></sub><br>
+<sub>感谢作者 @StarKnightt 的开源分享</sub>
+</td>
+<td></td>
 <td></td>
 </tr>
 </table>
@@ -2179,7 +2482,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="arena"></a>
-## 竞技（2）
+## 竞技（3）
 
 <table>
 <tr>
@@ -2199,7 +2502,14 @@
 <sub><a href="https://fable52.games/play/rocket-arena-claude">在线试玩</a> · <a href="https://mausertheking.github.io/ai-rocket-battle/claude/">作者演示站</a> · <a href="https://github.com/Mausertheking/ai-rocket-battle">源码</a></sub><br>
 <sub>感谢作者 @Mausertheking 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/rocket-arena-codex"><img src="screenshots/268.jpg" width="100%" alt="Rocket Arena 3D · Night Circuit"></a><br>
+<b><a href="https://fable52.games/play/rocket-arena-codex">Rocket Arena 3D · Night Circuit</a></b><br>
+<sub>类别：竞技 · 技术：原生 WebGL · 语言：JavaScript · 游玩量：14</sub><br>
+<sub>各驾一辆火箭赛车、一颗发光球，夜落体育场 2 分 30 秒计时：跳跃、闪避翻转、漂移与加速，在 1v1 车球对决中冲过 bot。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/rocket-arena-codex">在线试玩</a> · <a href="https://mausertheking.github.io/ai-rocket-battle/codex/">作者演示站</a> · <a href="https://github.com/Mausertheking/ai-rocket-battle">源码</a></sub><br>
+<sub>感谢作者 @Mausertheking 的开源分享</sub>
+</td>
 </tr>
 </table>
 
