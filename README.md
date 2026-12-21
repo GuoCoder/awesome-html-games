@@ -4,10 +4,10 @@
 
 ### 多款 AI 编程模型生成、可直接在浏览器打开的网页小游戏合集
 
-[![收录 299](https://img.shields.io/badge/收录-299-6b4eff)](#toc)
-[![离线归档 34](https://img.shields.io/badge/离线归档-34-2ea44f)]()
-[![附源码 244](https://img.shields.io/badge/附源码-244-ff7a59)]()
-[![快照 2026-12-20](https://img.shields.io/badge/快照-2026--12--20-8b949e)]()
+[![收录 301](https://img.shields.io/badge/收录-301-6b4eff)](#toc)
+[![离线归档 35](https://img.shields.io/badge/离线归档-35-2ea44f)]()
+[![附源码 245](https://img.shields.io/badge/附源码-245-ff7a59)]()
+[![快照 2026-12-21](https://img.shields.io/badge/快照-2026--12--21-8b949e)]()
 
 </div>
 
@@ -15,12 +15,12 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：299 款（本地离线归档 34 款，其余为在线演示或源码链接） · 数据快照：2026-12-20
+**收录**：301 款（本地离线归档 35 款，其余为在线演示或源码链接） · 数据快照：2026-12-21
 
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（31）](#fps) · [动作（29）](#action) · [射击（1）](#shooter) · [竞速（26）](#racing) · [驾驶（2）](#driving) · [体育（8）](#sports) · [平台（10）](#platform) · [跑酷（7）](#runner) · [RPG（7）](#rpg) · [策略（21）](#strategy) · [RTS（1）](#rts) · [回合制（2）](#turn-based) · [解谜（42）](#puzzle) · [休闲（34）](#casual) · [模拟（13）](#simulation) · [开放世界（6）](#open-world) · [探索（13）](#exploration) · [冒险（1）](#adventure) · [恐怖（3）](#horror) · [仙侠（1）](#xianxia) · [MOBA（2）](#moba) · [竞技（3）](#arena) · [建造（2）](#building) · [io 贪吃蛇（2）](#io-snake) · [未分类（33）](#misc)
+[FPS（31）](#fps) · [动作（29）](#action) · [射击（1）](#shooter) · [竞速（26）](#racing) · [驾驶（2）](#driving) · [体育（8）](#sports) · [平台（10）](#platform) · [跑酷（7）](#runner) · [RPG（7）](#rpg) · [策略（21）](#strategy) · [RTS（1）](#rts) · [回合制（2）](#turn-based) · [解谜（43）](#puzzle) · [休闲（35）](#casual) · [模拟（13）](#simulation) · [开放世界（6）](#open-world) · [探索（13）](#exploration) · [冒险（1）](#adventure) · [恐怖（3）](#horror) · [仙侠（1）](#xianxia) · [MOBA（2）](#moba) · [竞技（3）](#arena) · [建造（2）](#building) · [io 贪吃蛇（2）](#io-snake) · [未分类（33）](#misc)
 
 <a id="fps"></a>
 ## FPS（31）
@@ -1400,7 +1400,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="puzzle"></a>
-## 解谜（42）
+## 解谜（43）
 
 <table>
 <tr>
@@ -1767,12 +1767,24 @@
 <sub>感谢作者 @workingyuanyuan 的开源分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/bento-ferry-bwudzs"><img src="screenshots/302.jpg" width="100%" alt="Bento Ferry"></a><br>
+<b><a href="https://fable52.games/play/bento-ferry-bwudzs">Bento Ferry</a></b><br>
+<sub>类别：解谜 · 技术：原生 JS · 语言：HTML · 体量：15 KB · 游玩量：0</sub><br>
+<sub>把三文鱼、鸡蛋与手卷整齐码进十二个便当盒，不旋转拼片、不留一丝空隙的便当收纳解谜。</sub><br>
+<sub><a href="games/302/">离线归档</a> · <a href="https://fable52.games/play/bento-ferry-bwudzs">在线试玩</a></sub><br>
+<sub>感谢作者 Chirpdeck 的分享</sub>
+</td>
+<td></td>
+<td></td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="casual"></a>
-## 休闲（34）
+## 休闲（35）
 
 <table>
 <tr>
@@ -2070,7 +2082,14 @@
 <sub><a href="https://fable52.games/play/xingye-guandan">在线试玩</a> · <a href="https://ktmud.github.io/guandan/xingye/">作者演示站</a> · <a href="https://github.com/ktmud/guandan">源码</a></sub><br>
 <sub>感谢作者 @ktmud 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/glow-grove"><img src="screenshots/303.jpg" width="100%" alt="Glow Grove · 萤光森林"></a><br>
+<b><a href="https://fable52.games/play/glow-grove">Glow Grove · 萤光森林</a></b><br>
+<sub>类别：休闲 · 技术：Canvas 2D · 语言：JavaScript · 游玩量：0</sub><br>
+<sub>WindArt 十二款口袋街机卡带之一：萤火虫追逐，方向键转向跟住发光的萤火虫。源码已开源。</sub><br>
+<sub><a href="https://fable52.games/play/glow-grove">在线试玩</a> · <a href="https://tingfeng347.github.io/windart/?demo=arcade">作者演示站</a> · <a href="https://github.com/tingfeng347/windart">源码</a></sub><br>
+<sub>感谢作者 @tingfeng347 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>

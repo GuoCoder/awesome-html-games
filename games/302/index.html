@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Bento Ferry · Pack a picnic</title>
+<style>
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none}
+body{margin:0;color:#234744;background-color:#ffefd2;background-image:linear-gradient(#d8674511 50%,transparent 50%),linear-gradient(90deg,#d8674511 50%,transparent 50%);background-size:32px 32px;font:600 15px system-ui,sans-serif}
+main{margin:auto;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;min-height:100svh;padding:14px 0}
+section,header,nav,#tray{width:min(94vw,430px)}header,nav{display:flex;align-items:center;justify-content:space-between}
+h1{font:bold 38px/1 Georgia,serif;letter-spacing:-2px;margin:0;color:#1a4e4a}i{color:#c7422b}
+#order{background:#204c49;color:#fff9d6;padding:9px 14px;border-radius:24px;letter-spacing:1px;font-size:12px}
+button{font:inherit;color:inherit;cursor:pointer;border:1px solid #ddc697;background:#fff8e5;box-shadow:0 3px #d5aa79;border-radius:16px;min-height:42px;touch-action:manipulation;padding:0 14px}
+button:active{transform:translateY(2px);box-shadow:none}
+button#order{border:none;box-shadow:none;text-decoration:underline;text-underline-offset:3px;min-height:34px}
+dialog{width:min(92vw,340px);background:#fffaed;color:#204c49;border:0;border-radius:20px;padding:20px}
+dialog::backdrop{background:#16332db3}
+dialog h2{margin:0;font:bold 26px Georgia}dialog p{white-space:pre-line;line-height:1.6}
+#board{display:block;width:min(88vw,400px,46svh);aspect-ratio:1;touch-action:none;border-radius:9%;box-shadow:0 7px #752f22,0 16px 24px #884b2d40;background:#b04431}
+#status{text-align:center;min-height:2.55em;line-height:1.28;margin:6px 0 0;padding:0 8px;max-width:400px;font-size:15px;display:grid;place-items:center}
+#tray{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.food{padding:2px;height:clamp(64px,12svh,108px);touch-action:none;position:relative}
+.food canvas{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.food.selected{outline:3px solid #217565;background:#f2fff2}
+.food.done{background:#eed9ad;opacity:.65;box-shadow:none}
+.food.done:after{content:'✓';position:absolute;top:3px;right:8px;color:#1c5549}
+@media (hover:hover), (pointer:fine){
+ .food:before{content:attr(data-key);position:absolute;top:3px;left:4px;font:bold 12px/18px system-ui;width:18px;color:#fff8e5;background:#204c49;border-radius:6px}
+ .food{padding-left:21px}
+}
+#board:focus-visible{outline:3px solid #206355;outline-offset:4px}
+nav{gap:8px}nav button{flex:1;font-size:14px;padding:0 6px}
+#next{background:#206355;color:white;width:min(90vw,380px);border:0;box-shadow:0 4px #143d35}
+small{font:600 10px system-ui;letter-spacing:2px;text-transform:uppercase;color:#856143}
+@media(max-height:760px){main{gap:8px;padding:9px 0}#board{width:min(83vw,42svh)}h1{font-size:31px}#status{font-size:13px}small{display:none}}
+@media(orientation:landscape) and (max-height:600px){main{display:grid;grid-template-columns:min(44vw,78svh) min(47vw,420px);gap:9px 4vw;align-content:center;justify-items:center}#board{grid-column:1;grid-row:1/6;width:100%}header,nav,#tray,#next{width:100%}small{display:none}h1{font-size:26px}.food{height:19svh;min-height:42px}#status{font-size:13px}#order{padding:6px 9px}}
+</style>
+<main><header><h1>Bento <i>Ferry</i></h1><span id="order"></span></header>
+<canvas id="board" width="800" height="800" tabindex="-1" aria-label="Bento box. Tap food then a spot, or choose by number, move with arrows and press Enter to pack."></canvas>
+<p id="status" aria-live="polite"></p><div id="tray"></div>
+<button id="next" hidden></button>
+<nav><button id="undo">↶ Undo</button><button id="hint">Hint</button><button id="reset">Reset</button></nav>
+<small>Chirpdeck · AI-assisted game</small></main>
+<script>
+const levels=[[3,[[[0,0],[0,1]],[[0,0],[1,0],[1,1],[2,0]],[[0,0],[0,1],[1,1]]],[5,0,3]],[3,[[[0,0],[0,1],[0,2],[1,1]],[[0,0],[1,0]],[[0,0],[1,0],[1,1]]],[0,7,1]],[4,[[[0,0],[0,1],[0,2],[1,2]],[[0,0],[0,1],[0,2],[0,3],[1,3]],[[0,1],[1,0],[1,1]],[[0,0],[0,1],[1,0],[1,1]]],[1,0,10,2]],[4,[[[0,0],[0,1],[0,2],[1,2]],[[0,0],[0,1],[1,0],[1,1]],[[0,0],[0,1],[1,0],[1,1],[2,0]],[[0,0],[0,1],[0,2]]],[6,8,0,3]],[4,[[[0,0],[0,1],[0,2],[1,2]],[[0,0],[0,1],[1,0],[1,1]],[[0,0],[1,0],[1,1]],[[0,0],[1,0],[1,1],[2,0],[2,1]]],[4,2,0,9]],[4,[[[0,0],[1,0],[1,1]],[[0,0],[0,1],[1,1]],[[0,2],[1,0],[1,1],[1,2]],[[0,0],[1,0],[2,0]],[[0,0],[0,1],[1,0]]],[1,0,2,13,8]],[4,[[[0,0],[1,0],[1,1],[2,0]],[[0,1],[1,1],[2,0],[2,1]],[[0,0],[0,1]],[[0,0],[1,0],[2,0]],[[0,0],[0,1],[1,1]]],[1,5,8,13,0]],[5,[[[0,0],[0,1],[1,1],[1,2],[2,1],[2,2]],[[0,0],[0,2],[0,3],[1,0],[1,1],[1,2]],[[0,1],[1,0],[1,1]],[[0,0],[0,1],[1,1],[2,1]],[[0,0],[1,0],[1,1],[2,0],[2,1],[3,1]]],[5,3,18,15,0]],[5,[[[0,1],[0,2],[0,3],[1,1],[2,0],[2,1]],[[0,0],[1,0],[1,1],[2,0],[2,1]],[[0,0],[0,1]],[[0,0],[0,1],[0,2],[0,3],[1,0],[2,0]],[[0,1],[1,1],[2,0],[2,1],[3,1],[4,1]]],[1,12,4,0,15]],[5,[[[0,1],[0,2],[1,0],[1,1],[1,2]],[[0,0],[0,1],[0,2],[1,0]],[[0,0],[0,1],[1,1]],[[0,1],[0,2],[1,0],[1,1]],[[0,0],[0,1],[1,0],[1,1]],[[0,0],[1,0],[1,1],[1,2],[2,0]]],[13,10,0,3,16,1]],[5,[[[0,1],[0,2],[1,0],[1,1],[1,2]],[[0,0],[0,1],[0,2],[0,3],[1,0]],[[0,0],[0,1],[0,2]],[[0,0],[0,1],[1,0],[1,1]],[[0,0],[0,1],[0,2],[1,0],[1,1]],[[0,1],[1,0],[1,1]]],[1,0,14,17,3,15]],[5,[[[0,0],[0,1],[0,2],[0,3]],[[0,0],[0,1],[1,0],[1,1],[2,0]],[[0,1],[0,2],[1,0],[1,1],[1,2]],[[0,0],[0,1],[0,2],[1,0],[1,1]],[[0,0],[1,0]],[[0,0],[1,0],[1,1],[2,1]]],[4,0,2,10,21,17]]];
+const $=id=>document.getElementById(id),board=$('board'),tray=$('tray'),ctx=board.getContext('2d');
+const colors=['#ff967a','#ffd663','#fff7d8','#aded95','#fd8776','#c0b0f7'],names=['Salmon','Egg','Maki','Kiwi','Tomato','Plum'];
+let level=0,n,parts,answer,pos,sel,historyList,hover,hint,drag,won;
+function rect(c,x,y,w,h,r,color){c.fillStyle=color;c.beginPath();c.roundRect(x,y,w,h,r);c.fill()}
+function dot(c,x,y,r,color){c.fillStyle=color;c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fill()}
+function icon(c,id,x,y,s){
+ c.save();c.translate(x+s/2,y+s/2);c.scale(s/100,s/100);c.rotate(.14*(id%2?-1:1));
+ dot(c,0,3,34,'#63342325');
+ if(id===0){rect(c,-35,-26,70,56,16,'#ffefe0');rect(c,-35,-29,70,51,14,'#f26342');for(let i=-18;i<30;i+=18){c.beginPath();c.moveTo(i-8,-28);c.quadraticCurveTo(i,2,i+6,21);c.strokeStyle='#ffc2aa';c.lineWidth=5;c.stroke()}}
+ if(id===1){rect(c,-35,-25,70,56,14,'#fff3ce');rect(c,-36,-30,72,53,12,'#ffad22');rect(c,-31,-25,62,16,7,'#ffdc60');rect(c,-10,-31,20,62,3,'#28554a')}
+ if(id===2){dot(c,0,0,36,'#1c4538');dot(c,0,0,29,'#fff');rect(c,-15,-14,28,28,6,'#ef6c42');dot(c,10,10,8,'#89ba55')}
+ if(id===3){dot(c,0,0,36,'#477b36');dot(c,0,0,32,'#a2da49');dot(c,0,0,15,'#eef5ad');for(let j=0;j<10;j++){c.rotate(Math.PI/5);dot(c,0,21,2.6,'#38422a')}}
+ if(id>=4){dot(c,0,0,34,id===4?'#db4033':'#7a46a0');dot(c,-13,-9,9,'#ffffff45');for(let j=0;j<5;j++){c.rotate(2*Math.PI/5);rect(c,-5,-23,10,25,5,'#265743')}}
+ c.restore()
+}
+function piece(c,i,x,y,s,alpha=1){
+ c.save();c.globalAlpha=alpha;let shape=parts[i];
+ for(const [a,b] of shape){
+  const u=x+s*a,v=y+s*b;
+  rect(c,u+2,v+2,s-4,s-4,s*.22,colors[i]);
+  for(const [dx,dy] of [[1,0],[0,1]])if(shape.some(([r,t])=>r===a+dx&&t===b+dy))
+    rect(c,u+s*(.15+dx*.5),v+s*(.15+dy*.5),s*.7,s*.7,3,colors[i])
+ }
+ for(const [a,b] of shape)icon(c,i,x+a*s,y+b*s,s);
+ c.restore()
+}
+function cells(i,k){
+ if(k<0||k>=n*n)return [];
+ const a=k%n,b=Math.floor(k/n);
+ return parts[i].map(([x,y])=>x+a>=n||y+b>=n?-1:k+x+n*y)
+}
+function occupied(k){return pos.findIndex((v,i)=>v>=0&&cells(i,v).includes(k))}
+function fits(i,k){return k>=0&&k<n*n&&cells(i,k).every(q=>q>=0&&[i,-1].includes(occupied(q)))}
+function draw(previewOnly=false){
+ const c=ctx,s=724/n;
+ rect(c,0,0,800,800,72,'#be4d36');rect(c,14,12,772,772,65,'#f38858');rect(c,28,27,744,744,56,'#7a3023');
+ for(let j=0;j<n*n;j++){const x=38+j%n*s,y=38+Math.floor(j/n)*s;rect(c,x+3,y+3,s-6,s-6,27,'#9e4d36');dot(c,x+s/2,y+s/2,8,'#c77955')}
+ function place(i,k,a){piece(c,i,38+k%n*s,38+Math.floor(k/n)*s,s,a)}
+ pos.forEach((k,i)=>{if(k>=0)place(i,k,1)});
+ if(mouseCell!==null&&sel!==null&&fits(sel,mouseCell))place(sel,mouseCell,.70);
+ if(previewOnly)return;
+ if(hint!==null&&hover!==answer[hint])place(hint,answer[hint],.56);
+ if(hover!==null&&sel!==null&&fits(sel,hover))place(sel,hover,.68);
+ if(drag===null&&hover!==null&&sel!==null&&!fits(sel,hover)){
+  c.save();c.strokeStyle='#fff8e5';c.lineWidth=9;c.setLineDash([20,10]);
+  for(const k of cells(sel,hover))if(k>=0)c.strokeRect(48+k%n*s,48+Math.floor(k/n)*s,s-20,s-20);
+  c.restore()
+ }
+ won=pos.every(v=>v>=0);tray.style.display=won?"none":"grid";
+ Array.from(tray.children).forEach((b,i)=>{b.className='food'+(i===sel?' selected':'')+(pos[i]>=0?' done':'');b.setAttribute('aria-pressed',String(sel===i))});
+ $('next').hidden=!won;$('next').textContent=level===levels.length-1?'Pack all 12 again  ↻':'Next lunch  →';
+ if(won)$('status').textContent=level===11?'Twelve perfect lunches. The ferry is ready!':'Packed to perfection!';
+}
+function save(){historyList.push(pos.slice())}
+function select(i){
+ hover=null;
+ if(hint!==i)hint=null;
+ if(pos[i]>=0){save();pos[i]=-1}
+ sel=i;$('status').textContent=names[i]+' selected. Tap the box to place it.';draw()
+}
+function nearest(i,k){
+ if(k<0)return null;
+ if(hint===i&&cells(i,answer[i]).includes(k))return answer[i];
+ const group=parts[i],opts=group.map(([x,y])=>k%n>=x?k-x-n*y:-1).filter(t=>fits(i,t));
+ return opts[0]??null
+}
+function move(i,k){
+ if(k===null||!fits(i,k)){$('status').textContent='Try another spot, or tap a packed piece to lift it.';draw();return}
+ save();pos[i]=k;sel=hover=hint=null;$('status').textContent='Tap another portion. Tap a packed one to lift it.';draw()
+}
+function cell(e){
+ const b=board.getBoundingClientRect(),x=Math.floor(((e.clientX-b.left)*800/b.width-38)*n/724),y=Math.floor(((e.clientY-b.top)*800/b.height-38)*n/724);
+ return x<0||x>=n||y<0||y>=n?-1:x+n*y
+}
+function load(index){
+ level=index;[n,parts,answer]=levels[level];sel=drag=hover=hint=null;pos=parts.map(()=>-1);historyList=[];
+ $('order').textContent='BOX '+String(level+1).padStart(2,'0')+' / 12';
+ $('status').textContent='Fill the box without gaps. Drag a portion or tap to select.';
+ tray.replaceChildren();
+ parts.forEach((shape,i)=>{
+  const b=document.createElement('button'),c=document.createElement('canvas');
+  b.setAttribute('aria-label',names[i]);c.width=288;c.height=208;b.append(c);tray.append(b);
+  const w=1+Math.max(...shape.map(t=>t[0])),h=1+Math.max(...shape.map(t=>t[1])),s=Math.min(274/w,198/h,106);
+  piece(c.getContext('2d'),i,(288-s*w)/2,(208-s*h)/2,s);
+  let before;
+  b.onpointerdown=e=>{
+   if(!e.isPrimary||e.button||drag!==null)return;
+   b.setPointerCapture(e.pointerId);
+   before={pos:pos.slice(),sel,hint,hover,keyboard:document.activeElement===board,undo:historyList.length,status:$('status').textContent};
+   drag=e.pointerId;select(i)
+  };
+  b.onpointermove=e=>{if(e.pointerId!==drag)return;hover=nearest(i,cell(e));draw()};
+  function cancelDrag(e){
+   if(e.pointerId!==drag||!before)return;
+   drag=null;hover=before.hover;
+   pos=before.pos;sel=before.sel;hint=before.hint;historyList.length=before.undo;
+   if(before.keyboard)board.focus({preventScroll:true});
+   $('status').textContent=before.status;before=null;draw()
+  }
+  b.onpointercancel=b.onlostpointercapture=cancelDrag;
+  b.onpointerup=e=>{
+   if(e.pointerId!==drag||!before)return;
+   const k=cell(e),target=nearest(i,k);
+   if(before.pos[i]>=0){
+    const r=b.getBoundingClientRect();
+    const onTray=e.clientX>=r.left&&e.clientX<=r.right&&e.clientY>=r.top&&e.clientY<=r.bottom;
+    if(!onTray){
+     if(target===null||target===before.pos[i])return cancelDrag(e);
+     // Move directly from the original board. The temporary lift is not an undo step.
+     pos=before.pos;historyList.length=before.undo
+    }
+   }
+   before=null;drag=hover=null;
+   if(k!==-1)move(i,target);else draw()
+  };
+  b.dataset.key=String(i+1);
+  b.setAttribute('aria-keyshortcuts',String(i+1));
+  b.onclick=e=>{if(e.detail===0&&drag===null&&!won)pickKey(i)}
+ });draw()
+}
+function previewKey(k){
+ hover=k;board.focus({preventScroll:true});
+ const spot='row '+(1+Math.floor(k/n))+', column '+(1+k%n);
+ $('status').textContent=names[sel]+' · '+spot+'. '+(fits(sel,k)?'Arrows to move, Enter to pack.':'Blocked. Move with arrows.');
+ draw()
+}
+function pickKey(i){
+ const from=pos[i];
+ select(i);previewKey(hint===i?answer[i]:Math.max(0,from))
+}
+document.addEventListener('keydown',e=>{
+ if(drag!==null||e.ctrlKey||e.altKey||e.metaKey||document.querySelector('dialog[open]'))return;
+ if(e.repeat&&!e.key.startsWith('Arrow'))return;
+ if(e.key==='u'){$('undo').click();return}
+ if(won)return;
+ if(/^[1-6]$/.test(e.key)&&Number(e.key)<=parts.length){pickKey(Number(e.key)-1);return}
+ if(e.key==='h'){$('hint').click();previewKey(hint===null?0:answer[hint]);return}
+ if(sel===null)return;
+ if(e.key.startsWith('Arrow')){
+  e.preventDefault();
+  const k=hover??(hint===sel?answer[sel]:0);
+  const [dx,dy]={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];
+  const x=k%n+dx,y=Math.floor(k/n)+dy;
+  previewKey(x>=0&&y>=0&&parts[sel].every(([a,b])=>x+a<n&&y+b<n)?x+y*n:k);
+ }else if(e.target===board&&hover!==null&&(e.key==='Enter'||e.key===' ')){
+  e.preventDefault();
+  if(!fits(sel,hover))return;
+  move(sel,hover);
+  if(won)$('next').focus({preventScroll:true});
+  else $('status').textContent='Choose 1–'+parts.length+' to pack more. U to undo, H for a hint.'
+ }
+});
+board.onpointerdown=e=>{
+ if(won||!e.isPrimary||e.button||drag!==null)return;
+ const k=cell(e);if(k===-1)return;
+ if(occupied(k)>=0)select(occupied(k));else if(sel!==null)move(sel,nearest(sel,k));else $('status').textContent='Choose a portion below first.'
+};
+$('undo').onclick=()=>{if(drag!==null)return;if(historyList.length)pos=historyList.pop();hint=hover=sel=null;$('status').textContent='Pick a portion to continue.';draw()};
+$('reset').onclick=()=>{
+ if(drag!==null)return;
+ // Clear the current box without discarding the player's last board.
+ if(pos.some(k=>k>=0)){save();pos.fill(-1)}
+ sel=hover=hint=null;
+ $('status').textContent=historyList.length?'Box cleared. Undo to bring your food back.':'Fill the box without gaps. Drag a portion or tap to select.';
+ draw()
+};
+$('next').onclick=()=>{
+ if(!won)return;
+ load((level+1)%levels.length)
+};
+$('hint').onclick=()=>{
+ if(won||drag!==null)return;
+ let i=pos.findIndex((v,i)=>v>=0&&v!==answer[i]);
+ if(i!==-1){select(i);$('status').textContent='Lifted '+names[i].toLowerCase()+'. Try a different corner.';return}
+ i=pos.indexOf(-1);select(i);hint=i;$('status').textContent='Tap the faded '+names[i].toLowerCase()+' to pack it.';draw()
+};
+// Show the actual footprint for click-to-place, without committing a move.
+// The pointer preview is separate from keyboard focus, hint and drag state.
+let mouseCell=null;
+function clearPreview(){
+ board.style.cursor='';
+ if(mouseCell===null)return;
+ mouseCell=null;
+ draw(true)
+}
+board.addEventListener('pointermove',e=>{
+ if(e.pointerType!=='mouse'||e.buttons||won||drag!==null||sel===null||hover!==null||hint!==null)return;
+ const k=cell(e);
+ if(k<0){clearPreview();return}
+ const filled=occupied(k)>=0;
+ const target=filled?null:nearest(sel,k);
+ board.style.cursor=filled?'grab':target===null?'not-allowed':'pointer';
+ if(target!==mouseCell){mouseCell=target;draw(true)}
+});
+board.addEventListener('pointerleave',clearPreview);
+for(const name of ['pointerdown','keydown','click']){
+ document.addEventListener(name,clearPreview,true)
+}
+window.addEventListener('blur',clearPreview);
+
+load(0)
+</script></html>
+

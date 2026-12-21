@@ -298,3 +298,5 @@ id,name,repo,play_url,author_demo,render,build,delivery,language,stars,category,
 299,The Ninth Shop · 第九间商店,workingyuanyuan/the-ninth-shop,https://fable52.games/play/the-ninth-shop,https://yuanaruru.com/the-ninth-shop/,原生 WebGL,,源码仓库,JavaScript,0,解谜,2026-12-20
 300,Dustwake · Freeride Descent,ammosu/dustwake,https://fable52.games/play/dustwake,https://ammosu.github.io/dustwake/,three.js,,源码仓库,JavaScript,0,体育,2026-12-20
 301,Rimefall,ammosu/rimefall,https://fable52.games/play/rimefall,https://ammosu.github.io/rimefall/,three.js,,源码仓库,JavaScript,0,体育,2026-12-20
+302,Bento Ferry,,https://fable52.games/play/bento-ferry-bwudzs,,原生 JS,,单文件 HTML,HTML,0,解谜,2026-12-21
+303,Glow Grove · 萤光森林,tingfeng347/windart,https://fable52.games/play/glow-grove,https://tingfeng347.github.io/windart/?demo=arcade,Canvas 2D,,源码仓库,JavaScript,0,休闲,2026-12-21
