@@ -4,9 +4,9 @@
 
 ### 多款 AI 编程模型生成、可直接在浏览器打开的网页小游戏合集
 
-[![收录 301](https://img.shields.io/badge/收录-301-6b4eff)](#toc)
-[![离线归档 35](https://img.shields.io/badge/离线归档-35-2ea44f)]()
-[![附源码 245](https://img.shields.io/badge/附源码-245-ff7a59)]()
+[![收录 304](https://img.shields.io/badge/收录-304-6b4eff)](#toc)
+[![离线归档 36](https://img.shields.io/badge/离线归档-36-2ea44f)]()
+[![附源码 246](https://img.shields.io/badge/附源码-246-ff7a59)]()
 [![快照 2026-12-21](https://img.shields.io/badge/快照-2026--12--21-8b949e)]()
 
 </div>
@@ -15,12 +15,12 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：301 款（本地离线归档 35 款，其余为在线演示或源码链接） · 数据快照：2026-12-21
+**收录**：304 款（本地离线归档 36 款，其余为在线演示或源码链接） · 数据快照：2026-12-21
 
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（31）](#fps) · [动作（29）](#action) · [射击（1）](#shooter) · [竞速（26）](#racing) · [驾驶（2）](#driving) · [体育（8）](#sports) · [平台（10）](#platform) · [跑酷（7）](#runner) · [RPG（7）](#rpg) · [策略（21）](#strategy) · [RTS（1）](#rts) · [回合制（2）](#turn-based) · [解谜（43）](#puzzle) · [休闲（35）](#casual) · [模拟（13）](#simulation) · [开放世界（6）](#open-world) · [探索（13）](#exploration) · [冒险（1）](#adventure) · [恐怖（3）](#horror) · [仙侠（1）](#xianxia) · [MOBA（2）](#moba) · [竞技（3）](#arena) · [建造（2）](#building) · [io 贪吃蛇（2）](#io-snake) · [未分类（33）](#misc)
+[FPS（31）](#fps) · [动作（29）](#action) · [射击（1）](#shooter) · [竞速（26）](#racing) · [驾驶（2）](#driving) · [体育（8）](#sports) · [平台（10）](#platform) · [跑酷（7）](#runner) · [RPG（7）](#rpg) · [策略（21）](#strategy) · [RTS（1）](#rts) · [回合制（2）](#turn-based) · [解谜（45）](#puzzle) · [休闲（36）](#casual) · [模拟（13）](#simulation) · [开放世界（6）](#open-world) · [探索（13）](#exploration) · [冒险（1）](#adventure) · [恐怖（3）](#horror) · [仙侠（1）](#xianxia) · [MOBA（2）](#moba) · [竞技（3）](#arena) · [建造（2）](#building) · [io 贪吃蛇（2）](#io-snake) · [未分类（33）](#misc)
 
 <a id="fps"></a>
 ## FPS（31）
@@ -1400,7 +1400,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="puzzle"></a>
-## 解谜（43）
+## 解谜（45）
 
 <table>
 <tr>
@@ -1776,15 +1776,29 @@
 <sub><a href="games/302/">离线归档</a> · <a href="https://fable52.games/play/bento-ferry-bwudzs">在线试玩</a></sub><br>
 <sub>感谢作者 Chirpdeck 的分享</sub>
 </td>
-<td></td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://github.com/soler-yang/kinship-lab"><img src="screenshots/304.jpg" width="100%" alt="Kinship Lab"></a><br>
+<b><a href="https://github.com/soler-yang/kinship-lab">Kinship Lab</a></b><br>
+<sub>类别：解谜 · 技术：原生 JS · 语言：HTML</sub><br>
+<sub>六道动物分类小谜题：选出同科或同属的另一种动物，对照解析再作答；纯内联单文件，可离线运行，支持鼠标、触屏与键盘。源码已开源。</sub><br>
+<sub><a href="games/304/">离线归档</a> · <a href="https://github.com/soler-yang/kinship-lab">在线试玩</a> · <a href="https://github.com/soler-yang/kinship-lab">源码</a></sub><br>
+<sub>感谢作者 @soler-yang 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://puzzlefern.com/"><img src="screenshots/305.jpg" width="100%" alt="Puzzle Fern"></a><br>
+<b><a href="https://puzzlefern.com/">Puzzle Fern</a></b><br>
+<sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript</sub><br>
+<sub>26 款纯前端逻辑/数字/图形/寻词/地理游戏合集（杀手数独、Nonogram、Hashi、水排序、熄灯、Slitherlink 等），含每日挑战与四语种；作者另开源零依赖 JS 求解器。</sub><br>
+<sub><a href="https://puzzlefern.com/">在线试玩</a></sub><br>
+<sub>感谢作者 soler-yang 的分享</sub>
+</td>
 </tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="casual"></a>
-## 休闲（35）
+## 休闲（36）
 
 <table>
 <tr>
@@ -2090,7 +2104,14 @@
 <sub><a href="https://fable52.games/play/glow-grove">在线试玩</a> · <a href="https://tingfeng347.github.io/windart/?demo=arcade">作者演示站</a> · <a href="https://github.com/tingfeng347/windart">源码</a></sub><br>
 <sub>感谢作者 @tingfeng347 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://guesstheanimalgame.com/"><img src="screenshots/306.jpg" width="100%" alt="Guess The Animal"></a><br>
+<b><a href="https://guesstheanimalgame.com/">Guess The Animal</a></b><br>
+<sub>类别：休闲 · 技术：原生 JS · 语言：JavaScript</sub><br>
+<sub>每日猜动物：五次机会内借分类树线索、七条性状提示、实拍图与动物叫声认出今日神秘物种；图片与音频在线加载，不可离线。</sub><br>
+<sub><a href="https://guesstheanimalgame.com/">在线试玩</a></sub><br>
+<sub>感谢作者 soler-yang 的分享</sub>
+</td>
 </tr>
 </table>
 
