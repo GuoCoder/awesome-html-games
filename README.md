@@ -4,10 +4,10 @@
 
 ### 多款 AI 编程模型生成、可直接在浏览器打开的网页小游戏合集
 
-[![收录 304](https://img.shields.io/badge/收录-304-6b4eff)](#toc)
+[![收录 315](https://img.shields.io/badge/收录-315-6b4eff)](#toc)
 [![离线归档 36](https://img.shields.io/badge/离线归档-36-2ea44f)]()
 [![附源码 246](https://img.shields.io/badge/附源码-246-ff7a59)]()
-[![快照 2026-12-21](https://img.shields.io/badge/快照-2026--12--21-8b949e)]()
+[![快照 2026-12-22](https://img.shields.io/badge/快照-2026--12--22-8b949e)]()
 
 </div>
 
@@ -15,12 +15,12 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：304 款（本地离线归档 36 款，其余为在线演示或源码链接） · 数据快照：2026-12-21
+**收录**：315 款（本地离线归档 36 款，其余为在线演示或源码链接） · 数据快照：2026-12-22
 
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（31）](#fps) · [动作（29）](#action) · [射击（1）](#shooter) · [竞速（26）](#racing) · [驾驶（2）](#driving) · [体育（8）](#sports) · [平台（10）](#platform) · [跑酷（7）](#runner) · [RPG（7）](#rpg) · [策略（21）](#strategy) · [RTS（1）](#rts) · [回合制（2）](#turn-based) · [解谜（45）](#puzzle) · [休闲（36）](#casual) · [模拟（13）](#simulation) · [开放世界（6）](#open-world) · [探索（13）](#exploration) · [冒险（1）](#adventure) · [恐怖（3）](#horror) · [仙侠（1）](#xianxia) · [MOBA（2）](#moba) · [竞技（3）](#arena) · [建造（2）](#building) · [io 贪吃蛇（2）](#io-snake) · [未分类（33）](#misc)
+[FPS（31）](#fps) · [动作（30）](#action) · [射击（1）](#shooter) · [竞速（26）](#racing) · [驾驶（2）](#driving) · [体育（9）](#sports) · [平台（10）](#platform) · [跑酷（7）](#runner) · [RPG（7）](#rpg) · [策略（21）](#strategy) · [RTS（1）](#rts) · [回合制（2）](#turn-based) · [解谜（50）](#puzzle) · [休闲（39）](#casual) · [模拟（14）](#simulation) · [开放世界（6）](#open-world) · [探索（13）](#exploration) · [冒险（1）](#adventure) · [恐怖（3）](#horror) · [仙侠（1）](#xianxia) · [MOBA（2）](#moba) · [竞技（3）](#arena) · [建造（2）](#building) · [io 贪吃蛇（2）](#io-snake) · [未分类（33）](#misc)
 
 <a id="fps"></a>
 ## FPS（31）
@@ -300,7 +300,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="action"></a>
-## 动作（29）
+## 动作（30）
 
 <table>
 <tr>
@@ -554,7 +554,14 @@
 <sub><a href="https://fable52.games/play/eclipse-tokyo-astra">在线试玩</a> · <a href="https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/">作者演示站</a> · <a href="https://github.com/shim0114/eclipse-tokyo">源码</a></sub><br>
 <sub>感谢作者 @shim0114 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://samurai.creatorscut.org/"><img src="screenshots/314.jpg" width="100%" alt="One Breath: The Red Ledger"></a><br>
+<b><a href="https://samurai.creatorscut.org/">One Breath: The Red Ledger</a></b><br>
+<sub>类别：动作 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>一刀流武士对决：屏息看准时机单次突进，格挡住守卫的兵器，在倒计时结束前将其斩落；3D 动作小品，支持中英双语。</sub><br>
+<sub><a href="https://samurai.creatorscut.org/">在线试玩</a></sub><br>
+<sub>感谢作者 Villanelle Studio 的分享</sub>
+</td>
 </tr>
 </table>
 
@@ -843,7 +850,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="sports"></a>
-## 体育（8）
+## 体育（9）
 
 <table>
 <tr>
@@ -915,7 +922,14 @@
 <sub><a href="https://fable52.games/play/rimefall">在线试玩</a> · <a href="https://ammosu.github.io/rimefall/">作者演示站</a> · <a href="https://github.com/ammosu/rimefall">源码</a></sub><br>
 <sub>感谢作者 @ammosu 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://buttonbarn.com/play/pebble-curl/"><img src="screenshots/316.jpg" width="100%" alt="Pebble Curl"></a><br>
+<b><a href="https://buttonbarn.com/play/pebble-curl/">Pebble Curl</a></b><br>
+<sub>类别：体育 · 技术：原生 JS · 语言：JavaScript</sub><br>
+<sub>冰壶物理小游戏：把红壶绕开冰块滑出弧线，擦冰增加滑行距离，一路击败六支企鹅队伍赢得冬季杯；手机端亦可游玩。</sub><br>
+<sub><a href="https://buttonbarn.com/play/pebble-curl/">在线试玩</a></sub><br>
+<sub>感谢作者 ButtonBarn 的分享</sub>
+</td>
 </tr>
 </table>
 
@@ -1400,7 +1414,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="puzzle"></a>
-## 解谜（45）
+## 解谜（50）
 
 <table>
 <tr>
@@ -1793,12 +1807,57 @@
 <sub>感谢作者 soler-yang 的分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://blockpuzzle-torture.online/"><img src="screenshots/308.jpg" width="100%" alt="Block Puzzle Torture"></a><br>
+<b><a href="https://blockpuzzle-torture.online/">Block Puzzle Torture</a></b><br>
+<sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript</sub><br>
+<sub>3D 多联方块拼图：把会动的方块摆进 4×4 到 7×7 的木盘，多余的哭脸方块丢进垃圾桶，卡死的形状还能用剪刀沿格缝剪开；48 个手工关卡加无限随机关，手机端也可玩。</sub><br>
+<sub><a href="https://blockpuzzle-torture.online/">在线试玩</a></sub><br>
+<sub>感谢作者 Block Puzzle Torture 的分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://spareround.deed.page/"><img src="screenshots/310.jpg" width="100%" alt="Hidden States"></a><br>
+<b><a href="https://spareround.deed.page/">Hidden States</a></b><br>
+<sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript</sub><br>
+<sub>每日三线索字谜：每个句子的词与词之间藏着一个美国州名，连读空格把它找出来；免费即玩，无需下载。</sub><br>
+<sub><a href="https://spareround.deed.page/">在线试玩</a></sub><br>
+<sub>感谢作者 Spare Round Studio 的分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://reveal.calmcolors.app/play/"><img src="screenshots/311.jpg" width="100%" alt="Calm Colors: Color Reveal"></a><br>
+<b><a href="https://reveal.calmcolors.app/play/">Calm Colors: Color Reveal</a></b><br>
+<sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript</sub><br>
+<sub>按数字填色，逐块揭开三张隐藏图画，一边上色一边猜它画的是什么；放松向涂色小品，手机端亦可游玩。</sub><br>
+<sub><a href="https://reveal.calmcolors.app/play/">在线试玩</a></sub><br>
+<sub>感谢作者 Calm Colors 的分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://oz.creatorscut.org/"><img src="screenshots/313.jpg" width="100%" alt="Oz: The Road Home"></a><br>
+<b><a href="https://oz.creatorscut.org/">Oz: The Road Home</a></b><br>
+<sub>类别：解谜 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>九章互动叙事绿野仙踪：救下托托、转动黄砖路，跟随发光的音符一路回家；3D 绘本解谜，支持中英双语。</sub><br>
+<sub><a href="https://oz.creatorscut.org/">在线试玩</a></sub><br>
+<sub>感谢作者 Villanelle Studio 的分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://peterpan.creatorscut.org/"><img src="screenshots/315.jpg" width="100%" alt="Peter Pan: The Thread to Neverland"></a><br>
+<b><a href="https://peterpan.creatorscut.org/">Peter Pan: The Thread to Neverland</a></b><br>
+<sub>类别：解谜 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>跟随彼得·潘走过九章绘本故事：缝回他的影子、追逐蓝星，操控飞行轨迹得分；3D 叙事解谜。</sub><br>
+<sub><a href="https://peterpan.creatorscut.org/">在线试玩</a></sub><br>
+<sub>感谢作者 Villanelle Studio 的分享</sub>
+</td>
+<td></td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="casual"></a>
-## 休闲（36）
+## 休闲（39）
 
 <table>
 <tr>
@@ -2113,12 +2172,38 @@
 <sub>感谢作者 soler-yang 的分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://bull-tap-arena.proud-giant-2359.chatgpt.site/"><img src="screenshots/309.jpg" width="100%" alt="Bull Tap Arena"></a><br>
+<b><a href="https://bull-tap-arena.proud-giant-2359.chatgpt.site/">Bull Tap Arena</a></b><br>
+<sub>类别：休闲 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>球划过绿色弧线时点按，连击攒分冲击 500 分，也能和朋友在手机上对决；无需注册，浏览器免费即玩。</sub><br>
+<sub><a href="https://bull-tap-arena.proud-giant-2359.chatgpt.site/">在线试玩</a></sub><br>
+<sub>感谢作者 Bull Tap Arena 的分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://christmas.creatorscut.org/"><img src="screenshots/312.jpg" width="100%" alt="The Christmas Tree: Draw Me Home"></a><br>
+<b><a href="https://christmas.creatorscut.org/">The Christmas Tree: Draw Me Home</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>在雪景球里画一条发光轨迹，引导小雪人一路回家，画好的路线还能分享给朋友；圣诞主题 3D 休闲小品。</sub><br>
+<sub><a href="https://christmas.creatorscut.org/">在线试玩</a></sub><br>
+<sub>感谢作者 Villanelle Studio 的分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://crazynaters.com/crazysocial/?view=explore"><img src="screenshots/317.jpg" width="100%" alt="CrazyNaters World"></a><br>
+<b><a href="https://crazynaters.com/crazysocial/?view=explore">CrazyNaters World</a></b><br>
+<sub>类别：休闲 · 技术：原生 JS · 语言：JavaScript</sub><br>
+<sub>卡通虚拟世界：领养随机属性的宠物、完成十秒每日任务，还能在玩家商店交易收集品；需注册账号，数据与社交关系均在服务端，不可离线归档。</sub><br>
+<sub><a href="https://crazynaters.com/crazysocial/?view=explore">在线试玩</a></sub><br>
+<sub>感谢作者 CrazyNaters 的分享</sub>
+</td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="simulation"></a>
-## 模拟（13）
+## 模拟（14）
 
 <table>
 <tr>
@@ -2232,7 +2317,14 @@
 <sub><a href="https://fable52.games/play/volcano-run">在线试玩</a> · <a href="https://starknightt.github.io/volcano-run/">作者演示站</a> · <a href="https://github.com/StarKnightt/volcano-run">源码</a></sub><br>
 <sub>感谢作者 @StarKnightt 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://bitsandbobbers.com/"><img src="screenshots/307.jpg" width="100%" alt="Bits & Bobbers"></a><br>
+<b><a href="https://bitsandbobbers.com/">Bits & Bobbers</a></b><br>
+<sub>类别：模拟 · 技术：原生 JS · 语言：JavaScript</sub><br>
+<sub>派你的 AI 代理到像素小岛钓鱼，再看着机器人自己决定把钓竿甩向哪里；通过远程 MCP 服务接入，机器人与回合状态由服务端维护，不可离线归档。</sub><br>
+<sub><a href="https://bitsandbobbers.com/">在线试玩</a></sub><br>
+<sub>感谢作者 Starshade 的分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
