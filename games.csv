@@ -314,3 +314,35 @@ id,name,repo,play_url,author_demo,render,build,delivery,language,stars,category,
 315,Peter Pan: The Thread to Neverland,,https://peterpan.creatorscut.org/,,three.js,,作者站点,JavaScript,0,解谜,2026-12-22
 316,Pebble Curl,,https://buttonbarn.com/play/pebble-curl/,,原生 JS,,作者站点,JavaScript,0,体育,2026-12-22
 317,CrazyNaters World,,https://crazynaters.com/crazysocial/?view=explore,,原生 JS,,在线多人站点,JavaScript,0,休闲,2026-12-22
+318,Seoraksan · 설악산,freeboxwork/seoraksan,https://fable52.games/play/seoraksan,https://freeboxwork.github.io/seoraksan/,原生 WebGL,,源码仓库,JavaScript,2,探索,2026-12-23
+319,Heart Grove,burconsult/Heart-Grove,https://fable52.games/play/heart-grove,https://heartgrove.vercel.app/,three.js,,源码仓库,JavaScript,0,冒险,2026-12-23
+320,Lowtrace,ammosu/lowtrace,https://fable52.games/play/lowtrace,https://ammosu.github.io/lowtrace/,three.js,,源码仓库,JavaScript,1,跑酷,2026-12-23
+321,STAR-X 7,Blizarre/ai-star-shooter,https://fable52.games/play/star-x-7,https://starx7.marache.net/,原生 JS,,源码仓库,JavaScript,0,射击,2026-12-23
+322,Feline Navidad,danyiimp/astra-worlds-2026-feline-navidad,https://fable52.games/play/feline-navidad,https://danyiimp.github.io/astra-worlds-2026-feline-navidad/,three.js,,源码仓库,JavaScript,0,休闲,2026-12-23
+323,Sustain,someone-in-texas/Sustain,https://fable52.games/play/sustain,https://sustain.q32.chatgpt.site/,原生 WebGL,,源码仓库,JavaScript,0,探索,2026-12-23
+324,Find the USB Before the Demo,nuromirzak/find-the-usb,https://fable52.games/play/find-the-usb,https://nuromirzak.github.io/find-the-usb/,原生 WebGL,,源码仓库,JavaScript,0,解谜,2026-12-23
+325,Cats vs. Seagulls · 고양이 대 갈매기,jonghyun-an/ai-game-duel-play,https://fable52.games/play/cats-vs-seagulls,https://jonghyun-an.github.io/ai-game-duel-play/cats-vs-seagulls/,Canvas 2D,,源码仓库,JavaScript,0,回合制,2026-12-23
+326,Tokyo Midnight · Blackjack II,aringo/game-room,https://fable52.games/play/tokyo-midnight-blackjack,https://aringo.github.io/game-room/blackjack/,原生 JS,,源码仓库,JavaScript,0,休闲,2026-12-23
+327,Midni,aringo/game-room,https://fable52.games/play/midnight-spades,https://aringo.github.io/game-room/spades/,原生 JS,,源码仓库,JavaScript,0,回合制,2026-12-23
+328,Hide and Seek · Room C (The Postmaster's Study),cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek,https://fable52.games/play/hide-and-seek-room-c,https://cagrikacmaz.github.io/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/rooms/room-c/,three.js,,源码仓库,JavaScript,0,解谜,2026-12-23
+329,Hide and Seek · Room B (Bathysphere No. 07),cagrikacmaz/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek,https://fable52.games/play/hide-and-seek-room-b,https://cagrikacmaz.github.io/opus-5-6-vs-gpt-6-3-astra-vs-gemini-4-neon-hide-and-seek/rooms/room-b/,three.js,,源码仓库,JavaScript,0,解谜,2026-12-23
+330,Plip,ololo-dev/jelly-tilt-gemini-4-neon,https://fable52.games/play/plip,https://ololo-dev.github.io/jelly-tilt-gemini-4-neon/,原生 JS,,源码仓库,JavaScript,0,解谜,2026-12-23
+331,Dollop,ololo-dev/jelly-tilt-fable-5-2,https://fable52.games/play/dollop,https://ololo-dev.github.io/jelly-tilt-fable-5-2/,原生 JS,,源码仓库,JavaScript,0,解谜,2026-12-23
+332,GHOST // PROTOCOL,Pablo-GNU/ghost-protocol,https://fable52.games/play/ghost-protocol,https://pablo-gnu.github.io/ghost-protocol/,原生 JS,,源码仓库,JavaScript,0,动作,2026-12-23
+333,NIGHTFALL,0xFersah/nightfall,https://fable52.games/play/nightfall,https://0xfersah.github.io/nightfall/,three.js,,源码仓库,JavaScript,0,竞技,2026-12-23
+334,City Days,codemircan/My-GPT6.3-Astra-Demos,https://fable52.games/play/city-days,https://city-days-eight.vercel.app/,three.js,,源码仓库,JavaScript,1,开放世界,2026-12-23
+335,Martı · Gemini 4 Neon,ozgung/marti-benchmark,https://fable52.games/play/marti-neon,https://ozgungenc.com/marti/gemini-4-neon-2/,three.js,,源码仓库,JavaScript,1,休闲,2026-12-23
+336,Martı · Gemini 4 Carbon,ozgung/marti-benchmark,https://fable52.games/play/marti-carbon,https://ozgungenc.com/marti/gemini-4-carbon/,three.js,,源码仓库,JavaScript,1,休闲,2026-12-23
+337,Martı · GPT-6.3 Astra,ozgung/marti-benchmark,https://fable52.games/play/marti-astra,https://ozgungenc.com/marti/gpt-6-3-astra-v2/,three.js,,源码仓库,JavaScript,1,休闲,2026-12-23
+338,Martı · Claude Fable 5.2,ozgung/marti-benchmark,https://fable52.games/play/marti-fable,https://ozgungenc.com/marti/fable-5-2/,three.js,,源码仓库,JavaScript,1,休闲,2026-12-23
+339,钢铁雷雨 · Iron Tempest,williamyangcn/iron-tempest,https://fable52.games/play/iron-tempest,https://tank.willyang.me/,原生 JS,,源码仓库,JavaScript,0,射击,2026-12-23
+340,Tunnel Maze Zoom,eviltester/tunnel-maze-zoom,https://fable52.games/play/tunnel-maze-zoom,https://eviltester.github.io/tunnel-maze-zoom/,Canvas 2D,,源码仓库,JavaScript,0,射击,2026-12-23
+341,Jackpot Diner · 대박 식당,jonghyun-an/ai-game-duel-play,https://fable52.games/play/jackpot-diner,https://jonghyun-an.github.io/ai-game-duel-play/jackpot-diner/,原生 JS,,源码仓库,JavaScript,0,休闲,2026-12-23
+342,LOOPURR · 루프냥,jonghyun-an/ai-game-duel-play,https://fable52.games/play/loopurr,https://jonghyun-an.github.io/ai-game-duel-play/loopurr/,Canvas 2D,,源码仓库,JavaScript,0,休闲,2026-12-23
+343,Tailbite · 꼬리물기,jonghyun-an/ai-game-duel-play,https://fable52.games/play/tailbite,https://jonghyun-an.github.io/ai-game-duel-play/tailbite/,原生 WebGL,,源码仓库,JavaScript,0,io 贪吃蛇,2026-12-23
+344,天穹防线 · Sky Vanguard,ma-jt/sky-vanguard,https://fable52.games/play/sky-vanguard,https://ma-jt.github.io/sky-vanguard/,原生 JS,,源码仓库,JavaScript,1,射击,2026-12-23
+345,星际突袭 · Star Raid,Ma-Jt/star-raid,https://fable52.games/play/star-raid,https://ma-jt.github.io/star-raid/,原生 JS,,源码仓库,JavaScript,2,射击,2026-12-23
+346,Slashforward: Chapter 1 · The Birthday Blade,TheFilmShooter/slashforward,https://fable52.games/play/slashforward,https://thefilmshooter.github.io/slashforward/,原生 JS,,源码仓库,JavaScript,0,平台,2026-12-23
+347,Powder Line,SignalShinobi/powder-line,https://fable52.games/play/powder-line,https://powder-line-six.vercel.app/,three.js,,源码仓库,JavaScript,0,体育,2026-12-23
+348,Cota Cero,ammosu/cota-cero,https://fable52.games/play/cota-cero,https://ammosu.github.io/cota-cero/,three.js,,源码仓库,JavaScript,0,竞速,2026-12-23
+349,Forbidden City: Night of the Undead · 紫禁城：尸变之夜,keyelifeai/forbidden-city-3d,https://fable52.games/play/forbidden-city-3d,https://keyelifeai.github.io/forbidden-city-3d/,three.js,,源码仓库,JavaScript,0,恐怖,2026-12-23
