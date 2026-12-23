@@ -1777,7 +1777,7 @@
 <b><a href="https://fable52.games/play/bellwater-last-crossing-edd9pb">Bellwater: Last Crossing</a></b><br>
 <sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript · 游玩量：0</sub><br>
 <sub>提一盏灯笼穿越三块被洪水淹没的港口棋盘，水流箭头会把你多拖一格，一路走到灯塔。作者托管演示站，未公开独立源码。</sub><br>
-<sub><a href="https://fable52.games/play/bellwater-last-crossing-edd9pb">在线试玩</a> · <a href="https://bellwater.t1r2g490.chatgpt.site/">作者演示站</a></sub><br>
+<sub><a href="https://fable52.games/play/bellwater-last-crossing-edd9pb">在线试玩</a> · <a href="https://hardcoalgames.com/bellwater/">作者演示站</a></sub><br>
 <sub>感谢作者 Hardcoal Games 的分享</sub>
 </td>
 </tr>
