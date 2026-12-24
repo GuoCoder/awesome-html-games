@@ -346,3 +346,13 @@ id,name,repo,play_url,author_demo,render,build,delivery,language,stars,category,
 347,Powder Line,SignalShinobi/powder-line,https://fable52.games/play/powder-line,https://powder-line-six.vercel.app/,three.js,,源码仓库,JavaScript,0,体育,2026-12-23
 348,Cota Cero,ammosu/cota-cero,https://fable52.games/play/cota-cero,https://ammosu.github.io/cota-cero/,three.js,,源码仓库,JavaScript,0,竞速,2026-12-23
 349,Forbidden City: Night of the Undead · 紫禁城：尸变之夜,keyelifeai/forbidden-city-3d,https://fable52.games/play/forbidden-city-3d,https://keyelifeai.github.io/forbidden-city-3d/,three.js,,源码仓库,JavaScript,0,恐怖,2026-12-23
+350,雾野 · 狩猎手记 — Mistwood Hunting Journal,,https://fable52.games/play/mistwood-hunting-journal-jt729s,https://static.seeles.ai/media/3js/770adab5-2321-4434-a38a-3aa079ce57f7/index.html,three.js,,作者站点,JavaScript,0,探索,2026-12-24
+351,Skip It,Alisina-ai/skip-it,https://fable52.games/play/skip-it,https://skip-it-beige.vercel.app/,Canvas 2D,,源码仓库,JavaScript,1,休闲,2026-12-24
+352,月满苍澜 · Canglan Moon,wangshengithub/canglanmoon,https://fable52.games/play/canglan-moon,https://canglanmoon.pages.dev/,原生 WebGL,,源码仓库,JavaScript,1,RPG,2026-12-24
+353,Snowball Showdown,Omarali4321/opus-vs-astra,https://fable52.games/play/snowball-battle-astra,https://omarali4321.github.io/opus-vs-astra/astra/snowball-game.html,Canvas 2D,,源码仓库,JavaScript,0,射击,2026-12-24
+354,Particularly Greedy Snake,prbbing/GreedySnake,https://fable52.games/play/particularly-greedy-snake,https://prbbing.github.io/GreedySnake/,Canvas 2D,,源码仓库,JavaScript,0,解谜,2026-12-24
+355,Black Pass,patexplaintech/offroad-game,https://fable52.games/play/black-pass,https://patexplaintech.github.io/offroad-game/,three.js,,源码仓库,JavaScript,0,竞速,2026-12-24
+356,Night Feed,jakozaur/advent-of-slop-23-seasonal-thing,https://fable52.games/play/night-feed,https://jakozaur.github.io/advent-of-slop-23-seasonal-thing/,原生 JS,,源码仓库,JavaScript,0,恐怖,2026-12-24
+357,Bounce Buds,stekhub/webrtc-games,https://fable52.games/play/bounce-buds,https://stekhub.github.io/webrtc-games/wobble-rush/index-astra-6.3.html,原生 WebGL,,源码仓库,JavaScript,1,竞技,2026-12-24
+358,Wobble Rush,stekhub/webrtc-games,https://fable52.games/play/wobble-rush,https://stekhub.github.io/webrtc-games/wobble-rush/index-fable-5.2.html,three.js,,源码仓库,JavaScript,0,竞技,2026-12-24
+359,Atlanta Drive,BrandeisPatrick/web-engine,https://fable52.games/play/atlanta-drive,https://brandeispatrick.github.io/web-engine/atlanta-full/,three.js,,源码仓库,JavaScript,3,开放世界,2026-12-24

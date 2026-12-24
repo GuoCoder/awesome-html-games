@@ -4,10 +4,10 @@
 
 ### 多款 AI 编程模型生成、可直接在浏览器打开的网页小游戏合集
 
-[![收录 347](https://img.shields.io/badge/收录-347-6b4eff)](#toc)
+[![收录 357](https://img.shields.io/badge/收录-357-6b4eff)](#toc)
 [![离线归档 36](https://img.shields.io/badge/离线归档-36-2ea44f)]()
-[![附源码 278](https://img.shields.io/badge/附源码-278-ff7a59)]()
-[![快照 2026-12-23](https://img.shields.io/badge/快照-2026--12--23-8b949e)]()
+[![附源码 287](https://img.shields.io/badge/附源码-287-ff7a59)]()
+[![快照 2026-12-24](https://img.shields.io/badge/快照-2026--12--24-8b949e)]()
 
 </div>
 
@@ -15,12 +15,12 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：347 款（本地离线归档 36 款，其余为在线演示或源码链接） · 数据快照：2026-12-23
+**收录**：357 款（本地离线归档 36 款，其余为在线演示或源码链接） · 数据快照：2026-12-24
 
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（31）](#fps) · [动作（31）](#action) · [射击（6）](#shooter) · [竞速（27）](#racing) · [驾驶（2）](#driving) · [体育（10）](#sports) · [平台（11）](#platform) · [跑酷（8）](#runner) · [RPG（7）](#rpg) · [策略（21）](#strategy) · [RTS（1）](#rts) · [回合制（4）](#turn-based) · [解谜（55）](#puzzle) · [休闲（47）](#casual) · [模拟（14）](#simulation) · [开放世界（7）](#open-world) · [探索（15）](#exploration) · [冒险（2）](#adventure) · [恐怖（4）](#horror) · [仙侠（1）](#xianxia) · [MOBA（2）](#moba) · [竞技（4）](#arena) · [建造（2）](#building) · [io 贪吃蛇（3）](#io-snake) · [未分类（33）](#misc)
+[FPS（31）](#fps) · [动作（31）](#action) · [射击（7）](#shooter) · [竞速（28）](#racing) · [驾驶（2）](#driving) · [体育（10）](#sports) · [平台（11）](#platform) · [跑酷（8）](#runner) · [RPG（8）](#rpg) · [策略（21）](#strategy) · [RTS（1）](#rts) · [回合制（4）](#turn-based) · [解谜（56）](#puzzle) · [休闲（48）](#casual) · [模拟（14）](#simulation) · [开放世界（8）](#open-world) · [探索（16）](#exploration) · [冒险（2）](#adventure) · [恐怖（5）](#horror) · [仙侠（1）](#xianxia) · [MOBA（2）](#moba) · [竞技（6）](#arena) · [建造（2）](#building) · [io 贪吃蛇（3）](#io-snake) · [未分类（33）](#misc)
 
 <a id="fps"></a>
 ## FPS（31）
@@ -580,7 +580,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="shooter"></a>
-## 射击（6）
+## 射击（7）
 
 <table>
 <tr>
@@ -635,12 +635,24 @@
 <sub>感谢作者 @Ma-Jt 的开源分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/snowball-battle-astra"><img src="screenshots/353.jpg" width="100%" alt="Snowball Showdown"></a><br>
+<b><a href="https://fable52.games/play/snowball-battle-astra">Snowball Showdown</a></b><br>
+<sub>类别：射击 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>操控鼠标瞄准，把雪球一波波砸向雪人，低头闪避迎面飞来的雪球，守住五条命；圣诞街机射击。</sub><br>
+<sub><a href="https://fable52.games/play/snowball-battle-astra">在线试玩</a> · <a href="https://omarali4321.github.io/opus-vs-astra/astra/snowball-game.html">作者演示站</a> · <a href="https://github.com/Omarali4321/opus-vs-astra">源码</a></sub><br>
+<sub>感谢作者 @Omarali4321 的开源分享</sub>
+</td>
+<td></td>
+<td></td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="racing"></a>
-## 竞速（27）
+## 竞速（28）
 
 <table>
 <tr>
@@ -876,6 +888,18 @@
 <sub><a href="https://fable52.games/play/cota-cero">在线试玩</a> · <a href="https://ammosu.github.io/cota-cero/">作者演示站</a> · <a href="https://github.com/ammosu/cota-cero">源码</a></sub><br>
 <sub>感谢作者 @ammosu 的开源分享</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/black-pass"><img src="screenshots/355.jpg" width="100%" alt="Black Pass"></a><br>
+<b><a href="https://fable52.games/play/black-pass">Black Pass</a></b><br>
+<sub>类别：竞速 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>在 2 公里湿滑火山山路上与时钟、最快纪录的幽灵车竞速，六档画质图层可自由切换；3D 越野计时赛。</sub><br>
+<sub><a href="https://fable52.games/play/black-pass">在线试玩</a> · <a href="https://patexplaintech.github.io/offroad-game/">作者演示站</a> · <a href="https://github.com/patexplaintech/offroad-game">源码</a></sub><br>
+<sub>感谢作者 @patexplaintech 的开源分享</sub>
+</td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
@@ -1190,7 +1214,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="rpg"></a>
-## RPG（7）
+## RPG（8）
 
 <table>
 <tr>
@@ -1254,7 +1278,14 @@
 <sub><a href="https://fable52.games/play/zeeqit-icitnf">在线试玩</a></sub><br>
 <sub>感谢作者 Zeeqit 的分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/canglan-moon"><img src="screenshots/352.jpg" width="100%" alt="月满苍澜 · Canglan Moon"></a><br>
+<b><a href="https://fable52.games/play/canglan-moon">月满苍澜 · Canglan Moon</a></b><br>
+<sub>类别：RPG · 技术：原生 WebGL · 语言：JavaScript</sub><br>
+<sub>4096×4096 体素修仙开放世界：十一章主线结伴五位同伴，修习剑术、炼丹、垂钓与御空飞行；单文件 5.5MB，零联网离线可玩。</sub><br>
+<sub><a href="https://fable52.games/play/canglan-moon">在线试玩</a> · <a href="https://canglanmoon.pages.dev/">作者演示站</a> · <a href="https://github.com/wangshengithub/canglanmoon">源码</a></sub><br>
+<sub>感谢作者 @wangshengithub 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -1518,7 +1549,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="puzzle"></a>
-## 解谜（55）
+## 解谜（56）
 
 <table>
 <tr>
@@ -1998,7 +2029,14 @@
 <sub><a href="https://fable52.games/play/dollop">在线试玩</a> · <a href="https://ololo-dev.github.io/jelly-tilt-fable-5-2/">作者演示站</a> · <a href="https://github.com/ololo-dev/jelly-tilt-fable-5-2">源码</a></sub><br>
 <sub>感谢作者 @ololo-dev 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/particularly-greedy-snake"><img src="screenshots/354.jpg" width="100%" alt="Particularly Greedy Snake"></a><br>
+<b><a href="https://fable52.games/play/particularly-greedy-snake">Particularly Greedy Snake</a></b><br>
+<sub>类别：解谜 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>一条贪吃蛇穿行粒子物理标准模型的相互作用顶点，在四个章节里凑齐光子与电子分支；科普解谜小品。</sub><br>
+<sub><a href="https://fable52.games/play/particularly-greedy-snake">在线试玩</a> · <a href="https://prbbing.github.io/GreedySnake/">作者演示站</a> · <a href="https://github.com/prbbing/GreedySnake">源码</a></sub><br>
+<sub>感谢作者 @prbbing 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -2006,7 +2044,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="casual"></a>
-## 休闲（47）
+## 休闲（48）
 
 <table>
 <tr>
@@ -2416,7 +2454,14 @@
 <sub><a href="https://fable52.games/play/loopurr">在线试玩</a> · <a href="https://jonghyun-an.github.io/ai-game-duel-play/loopurr/">作者演示站</a> · <a href="https://github.com/jonghyun-an/ai-game-duel-play">源码</a></sub><br>
 <sub>感谢作者 @jonghyun-an 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/skip-it"><img src="screenshots/351.jpg" width="100%" alt="Skip It"></a><br>
+<b><a href="https://fable52.games/play/skip-it">Skip It</a></b><br>
+<sub>类别：休闲 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>挑一块石子，瞄准 15°–25° 蓄力，打水漂划过彩绘河面，刷新个人最远纪录；物理休闲小品。</sub><br>
+<sub><a href="https://fable52.games/play/skip-it">在线试玩</a> · <a href="https://skip-it-beige.vercel.app/">作者演示站</a> · <a href="https://github.com/Alisina-ai/skip-it">源码</a></sub><br>
+<sub>感谢作者 @Alisina-ai 的开源分享</sub>
+</td>
 </tr>
 </table>
 
@@ -2552,7 +2597,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="open-world"></a>
-## 开放世界（7）
+## 开放世界（8）
 
 <table>
 <tr>
@@ -2613,7 +2658,14 @@
 <sub><a href="https://fable52.games/play/city-days">在线试玩</a> · <a href="https://city-days-eight.vercel.app/">作者演示站</a> · <a href="https://github.com/codemircan/My-GPT6.3-Astra-Demos">源码</a></sub><br>
 <sub>感谢作者 @codemircan 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/atlanta-drive"><img src="screenshots/359.jpg" width="100%" alt="Atlanta Drive"></a><br>
+<b><a href="https://fable52.games/play/atlanta-drive">Atlanta Drive</a></b><br>
+<sub>类别：开放世界 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>选一辆车与时段，在亚特兰大真实街巷与高速间自由驾驶，穿越 130.9 km² 都会地图前往 32 个目的地；3D 开放世界驾驶。</sub><br>
+<sub><a href="https://fable52.games/play/atlanta-drive">在线试玩</a> · <a href="https://brandeispatrick.github.io/web-engine/atlanta-full/">作者演示站</a> · <a href="https://github.com/BrandeisPatrick/web-engine">源码</a></sub><br>
+<sub>感谢作者 @BrandeisPatrick 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -2621,7 +2673,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="exploration"></a>
-## 探索（15）
+## 探索（16）
 
 <table>
 <tr>
@@ -2754,6 +2806,18 @@
 <sub>感谢作者 @someone-in-texas 的开源分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/mistwood-hunting-journal-jt729s"><img src="screenshots/350.jpg" width="100%" alt="雾野 · 狩猎手记 — Mistwood Hunting Journal"></a><br>
+<b><a href="https://fable52.games/play/mistwood-hunting-journal-jt729s">雾野 · 狩猎手记 — Mistwood Hunting Journal</a></b><br>
+<sub>类别：探索 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>雾林第一人称狩猎：循着踪迹追踪赤鹿、野兔与赤狐，在八分钟内各谨慎开一枪记录猎物，再把狩猎手记带回营地；中文免费即玩。</sub><br>
+<sub><a href="https://fable52.games/play/mistwood-hunting-journal-jt729s">在线试玩</a> · <a href="https://static.seeles.ai/media/3js/770adab5-2321-4434-a38a-3aa079ce57f7/index.html">作者演示站</a></sub><br>
+<sub>感谢作者 Seele AI 的分享</sub>
+</td>
+<td></td>
+<td></td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
@@ -2786,7 +2850,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="horror"></a>
-## 恐怖（4）
+## 恐怖（5）
 
 <table>
 <tr>
@@ -2824,7 +2888,14 @@
 <sub><a href="https://fable52.games/play/forbidden-city-3d">在线试玩</a> · <a href="https://keyelifeai.github.io/forbidden-city-3d/">作者演示站</a> · <a href="https://github.com/keyelifeai/forbidden-city-3d">源码</a></sub><br>
 <sub>感谢作者 @keyelifeai 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/night-feed"><img src="screenshots/356.jpg" width="100%" alt="Night Feed"></a><br>
+<b><a href="https://fable52.games/play/night-feed">Night Feed</a></b><br>
+<sub>类别：恐怖 · 技术：原生 JS · 语言：JavaScript</sub><br>
+<sub>在空无一人的机房值夜班，切换四路监控摄像头，倾听画面背后传来的声音；模拟恐怖互动小品。</sub><br>
+<sub><a href="https://fable52.games/play/night-feed">在线试玩</a> · <a href="https://jakozaur.github.io/advent-of-slop-23-seasonal-thing/">作者演示站</a> · <a href="https://github.com/jakozaur/advent-of-slop-23-seasonal-thing">源码</a></sub><br>
+<sub>感谢作者 @jakozaur 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -2879,7 +2950,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="arena"></a>
-## 竞技（4）
+## 竞技（6）
 
 <table>
 <tr>
@@ -2917,8 +2988,22 @@
 <sub><a href="https://fable52.games/play/nightfall">在线试玩</a> · <a href="https://0xfersah.github.io/nightfall/">作者演示站</a> · <a href="https://github.com/0xFersah/nightfall">源码</a></sub><br>
 <sub>感谢作者 @0xFersah 的开源分享</sub>
 </td>
-<td></td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/bounce-buds"><img src="screenshots/357.jpg" width="100%" alt="Bounce Buds"></a><br>
+<b><a href="https://fable52.games/play/bounce-buds">Bounce Buds</a></b><br>
+<sub>类别：竞技 · 技术：原生 WebGL · 语言：JavaScript</sub><br>
+<sub>糖果天空障碍赛道上与五名机器人竞速，三连跳接翻转，在计时结束前冲过格子旗；支持在线多人与对战机器人练习。</sub><br>
+<sub><a href="https://fable52.games/play/bounce-buds">在线试玩</a> · <a href="https://stekhub.github.io/webrtc-games/wobble-rush/index-astra-6.3.html">作者演示站</a> · <a href="https://github.com/stekhub/webrtc-games">源码</a></sub><br>
+<sub>感谢作者 @stekhub 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/wobble-rush"><img src="screenshots/358.jpg" width="100%" alt="Wobble Rush"></a><br>
+<b><a href="https://fable52.games/play/wobble-rush">Wobble Rush</a></b><br>
+<sub>类别：竞技 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>圆眼小怪物在糖果障碍赛道连续三连跳，撑过终局塌陷地砖；支持单人闯关与在线多人竞速。</sub><br>
+<sub><a href="https://fable52.games/play/wobble-rush">在线试玩</a> · <a href="https://stekhub.github.io/webrtc-games/wobble-rush/index-fable-5.2.html">作者演示站</a> · <a href="https://github.com/stekhub/webrtc-games">源码</a></sub><br>
+<sub>感谢作者 @stekhub 的开源分享</sub>
+</td>
 </tr>
 </table>
 
