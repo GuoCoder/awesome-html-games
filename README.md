@@ -4,10 +4,10 @@
 
 ### 多款 AI 编程模型生成、可直接在浏览器打开的网页小游戏合集
 
-[![收录 357](https://img.shields.io/badge/收录-357-6b4eff)](#toc)
+[![收录 385](https://img.shields.io/badge/收录-385-6b4eff)](#toc)
 [![离线归档 36](https://img.shields.io/badge/离线归档-36-2ea44f)]()
-[![附源码 287](https://img.shields.io/badge/附源码-287-ff7a59)]()
-[![快照 2026-12-24](https://img.shields.io/badge/快照-2026--12--24-8b949e)]()
+[![附源码 315](https://img.shields.io/badge/附源码-315-ff7a59)]()
+[![快照 2026-12-25](https://img.shields.io/badge/快照-2026--12--25-8b949e)]()
 
 </div>
 
@@ -15,12 +15,12 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：357 款（本地离线归档 36 款，其余为在线演示或源码链接） · 数据快照：2026-12-24
+**收录**：385 款（本地离线归档 36 款，其余为在线演示或源码链接） · 数据快照：2026-12-25
 
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（31）](#fps) · [动作（31）](#action) · [射击（7）](#shooter) · [竞速（28）](#racing) · [驾驶（2）](#driving) · [体育（10）](#sports) · [平台（11）](#platform) · [跑酷（8）](#runner) · [RPG（8）](#rpg) · [策略（21）](#strategy) · [RTS（1）](#rts) · [回合制（4）](#turn-based) · [解谜（56）](#puzzle) · [休闲（48）](#casual) · [模拟（14）](#simulation) · [开放世界（8）](#open-world) · [探索（16）](#exploration) · [冒险（2）](#adventure) · [恐怖（5）](#horror) · [仙侠（1）](#xianxia) · [MOBA（2）](#moba) · [竞技（6）](#arena) · [建造（2）](#building) · [io 贪吃蛇（3）](#io-snake) · [未分类（33）](#misc)
+[FPS（31）](#fps) · [动作（31）](#action) · [射击（9）](#shooter) · [竞速（29）](#racing) · [驾驶（4）](#driving) · [体育（11）](#sports) · [平台（11）](#platform) · [跑酷（8）](#runner) · [RPG（9）](#rpg) · [策略（22）](#strategy) · [RTS（1）](#rts) · [回合制（4）](#turn-based) · [解谜（56）](#puzzle) · [休闲（55）](#casual) · [模拟（19）](#simulation) · [开放世界（10）](#open-world) · [探索（20）](#exploration) · [冒险（2）](#adventure) · [恐怖（5）](#horror) · [仙侠（1）](#xianxia) · [MOBA（2）](#moba) · [竞技（6）](#arena) · [建造（4）](#building) · [io 贪吃蛇（3）](#io-snake) · [未分类（33）](#misc)
 
 <a id="fps"></a>
 ## FPS（31）
@@ -580,7 +580,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="shooter"></a>
-## 射击（7）
+## 射击（9）
 
 <table>
 <tr>
@@ -644,15 +644,29 @@
 <sub><a href="https://fable52.games/play/snowball-battle-astra">在线试玩</a> · <a href="https://omarali4321.github.io/opus-vs-astra/astra/snowball-game.html">作者演示站</a> · <a href="https://github.com/Omarali4321/opus-vs-astra">源码</a></sub><br>
 <sub>感谢作者 @Omarali4321 的开源分享</sub>
 </td>
-<td></td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/neon-shear"><img src="screenshots/361.jpg" width="100%" alt="NEON // SHEAR"></a><br>
+<b><a href="https://fable52.games/play/neon-shear">NEON // SHEAR</a></b><br>
+<sub>类别：射击 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>六自由度滚转翼战机在太空把 3D 陨石劈成熔融两半，再引爆 640nm 断裂缝；太空切割射击。</sub><br>
+<sub><a href="https://fable52.games/play/neon-shear">在线试玩</a> · <a href="https://josh-english-2k18.github.io/webgl-games/experiments/games/space-combat/asteroids/gemini-4-neon/index.html">作者演示站</a> · <a href="https://github.com/josh-english-2k18/webgl-games">源码</a></sub><br>
+<sub>感谢作者 @josh-english-2k18 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/diamond-anvil"><img src="screenshots/362.jpg" width="100%" alt="Diamond Anvil"></a><br>
+<b><a href="https://fable52.games/play/diamond-anvil">Diamond Anvil</a></b><br>
+<sub>类别：射击 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>在恒星周围把石墨冲击压缩成钻石，再在 3D 太空战斗里沿布里渊级联多路穿行；太空射击。</sub><br>
+<sub><a href="https://fable52.games/play/diamond-anvil">在线试玩</a> · <a href="https://josh-english-2k18.github.io/webgl-games/experiments/games/space-combat/asteroids/gemini-4-carbon/index.html">作者演示站</a> · <a href="https://github.com/josh-english-2k18/webgl-games">源码</a></sub><br>
+<sub>感谢作者 @josh-english-2k18 的开源分享</sub>
+</td>
 </tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="racing"></a>
-## 竞速（28）
+## 竞速（29）
 
 <table>
 <tr>
@@ -898,7 +912,14 @@
 <sub><a href="https://fable52.games/play/black-pass">在线试玩</a> · <a href="https://patexplaintech.github.io/offroad-game/">作者演示站</a> · <a href="https://github.com/patexplaintech/offroad-game">源码</a></sub><br>
 <sub>感谢作者 @patexplaintech 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/strada-passo-sera-iyzn0n"><img src="screenshots/360.jpg" width="100%" alt="Strada Passo Sera"></a><br>
+<b><a href="https://fable52.games/play/strada-passo-sera-iyzn0n">Strada Passo Sera</a></b><br>
+<sub>类别：竞速 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>黄昏山路试驾：开三辆意大利跑车跑一条 24 公里高山公路，含幽灵计时赛、六车公路赛与拍照模式；开源免费即玩。</sub><br>
+<sub><a href="https://fable52.games/play/strada-passo-sera-iyzn0n">在线试玩</a> · <a href="https://play.stradapassosera.com/">作者演示站</a> · <a href="https://github.com/Leonxlnx/Strada">源码</a></sub><br>
+<sub>感谢作者 @Leonxlnx 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -906,7 +927,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="driving"></a>
-## 驾驶（2）
+## 驾驶（4）
 
 <table>
 <tr>
@@ -926,6 +947,25 @@
 <sub><a href="games/19/">离线归档</a> · <a href="https://fable52.games/play/tuktuk">在线试玩</a> · <a href="https://basemazab.github.io/tuktuk/">作者演示站</a> · <a href="https://github.com/basemazab/tuktuk">源码</a></sub><br>
 <sub>感谢作者 @basemazab 的开源分享</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/road-zipper"><img src="screenshots/376.jpg" width="100%" alt="Road Zipper"></a><br>
+<b><a href="https://fable52.games/play/road-zipper">Road Zipper</a></b><br>
+<sub>类别：驾驶 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>驾驶黄色道路隔离车驶过金门大桥，在车流中搬移 3517 块混凝土隔离墙；城市施工驾驶。</sub><br>
+<sub><a href="https://fable52.games/play/road-zipper">在线试玩</a> · <a href="https://sfroadzipper.com">作者演示站</a> · <a href="https://github.com/snowmaker/road-zipper">源码</a></sub><br>
+<sub>感谢作者 @snowmaker 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/grip-school"><img src="screenshots/382.jpg" width="100%" alt="Grip School"></a><br>
+<b><a href="https://fable52.games/play/grip-school">Grip School</a></b><br>
+<sub>类别：驾驶 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>学习驾驶 27 号缆车在 Powell–Hyde 坡道上挂住移动钢缆、按标线停车；旧金山缆车驾驶教学。</sub><br>
+<sub><a href="https://fable52.games/play/grip-school">在线试玩</a> · <a href="https://cablecardriver.com">作者演示站</a> · <a href="https://github.com/snowmaker/grip-school">源码</a></sub><br>
+<sub>感谢作者 @snowmaker 的开源分享</sub>
+</td>
+<td></td>
 <td></td>
 </tr>
 </table>
@@ -933,7 +973,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="sports"></a>
-## 体育（10）
+## 体育（11）
 
 <table>
 <tr>
@@ -1023,7 +1063,14 @@
 <sub><a href="https://fable52.games/play/powder-line">在线试玩</a> · <a href="https://powder-line-six.vercel.app/">作者演示站</a> · <a href="https://github.com/SignalShinobi/powder-line">源码</a></sub><br>
 <sub>感谢作者 @SignalShinobi 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/skoki-narciarskie-3d-zakopane"><img src="screenshots/372.jpg" width="100%" alt="Skoki narciarskie 3D · Zakopane"></a><br>
+<b><a href="https://fable52.games/play/skoki-narciarskie-3d-zakopane">Skoki narciarskie 3D · Zakopane</a></b><br>
+<sub>类别：体育 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>在波兰维奇卡 K125 跳台把握起跳时机与泰勒马克落地，空中随风向、旗门与天气变化保持平衡；跳台滑雪。</sub><br>
+<sub><a href="https://fable52.games/play/skoki-narciarskie-3d-zakopane">在线试玩</a> · <a href="https://bkotrys.github.io/advent-of-slop-17-sport-simulation/">作者演示站</a> · <a href="https://github.com/bkotrys/advent-of-slop-17-sport-simulation">源码</a></sub><br>
+<sub>感谢作者 @bkotrys 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -1214,7 +1261,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="rpg"></a>
-## RPG（8）
+## RPG（9）
 
 <table>
 <tr>
@@ -1286,14 +1333,21 @@
 <sub><a href="https://fable52.games/play/canglan-moon">在线试玩</a> · <a href="https://canglanmoon.pages.dev/">作者演示站</a> · <a href="https://github.com/wangshengithub/canglanmoon">源码</a></sub><br>
 <sub>感谢作者 @wangshengithub 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/guildward"><img src="screenshots/383.jpg" width="100%" alt="GUILDWARD"></a><br>
+<b><a href="https://fable52.games/play/guildward">GUILDWARD</a></b><br>
+<sub>类别：RPG · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>从公会挑两名同伴，组合推进、冰冻与爆破技能，在两章十四个等距任务中破关；战术 RPG。</sub><br>
+<sub><a href="https://fable52.games/play/guildward">在线试玩</a> · <a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/beyond2/index.html">作者演示站</a> · <a href="https://github.com/shioa2006-game/ONE_PROMPT_WORLDS">源码</a></sub><br>
+<sub>感谢作者 @shioa2006-game 的开源分享</sub>
+</td>
 </tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="strategy"></a>
-## 策略（21）
+## 策略（22）
 
 <table>
 <tr>
@@ -1477,6 +1531,18 @@
 <sub><a href="https://fable52.games/play/long-night-echoes">在线试玩</a> · <a href="https://epsilon07lab.github.io/long-night-echoes/">作者演示站</a> · <a href="https://github.com/Epsilon07Lab/long-night-echoes">源码</a></sub><br>
 <sub>感谢作者 @Epsilon07Lab 的开源分享</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/karari-kunidori"><img src="screenshots/386.jpg" width="100%" alt="からり、国盗り ― 賽の目 戦国絵巻"></a><br>
+<b><a href="https://fable52.games/play/karari-kunidori">からり、国盗り ― 賽の目 戦国絵巻</a></b><br>
+<sub>类别：策略 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>选一位战国大名，把每颗骰子的点数花在进攻或内政上，二十季内统一二十州；骰子策略桌游。</sub><br>
+<sub><a href="https://fable52.games/play/karari-kunidori">在线试玩</a> · <a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game13/index.html">作者演示站</a> · <a href="https://github.com/shioa2006-game/ONE_PROMPT_WORLDS">源码</a></sub><br>
+<sub>感谢作者 @shioa2006-game 的开源分享</sub>
+</td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
@@ -2044,7 +2110,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="casual"></a>
-## 休闲（48）
+## 休闲（55）
 
 <table>
 <tr>
@@ -2463,12 +2529,76 @@
 <sub>感谢作者 @Alisina-ai 的开源分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/night-market-stack-fable"><img src="screenshots/364.jpg" width="100%" alt="夜市疊疊樂 · Claude Fable 5.2"></a><br>
+<b><a href="https://fable52.games/play/night-market-stack-fable">夜市疊疊樂 · Claude Fable 5.2</a></b><br>
+<sub>类别：休闲 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>从摇晃的吊臂上放下台湾夜市小吃，在三次失手内搭出最高最稳的塔；2D 物理叠叠乐。</sub><br>
+<sub><a href="https://fable52.games/play/night-market-stack-fable">在线试玩</a> · <a href="https://emilyduet.github.io/ai-model-bench/projects/g2_2d/fable52_high/?demo=1">作者演示站</a> · <a href="https://github.com/emilyduet/ai-model-bench">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/night-market-stack-astra"><img src="screenshots/365.jpg" width="100%" alt="夜市疊疊樂 · GPT-6.3 Astra"></a><br>
+<b><a href="https://fable52.games/play/night-market-stack-astra">夜市疊疊樂 · GPT-6.3 Astra</a></b><br>
+<sub>类别：休闲 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>同上玩法的另一模型版本：吊臂投下夜市小吃叠高塔，三次失手封顶；2D 物理叠叠乐。</sub><br>
+<sub><a href="https://fable52.games/play/night-market-stack-astra">在线试玩</a> · <a href="https://emilyduet.github.io/ai-model-bench/projects/g2_2d/astra63_high/?demo=1">作者演示站</a> · <a href="https://github.com/emilyduet/ai-model-bench">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/neon-canyon-fable"><img src="screenshots/366.jpg" width="100%" alt="霓虹峽谷 · Claude Fable 5.2"></a><br>
+<b><a href="https://fable52.games/play/neon-canyon-fable">霓虹峽谷 · Claude Fable 5.2</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>夜晚驾小船穿越霓虹峡谷，躲开机柱与激光门，收集能量球并冲刺翻倍得分；3D 飞行躲避。</sub><br>
+<sub><a href="https://fable52.games/play/neon-canyon-fable">在线试玩</a> · <a href="https://emilyduet.github.io/ai-model-bench/projects/g1_3d/fable52_high/?demo=1">作者演示站</a> · <a href="https://github.com/emilyduet/ai-model-bench">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/neon-canyon-astra"><img src="screenshots/367.jpg" width="100%" alt="霓虹峽谷 · GPT-6.3 Astra"></a><br>
+<b><a href="https://fable52.games/play/neon-canyon-astra">霓虹峽谷 · GPT-6.3 Astra</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>同上玩法的另一模型版本：霓虹峡谷夜航，闪避障碍与激光门、收集能量球冲刺翻倍；3D 飞行躲避。</sub><br>
+<sub><a href="https://fable52.games/play/neon-canyon-astra">在线试玩</a> · <a href="https://emilyduet.github.io/ai-model-bench/projects/g1_3d/astra63_high/?demo=1">作者演示站</a> · <a href="https://github.com/emilyduet/ai-model-bench">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/crush-it-all-press-lab"><img src="screenshots/370.jpg" width="100%" alt="Crush It All · Press Lab"></a><br>
+<b><a href="https://fable52.games/play/crush-it-all-press-lab">Crush It All · Press Lab</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>在 41 套装置里放下 3D 液压机压向 20 件物体，可暂停环绕观察形变，再以八分之一慢放重播；解压物理沙盒。</sub><br>
+<sub><a href="https://fable52.games/play/crush-it-all-press-lab">在线试玩</a> · <a href="https://pressitall.pages.dev/">作者演示站</a> · <a href="https://github.com/saturndec/press-it-all">源码</a></sub><br>
+<sub>感谢作者 @saturndec 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/recycling-sorter"><img src="screenshots/380.jpg" width="100%" alt="Recycling Sorter"></a><br>
+<b><a href="https://fable52.games/play/recycling-sorter">Recycling Sorter</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>在旧金山回收码头分拣线上作业，随传送带提速把易拉罐、瓶罐、纸箱与电池分进五辆推车；街机分拣休闲。</sub><br>
+<sub><a href="https://fable52.games/play/recycling-sorter">在线试玩</a> · <a href="https://recyclingsorter.com">作者演示站</a> · <a href="https://github.com/snowmaker/recycling-sorter">源码</a></sub><br>
+<sub>感谢作者 @snowmaker 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/mizzle"><img src="screenshots/387.jpg" width="100%" alt="Mizzle"></a><br>
+<b><a href="https://fable52.games/play/mizzle">Mizzle</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>化作一朵小降雨云飘过迷你星球，给萝卜、池塘与村民下雨，直到九桩差事办完；温馨休闲。</sub><br>
+<sub><a href="https://fable52.games/play/mizzle">在线试玩</a> · <a href="https://mizzle-eight.vercel.app">作者演示站</a> · <a href="https://github.com/HelgeSverre/mizzle">源码</a></sub><br>
+<sub>感谢作者 @HelgeSverre 的开源分享</sub>
+</td>
+<td></td>
+<td></td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="simulation"></a>
-## 模拟（14）
+## 模拟（19）
 
 <table>
 <tr>
@@ -2590,6 +2720,51 @@
 <sub><a href="https://bitsandbobbers.com/">在线试玩</a></sub><br>
 <sub>感谢作者 Starshade 的分享</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/pantastic"><img src="screenshots/368.jpg" width="100%" alt="Pantastic! · El obrador de Pan"></a><br>
+<b><a href="https://fable52.games/play/pantastic">Pantastic! · El obrador de Pan</a></b><br>
+<sub>类别：模拟 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>在面团捏出的西班牙小镇里揉面、划刀、烘烤并卖出面包，每烤好一条面包就拼出小镇的一块；烘焙经营模拟。</sub><br>
+<sub><a href="https://fable52.games/play/pantastic">在线试玩</a> · <a href="https://gavilanbe.github.io/pantastic/">作者演示站</a> · <a href="https://github.com/gavilanbe/pantastic">源码</a></sub><br>
+<sub>感谢作者 @gavilanbe 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/psia-przystan-paw-haven"><img src="screenshots/371.jpg" width="100%" alt="Psia Przystań · Paw Haven"></a><br>
+<b><a href="https://fable52.games/play/psia-przystan-paw-haven">Psia Przystań · Paw Haven</a></b><br>
+<sub>类别：模拟 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>组建最多四只狗的家庭，逛遍 25 个小镇地点，走完十二章金爪小径并照料收容所；宠物生活模拟。</sub><br>
+<sub><a href="https://fable52.games/play/psia-przystan-paw-haven">在线试玩</a> · <a href="https://bkotrys.github.io/advent-of-slop-19-your-own-sims/">作者演示站</a> · <a href="https://github.com/bkotrys/advent-of-slop-19-your-own-sims">源码</a></sub><br>
+<sub>感谢作者 @bkotrys 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/under-the-street"><img src="screenshots/373.jpg" width="100%" alt="Under the Street"></a><br>
+<b><a href="https://fable52.games/play/under-the-street">Under the Street</a></b><br>
+<sub>类别：模拟 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>驾驶迷你挖掘机在旧金山街道下方开挖，挖到标高同时避开燃气主管、管线与埋藏的意外；地下工程模拟。</sub><br>
+<sub><a href="https://fable52.games/play/under-the-street">在线试玩</a> · <a href="https://underthestreetsf.com">作者演示站</a> · <a href="https://github.com/snowmaker/under-the-street">源码</a></sub><br>
+<sub>感谢作者 @snowmaker 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/cargo-ship-crane-operator"><img src="screenshots/378.jpg" width="100%" alt="Cargo Ship Crane Operator"></a><br>
+<b><a href="https://fable52.games/play/cargo-ship-crane-operator">Cargo Ship Crane Operator</a></b><br>
+<sub>类别：模拟 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>从玻璃地板驾驶室操作奥克兰集装箱吊机，接住摆荡把每个箱子落在标线 30 厘米内；港口起重模拟。</sub><br>
+<sub><a href="https://fable52.games/play/cargo-ship-crane-operator">在线试玩</a> · <a href="https://cargocraneoperator.com">作者演示站</a> · <a href="https://github.com/snowmaker/cargo-crane-operator">源码</a></sub><br>
+<sub>感谢作者 @snowmaker 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/bay-pilot"><img src="screenshots/384.jpg" width="100%" alt="Bay Pilot"></a><br>
+<b><a href="https://fable52.games/play/bay-pilot">Bay Pilot</a></b><br>
+<sub>类别：模拟 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>登上 218 米集装箱船驾驶台，驾五趟穿旧金山湾、不碰金门大桥；船舶驾驶模拟。</sub><br>
+<sub><a href="https://fable52.games/play/bay-pilot">在线试玩</a> · <a href="https://cargoshipcaptain.com">作者演示站</a> · <a href="https://github.com/snowmaker/bay-pilot">源码</a></sub><br>
+<sub>感谢作者 @snowmaker 的开源分享</sub>
+</td>
+<td></td>
 <td></td>
 </tr>
 </table>
@@ -2597,7 +2772,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="open-world"></a>
-## 开放世界（8）
+## 开放世界（10）
 
 <table>
 <tr>
@@ -2666,6 +2841,25 @@
 <sub><a href="https://fable52.games/play/atlanta-drive">在线试玩</a> · <a href="https://brandeispatrick.github.io/web-engine/atlanta-full/">作者演示站</a> · <a href="https://github.com/BrandeisPatrick/web-engine">源码</a></sub><br>
 <sub>感谢作者 @BrandeisPatrick 的开源分享</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/tiny-planet"><img src="screenshots/377.jpg" width="100%" alt="Tiny Planet"></a><br>
+<b><a href="https://fable52.games/play/tiny-planet">Tiny Planet</a></b><br>
+<sub>类别：开放世界 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>步行或飞遍一颗小小球体世界：海滩、缓丘、松林与带灯塔的村庄；球面开放世界漫游。</sub><br>
+<sub><a href="https://fable52.games/play/tiny-planet">在线试玩</a> · <a href="https://starknightt.github.io/tiny-planet/">作者演示站</a> · <a href="https://github.com/StarKnightt/tiny-planet">源码</a></sub><br>
+<sub>感谢作者 @StarKnightt 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/petalwake"><img src="screenshots/379.jpg" width="100%" alt="Petalwake"></a><br>
+<b><a href="https://fable52.games/play/petalwake">Petalwake</a></b><br>
+<sub>类别：开放世界 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>扫帚低空掠过花海与海崖，尾流卷起花瓣、压平草浪、搅动海雾；飞行漫游开放世界。</sub><br>
+<sub><a href="https://fable52.games/play/petalwake">在线试玩</a> · <a href="https://petalwake.non.io/v2/">作者演示站</a> · <a href="https://github.com/jjcm/petalwake">源码</a></sub><br>
+<sub>感谢作者 @jjcm 的开源分享</sub>
+</td>
+<td></td>
 <td></td>
 </tr>
 </table>
@@ -2673,7 +2867,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="exploration"></a>
-## 探索（16）
+## 探索（20）
 
 <table>
 <tr>
@@ -2815,7 +3009,40 @@
 <sub><a href="https://fable52.games/play/mistwood-hunting-journal-jt729s">在线试玩</a> · <a href="https://static.seeles.ai/media/3js/770adab5-2321-4434-a38a-3aa079ce57f7/index.html">作者演示站</a></sub><br>
 <sub>感谢作者 Seele AI 的分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/la-loire-sans-bruit-astra"><img src="screenshots/363.jpg" width="100%" alt="La Loire sans bruit · GPT-6.3 Astra (V2)"></a><br>
+<b><a href="https://fable52.games/play/la-loire-sans-bruit-astra">La Loire sans bruit · GPT-6.3 Astra (V2)</a></b><br>
+<sub>类别：探索 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>黎明时分驾平底驳船顺静默的卢河而下，逐处找回六种失落的声音，一点一点拨开晨雾；氛围探索。</sub><br>
+<sub><a href="https://fable52.games/play/la-loire-sans-bruit-astra">在线试玩</a> · <a href="https://ligerian-labs.github.io/opus-vs-astra/games/astra-v2/">作者演示站</a> · <a href="https://github.com/Ligerian-labs/opus-vs-astra">源码</a></sub><br>
+<sub>感谢作者 @Ligerian-labs 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/youyuan"><img src="screenshots/369.jpg" width="100%" alt="游园 · Youyuan"></a><br>
+<b><a href="https://fable52.games/play/youyuan">游园 · Youyuan</a></b><br>
+<sub>类别：探索 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>提灯穿行月光下的苏州园林，点亮十四处景致，唤来流萤、引锦鲤凑近水边；中式夜游漫步。</sub><br>
+<sub><a href="https://fable52.games/play/youyuan">在线试玩</a> · <a href="https://justaboringname.github.io/youyuan/">作者演示站</a> · <a href="https://github.com/Justaboringname/youyuan">源码</a></sub><br>
+<sub>感谢作者 @Justaboringname 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/box-starlight-town"><img src="screenshots/374.jpg" width="100%" alt="盒里有个镇 · 星夜长卷"></a><br>
+<b><a href="https://fable52.games/play/box-starlight-town">盒里有个镇 · 星夜长卷</a></b><br>
+<sub>类别：探索 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>在 11:55 探索五个绘本街区与两座室内厅堂，赶在午夜停摆前送出四封星光信；绘本式送信探索。</sub><br>
+<sub><a href="https://fable52.games/play/box-starlight-town">在线试玩</a> · <a href="https://ayi-ai.github.io/box-starlight-town/">作者演示站</a> · <a href="https://github.com/ayi-ai/box-starlight-town">源码</a></sub><br>
+<sub>感谢作者 @ayi-ai 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/a-world-within"><img src="screenshots/375.jpg" width="100%" alt="A World Within"></a><br>
+<b><a href="https://fable52.games/play/a-world-within">A World Within</a></b><br>
+<sub>类别：探索 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>化身蜂鸟、青蛙、蚂蚁或蝴蝶穿行瓜纳华托花园，再潜入一滴水抵达微观世界；自然生态探索。</sub><br>
+<sub><a href="https://fable52.games/play/a-world-within">在线试玩</a> · <a href="https://alanjlj2202.github.io/a_world_within/">作者演示站</a> · <a href="https://github.com/AlanJLJ2202/a_world_within">源码</a></sub><br>
+<sub>感谢作者 @AlanJLJ2202 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -3010,7 +3237,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="building"></a>
-## 建造（2）
+## 建造（4）
 
 <table>
 <tr>
@@ -3030,6 +3257,25 @@
 <sub><a href="games/17/">离线归档</a> · <a href="https://fable52.games/play/boring-game-sf-bay-transit">在线试玩</a> · <a href="https://jakozaur.github.io/sf_bay_area_transit_fable_5_2_game/">作者演示站</a> · <a href="https://github.com/jakozaur/sf_bay_area_transit_fable_5_2_game">源码</a></sub><br>
 <sub>感谢作者 @jakozaur 的开源分享</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/little-lieve"><img src="screenshots/381.jpg" width="100%" alt="LITTLE LIEVE — リーヴェの街角"></a><br>
+<b><a href="https://fable52.games/play/little-lieve">LITTLE LIEVE — リーヴェの街角</a></b><br>
+<sub>类别：建造 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>先在临海领地选第一处营地，再修路、采集材料、迎接旅人在镇上落脚；2D 城镇建造。</sub><br>
+<sub><a href="https://fable52.games/play/little-lieve">在线试玩</a> · <a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/beyond5/index.html">作者演示站</a> · <a href="https://github.com/shioa2006-game/ONE_PROMPT_WORLDS">源码</a></sub><br>
+<sub>感谢作者 @shioa2006-game 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/realmforge-i-town"><img src="screenshots/385.jpg" width="100%" alt="REALMFORGE I — TOWN"></a><br>
+<b><a href="https://fable52.games/play/realmforge-i-town">REALMFORGE I — TOWN</a></b><br>
+<sub>类别：建造 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>让伐木者、渔夫与民居在林边水畔扎营，长成一圈带城墙的微缩王城；2D 等距城镇建造。</sub><br>
+<sub><a href="https://fable52.games/play/realmforge-i-town">在线试玩</a> · <a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game23/index.html">作者演示站</a> · <a href="https://github.com/shioa2006-game/ONE_PROMPT_WORLDS">源码</a></sub><br>
+<sub>感谢作者 @shioa2006-game 的开源分享</sub>
+</td>
+<td></td>
 <td></td>
 </tr>
 </table>

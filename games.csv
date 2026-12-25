@@ -356,3 +356,31 @@ id,name,repo,play_url,author_demo,render,build,delivery,language,stars,category,
 357,Bounce Buds,stekhub/webrtc-games,https://fable52.games/play/bounce-buds,https://stekhub.github.io/webrtc-games/wobble-rush/index-astra-6.3.html,原生 WebGL,,源码仓库,JavaScript,1,竞技,2026-12-24
 358,Wobble Rush,stekhub/webrtc-games,https://fable52.games/play/wobble-rush,https://stekhub.github.io/webrtc-games/wobble-rush/index-fable-5.2.html,three.js,,源码仓库,JavaScript,0,竞技,2026-12-24
 359,Atlanta Drive,BrandeisPatrick/web-engine,https://fable52.games/play/atlanta-drive,https://brandeispatrick.github.io/web-engine/atlanta-full/,three.js,,源码仓库,JavaScript,3,开放世界,2026-12-24
+360,Strada Passo Sera,Leonxlnx/Strada,https://fable52.games/play/strada-passo-sera-iyzn0n,https://play.stradapassosera.com/,three.js,,源码仓库,JavaScript,0,竞速,2026-12-25
+361,NEON // SHEAR,josh-english-2k18/webgl-games,https://fable52.games/play/neon-shear,https://josh-english-2k18.github.io/webgl-games/experiments/games/space-combat/asteroids/gemini-4-neon/index.html,three.js,,源码仓库,JavaScript,5,射击,2026-12-25
+362,Diamond Anvil,josh-english-2k18/webgl-games,https://fable52.games/play/diamond-anvil,https://josh-english-2k18.github.io/webgl-games/experiments/games/space-combat/asteroids/gemini-4-carbon/index.html,three.js,,源码仓库,JavaScript,5,射击,2026-12-25
+363,La Loire sans bruit · GPT-6.3 Astra (V2),Ligerian-labs/opus-vs-astra,https://fable52.games/play/la-loire-sans-bruit-astra,https://ligerian-labs.github.io/opus-vs-astra/games/astra-v2/,three.js,,源码仓库,JavaScript,0,探索,2026-12-25
+364,夜市疊疊樂 · Claude Fable 5.2,emilyduet/ai-model-bench,https://fable52.games/play/night-market-stack-fable,https://emilyduet.github.io/ai-model-bench/projects/g2_2d/fable52_high/?demo=1,Canvas 2D,,源码仓库,JavaScript,0,休闲,2026-12-25
+365,夜市疊疊樂 · GPT-6.3 Astra,emilyduet/ai-model-bench,https://fable52.games/play/night-market-stack-astra,https://emilyduet.github.io/ai-model-bench/projects/g2_2d/astra63_high/?demo=1,Canvas 2D,,源码仓库,JavaScript,0,休闲,2026-12-25
+366,霓虹峽谷 · Claude Fable 5.2,emilyduet/ai-model-bench,https://fable52.games/play/neon-canyon-fable,https://emilyduet.github.io/ai-model-bench/projects/g1_3d/fable52_high/?demo=1,three.js,,源码仓库,JavaScript,0,休闲,2026-12-25
+367,霓虹峽谷 · GPT-6.3 Astra,emilyduet/ai-model-bench,https://fable52.games/play/neon-canyon-astra,https://emilyduet.github.io/ai-model-bench/projects/g1_3d/astra63_high/?demo=1,three.js,,源码仓库,JavaScript,0,休闲,2026-12-25
+368,Pantastic! · El obrador de Pan,gavilanbe/pantastic,https://fable52.games/play/pantastic,https://gavilanbe.github.io/pantastic/,three.js,,源码仓库,JavaScript,0,模拟,2026-12-25
+369,游园 · Youyuan,Justaboringname/youyuan,https://fable52.games/play/youyuan,https://justaboringname.github.io/youyuan/,three.js,,源码仓库,JavaScript,0,探索,2026-12-25
+370,Crush It All · Press Lab,saturndec/press-it-all,https://fable52.games/play/crush-it-all-press-lab,https://pressitall.pages.dev/,three.js,,源码仓库,JavaScript,0,休闲,2026-12-25
+371,Psia Przystań · Paw Haven,bkotrys/advent-of-slop-19-your-own-sims,https://fable52.games/play/psia-przystan-paw-haven,https://bkotrys.github.io/advent-of-slop-19-your-own-sims/,three.js,,源码仓库,JavaScript,0,模拟,2026-12-25
+372,Skoki narciarskie 3D · Zakopane,bkotrys/advent-of-slop-17-sport-simulation,https://fable52.games/play/skoki-narciarskie-3d-zakopane,https://bkotrys.github.io/advent-of-slop-17-sport-simulation/,three.js,,源码仓库,JavaScript,0,体育,2026-12-25
+373,Under the Street,snowmaker/under-the-street,https://fable52.games/play/under-the-street,https://underthestreetsf.com,three.js,,源码仓库,JavaScript,0,模拟,2026-12-25
+374,盒里有个镇 · 星夜长卷,ayi-ai/box-starlight-town,https://fable52.games/play/box-starlight-town,https://ayi-ai.github.io/box-starlight-town/,three.js,,源码仓库,JavaScript,0,探索,2026-12-25
+375,A World Within,AlanJLJ2202/a_world_within,https://fable52.games/play/a-world-within,https://alanjlj2202.github.io/a_world_within/,three.js,,源码仓库,JavaScript,0,探索,2026-12-25
+376,Road Zipper,snowmaker/road-zipper,https://fable52.games/play/road-zipper,https://sfroadzipper.com,three.js,,源码仓库,JavaScript,0,驾驶,2026-12-25
+377,Tiny Planet,StarKnightt/tiny-planet,https://fable52.games/play/tiny-planet,https://starknightt.github.io/tiny-planet/,three.js,,源码仓库,JavaScript,0,开放世界,2026-12-25
+378,Cargo Ship Crane Operator,snowmaker/cargo-crane-operator,https://fable52.games/play/cargo-ship-crane-operator,https://cargocraneoperator.com,three.js,,源码仓库,JavaScript,0,模拟,2026-12-25
+379,Petalwake,jjcm/petalwake,https://fable52.games/play/petalwake,https://petalwake.non.io/v2/,three.js,,源码仓库,JavaScript,212,开放世界,2026-12-25
+380,Recycling Sorter,snowmaker/recycling-sorter,https://fable52.games/play/recycling-sorter,https://recyclingsorter.com,three.js,,源码仓库,JavaScript,0,休闲,2026-12-25
+381,LITTLE LIEVE — リーヴェの街角,shioa2006-game/ONE_PROMPT_WORLDS,https://fable52.games/play/little-lieve,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/beyond5/index.html,Canvas 2D,,源码仓库,JavaScript,3,建造,2026-12-25
+382,Grip School,snowmaker/grip-school,https://fable52.games/play/grip-school,https://cablecardriver.com,three.js,,源码仓库,JavaScript,0,驾驶,2026-12-25
+383,GUILDWARD,shioa2006-game/ONE_PROMPT_WORLDS,https://fable52.games/play/guildward,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/beyond2/index.html,Canvas 2D,,源码仓库,JavaScript,0,RPG,2026-12-25
+384,Bay Pilot,snowmaker/bay-pilot,https://fable52.games/play/bay-pilot,https://cargoshipcaptain.com,three.js,,源码仓库,JavaScript,0,模拟,2026-12-25
+385,REALMFORGE I — TOWN,shioa2006-game/ONE_PROMPT_WORLDS,https://fable52.games/play/realmforge-i-town,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game23/index.html,Canvas 2D,,源码仓库,JavaScript,0,建造,2026-12-25
+386,からり、国盗り ― 賽の目 戦国絵巻,shioa2006-game/ONE_PROMPT_WORLDS,https://fable52.games/play/karari-kunidori,https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game13/index.html,Canvas 2D,,源码仓库,JavaScript,0,策略,2026-12-25
+387,Mizzle,HelgeSverre/mizzle,https://fable52.games/play/mizzle,https://mizzle-eight.vercel.app,three.js,,源码仓库,JavaScript,0,休闲,2026-12-25
