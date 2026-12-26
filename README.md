@@ -4,10 +4,10 @@
 
 ### 多款 AI 编程模型生成、可直接在浏览器打开的网页小游戏合集
 
-[![收录 385](https://img.shields.io/badge/收录-385-6b4eff)](#toc)
+[![收录 419](https://img.shields.io/badge/收录-419-6b4eff)](#toc)
 [![离线归档 36](https://img.shields.io/badge/离线归档-36-2ea44f)]()
-[![附源码 315](https://img.shields.io/badge/附源码-315-ff7a59)]()
-[![快照 2026-12-25](https://img.shields.io/badge/快照-2026--12--25-8b949e)]()
+[![附源码 349](https://img.shields.io/badge/附源码-349-ff7a59)]()
+[![快照 2026-12-26](https://img.shields.io/badge/快照-2026--12--26-8b949e)]()
 
 </div>
 
@@ -15,15 +15,15 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：385 款（本地离线归档 36 款，其余为在线演示或源码链接） · 数据快照：2026-12-25
+**收录**：419 款（本地离线归档 36 款，其余为在线演示或源码链接） · 数据快照：2026-12-26
 
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（31）](#fps) · [动作（31）](#action) · [射击（9）](#shooter) · [竞速（29）](#racing) · [驾驶（4）](#driving) · [体育（11）](#sports) · [平台（11）](#platform) · [跑酷（8）](#runner) · [RPG（9）](#rpg) · [策略（22）](#strategy) · [RTS（1）](#rts) · [回合制（4）](#turn-based) · [解谜（56）](#puzzle) · [休闲（55）](#casual) · [模拟（19）](#simulation) · [开放世界（10）](#open-world) · [探索（20）](#exploration) · [冒险（2）](#adventure) · [恐怖（5）](#horror) · [仙侠（1）](#xianxia) · [MOBA（2）](#moba) · [竞技（6）](#arena) · [建造（4）](#building) · [io 贪吃蛇（3）](#io-snake) · [未分类（33）](#misc)
+[FPS（36）](#fps) · [动作（31）](#action) · [射击（10）](#shooter) · [竞速（33）](#racing) · [驾驶（6）](#driving) · [体育（12）](#sports) · [平台（11）](#platform) · [跑酷（13）](#runner) · [RPG（11）](#rpg) · [策略（24）](#strategy) · [RTS（2）](#rts) · [回合制（4）](#turn-based) · [解谜（57）](#puzzle) · [休闲（57）](#casual) · [模拟（22）](#simulation) · [开放世界（12）](#open-world) · [探索（20）](#exploration) · [冒险（2）](#adventure) · [恐怖（5）](#horror) · [仙侠（1）](#xianxia) · [MOBA（4）](#moba) · [竞技（6）](#arena) · [建造（5）](#building) · [io 贪吃蛇（3）](#io-snake) · [未分类（33）](#misc)
 
 <a id="fps"></a>
-## FPS（31）
+## FPS（36）
 
 <table>
 <tr>
@@ -292,8 +292,48 @@
 <sub><a href="https://fable52.games/play/republica-zombie">在线试玩</a> · <a href="https://josemarindelafuente.github.io/Republica-Zombie-Tucuman/">作者演示站</a> · <a href="https://github.com/josemarindelafuente/Republica-Zombie-Tucuman">源码</a></sub><br>
 <sub>感谢作者 @josemarindelafuente 的开源分享</sub>
 </td>
-<td></td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/skybreak-oneshot-astra"><img src="screenshots/388.jpg" width="100%" alt="Skybreak · GPT-6.3 Astra build"></a><br>
+<b><a href="https://fable52.games/play/skybreak-oneshot-astra">Skybreak · GPT-6.3 Astra build</a></b><br>
+<sub>类别：FPS · 技术：Babylon.js · 语言：JavaScript</sub><br>
+<sub>紧凑离线大逃杀：搜刮补给箱，在不断收缩的战场里击败 23 名 AI 飞行员活到最后，也能去训练场练枪；第一人称射击。</sub><br>
+<sub><a href="https://fable52.games/play/skybreak-oneshot-astra">在线试玩</a> · <a href="https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.3-astra-high/skybreak/">作者演示站</a> · <a href="https://github.com/JamesTsetsekas/oneshot-arcade">源码</a></sub><br>
+<sub>感谢作者 @JamesTsetsekas 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/last-protocol-oneshot-astra"><img src="screenshots/390.jpg" width="100%" alt="Protocol · GPT-6.3 Astra build"></a><br>
+<b><a href="https://fable52.games/play/last-protocol-oneshot-astra">Protocol · GPT-6.3 Astra build</a></b><br>
+<sub>类别：FPS · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>买装备、争夺两个金库，在本地 5v5「密码突破」中对阵九名机器人，支持观战与半场换边；战术第一人称射击。</sub><br>
+<sub><a href="https://fable52.games/play/last-protocol-oneshot-astra">在线试玩</a> · <a href="https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.3-astra-high/protocol/">作者演示站</a> · <a href="https://github.com/JamesTsetsekas/oneshot-arcade">源码</a></sub><br>
+<sub>感谢作者 @JamesTsetsekas 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/breachline-oneshot-astra"><img src="screenshots/394.jpg" width="100%" alt="Breachline · GPT-6.3 Astra build"></a><br>
+<b><a href="https://fable52.games/play/breachline-oneshot-astra">Breachline · GPT-6.3 Astra build</a></b><br>
+<sub>类别：FPS · 技术：Babylon.js · 语言：JavaScript</sub><br>
+<sub>在 K-17 中继站打离线 6v6 第一人称团队冲突，五套可改装配、势均奖励与本地经验成长；战术 FPS。</sub><br>
+<sub><a href="https://fable52.games/play/breachline-oneshot-astra">在线试玩</a> · <a href="https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.3-astra-high/breachline/">作者演示站</a> · <a href="https://github.com/JamesTsetsekas/oneshot-arcade">源码</a></sub><br>
+<sub>感谢作者 @JamesTsetsekas 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/last-protocol-oneshot-fable"><img src="screenshots/395.jpg" width="100%" alt="Protocol · Claude Fable 5.2 build"></a><br>
+<b><a href="https://fable52.games/play/last-protocol-oneshot-fable">Protocol · Claude Fable 5.2 build</a></b><br>
+<sub>类别：FPS · 技术：Babylon.js · 语言：JavaScript</sub><br>
+<sub>带领五人小队打本地 5v5「密码突破」：12 种枪械、5 种道具、两个金库与完整回合经济；Fable 5.2 模型版战术 FPS。</sub><br>
+<sub><a href="https://fable52.games/play/last-protocol-oneshot-fable">在线试玩</a> · <a href="https://jamestsetsekas.github.io/oneshot-arcade/play/claude-fable-5.2-high/protocol/">作者演示站</a> · <a href="https://github.com/JamesTsetsekas/oneshot-arcade">源码</a></sub><br>
+<sub>感谢作者 @JamesTsetsekas 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/breachline-oneshot-fable"><img src="screenshots/399.jpg" width="100%" alt="Breachline · Claude Fable 5.2 build"></a><br>
+<b><a href="https://fable52.games/play/breachline-oneshot-fable">Breachline · Claude Fable 5.2 build</a></b><br>
+<sub>类别：FPS · 技术：Babylon.js · 语言：JavaScript</sub><br>
+<sub>在 K-17 中继站与机器人打离线 6v6 团队冲突，五个配装栏、势均支援动作与本地经验成长；Fable 5.2 模型版 FPS。</sub><br>
+<sub><a href="https://fable52.games/play/breachline-oneshot-fable">在线试玩</a> · <a href="https://jamestsetsekas.github.io/oneshot-arcade/play/claude-fable-5.2-high/breachline/">作者演示站</a> · <a href="https://github.com/JamesTsetsekas/oneshot-arcade">源码</a></sub><br>
+<sub>感谢作者 @JamesTsetsekas 的开源分享</sub>
+</td>
 </tr>
 </table>
 
@@ -580,7 +620,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="shooter"></a>
-## 射击（9）
+## 射击（10）
 
 <table>
 <tr>
@@ -661,12 +701,24 @@
 <sub>感谢作者 @josh-english-2k18 的开源分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/skybreaker-aether-drift"><img src="screenshots/412.jpg" width="100%" alt="Skybreaker: Aether Drift"></a><br>
+<b><a href="https://fable52.games/play/skybreaker-aether-drift">Skybreaker: Aether Drift</a></b><br>
+<sub>类别：射击 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>掠过以太浪、穿过金色天环，在五波空战与无尽超载模式中桶滚穿越护盾舰队；飞行射击。</sub><br>
+<sub><a href="https://fable52.games/play/skybreaker-aether-drift">在线试玩</a> · <a href="https://thetokendesk.github.io/3d-games/games/skybreaker.html">作者演示站</a> · <a href="https://github.com/thetokendesk/3d-games">源码</a></sub><br>
+<sub>感谢作者 @thetokendesk 的开源分享</sub>
+</td>
+<td></td>
+<td></td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="racing"></a>
-## 竞速（29）
+## 竞速（33）
 
 <table>
 <tr>
@@ -920,14 +972,47 @@
 <sub><a href="https://fable52.games/play/strada-passo-sera-iyzn0n">在线试玩</a> · <a href="https://play.stradapassosera.com/">作者演示站</a> · <a href="https://github.com/Leonxlnx/Strada">源码</a></sub><br>
 <sub>感谢作者 @Leonxlnx 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/wake-rush"><img src="screenshots/405.jpg" width="100%" alt="Wake Rush"></a><br>
+<b><a href="https://fable52.games/play/wake-rush">Wake Rush</a></b><br>
+<sub>类别：竞速 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>驾驶快艇与五名对手跑两圈，捡螺栓或尾随尾浪充能加速，还能从跳台桶滚腾空；水上竞速。</sub><br>
+<sub><a href="https://fable52.games/play/wake-rush">在线试玩</a> · <a href="https://thetokendesk.github.io/3d-games/games/wake-rush.html">作者演示站</a> · <a href="https://github.com/thetokendesk/3d-games">源码</a></sub><br>
+<sub>感谢作者 @thetokendesk 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/pelagic-riptide-racing"><img src="screenshots/415.jpg" width="100%" alt="PELAGIC: Riptide Racing"></a><br>
+<b><a href="https://fable52.games/play/pelagic-riptide-racing">PELAGIC: Riptide Racing</a></b><br>
+<sub>类别：竞速 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>扮演五种海洋生物之一驾驶水下卡丁车，漂移使用六种道具，含快速赛、锦标赛、计时赛与本地分屏；水下竞速。</sub><br>
+<sub><a href="https://fable52.games/play/pelagic-riptide-racing">在线试玩</a> · <a href="https://pelagic-riptide-racing.vercel.app">作者演示站</a> · <a href="https://github.com/Alisina-ai/pelagic-riptide-racing">源码</a></sub><br>
+<sub>感谢作者 @Alisina-ai 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/bumblebee-echo-garden"><img src="screenshots/419.jpg" width="100%" alt="Bumblebee — Echo Garden"></a><br>
+<b><a href="https://fable52.games/play/bumblebee-echo-garden">Bumblebee — Echo Garden</a></b><br>
+<sub>类别：竞速 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>化身大黄蜂在会记住每一圈的巨型花园里竞速，向日葵与野花随你的航线转向、盛开并打开近路；幽灵赛道竞速。</sub><br>
+<sub><a href="https://fable52.games/play/bumblebee-echo-garden">在线试玩</a> · <a href="https://bumblebee-echo-garden.vercel.app/">作者演示站</a> · <a href="https://github.com/arjunreddy91100/bumblebee-echo-garden">源码</a></sub><br>
+<sub>感谢作者 @arjunreddy91100 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/toon-prix"><img src="screenshots/420.jpg" width="100%" alt="Toon Prix"></a><br>
+<b><a href="https://fable52.games/play/toon-prix">Toon Prix</a></b><br>
+<sub>类别：竞速 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>漫画风 3D 大奖赛横跨五条赛道，八支车队、锦标赛积分、七个机位与即时回放；卡通赛车。</sub><br>
+<sub><a href="https://fable52.games/play/toon-prix">在线试玩</a> · <a href="https://alexkli.github.io/toon-prix/">作者演示站</a> · <a href="https://github.com/alexkli/toon-prix">源码</a></sub><br>
+<sub>感谢作者 @alexkli 的开源分享</sub>
+</td>
 </tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="driving"></a>
-## 驾驶（4）
+## 驾驶（6）
 
 <table>
 <tr>
@@ -965,15 +1050,29 @@
 <sub><a href="https://fable52.games/play/grip-school">在线试玩</a> · <a href="https://cablecardriver.com">作者演示站</a> · <a href="https://github.com/snowmaker/grip-school">源码</a></sub><br>
 <sub>感谢作者 @snowmaker 的开源分享</sub>
 </td>
-<td></td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/farestorm-oneshot-astra"><img src="screenshots/392.jpg" width="100%" alt="Farestorm · GPT-6.3 Astra build"></a><br>
+<b><a href="https://fable52.games/play/farestorm-oneshot-astra">Farestorm · GPT-6.3 Astra build</a></b><br>
+<sub>类别：驾驶 · 技术：Babylon.js · 语言：JavaScript</sub><br>
+<sub>开着三辆暴风出租车穿越 Gale 港，赶限时订单、从跳台小巷腾空，还能回放本班次；海岸街机驾驶。</sub><br>
+<sub><a href="https://fable52.games/play/farestorm-oneshot-astra">在线试玩</a> · <a href="https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.3-astra-high/farestorm/">作者演示站</a> · <a href="https://github.com/JamesTsetsekas/oneshot-arcade">源码</a></sub><br>
+<sub>感谢作者 @JamesTsetsekas 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/farestorm-oneshot-fable"><img src="screenshots/397.jpg" width="100%" alt="Farestorm · Claude Fable 5.2 build"></a><br>
+<b><a href="https://fable52.games/play/farestorm-oneshot-fable">Farestorm · Claude Fable 5.2 build</a></b><br>
+<sub>类别：驾驶 · 技术：Babylon.js · 语言：JavaScript</sub><br>
+<sub>驾三辆暴风出租车穿越六区海滨城市，连赶限时订单、用顺风加速，挑战本地收入纪录；Fable 5.2 模型版驾驶。</sub><br>
+<sub><a href="https://fable52.games/play/farestorm-oneshot-fable">在线试玩</a> · <a href="https://jamestsetsekas.github.io/oneshot-arcade/play/claude-fable-5.2-high/farestorm/">作者演示站</a> · <a href="https://github.com/JamesTsetsekas/oneshot-arcade">源码</a></sub><br>
+<sub>感谢作者 @JamesTsetsekas 的开源分享</sub>
+</td>
 </tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="sports"></a>
-## 体育（11）
+## 体育（12）
 
 <table>
 <tr>
@@ -1071,7 +1170,14 @@
 <sub><a href="https://fable52.games/play/skoki-narciarskie-3d-zakopane">在线试玩</a> · <a href="https://bkotrys.github.io/advent-of-slop-17-sport-simulation/">作者演示站</a> · <a href="https://github.com/bkotrys/advent-of-slop-17-sport-simulation">源码</a></sub><br>
 <sub>感谢作者 @bkotrys 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/northern-run"><img src="screenshots/410.jpg" width="100%" alt="Northern Run"></a><br>
+<b><a href="https://fable52.games/play/northern-run">Northern Run</a></b><br>
+<sub>类别：体育 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>驾六只哈士奇拉的雪橇，沿 548 米极光小径穿过云杉、苔原与湖冰抵达温暖木屋，与计时赛跑；冰雪运动。</sub><br>
+<sub><a href="https://fable52.games/play/northern-run">在线试玩</a> · <a href="https://starknightt.github.io/northern-run/">作者演示站</a> · <a href="https://github.com/StarKnightt/northern-run">源码</a></sub><br>
+<sub>感谢作者 @StarKnightt 的开源分享</sub>
+</td>
 </tr>
 </table>
 
@@ -1183,7 +1289,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="runner"></a>
-## 跑酷（8）
+## 跑酷（13）
 
 <table>
 <tr>
@@ -1254,6 +1360,51 @@
 <sub><a href="https://fable52.games/play/lowtrace">在线试玩</a> · <a href="https://ammosu.github.io/lowtrace/">作者演示站</a> · <a href="https://github.com/ammosu/lowtrace">源码</a></sub><br>
 <sub>感谢作者 @ammosu 的开源分享</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/rooftop-flow-glm54"><img src="screenshots/401.jpg" width="100%" alt="Rooftop Flow · GLM-5.4"></a><br>
+<b><a href="https://fable52.games/play/rooftop-flow-glm54">Rooftop Flow · GLM-5.4</a></b><br>
+<sub>类别：跑酷 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>沿红色引导线在白色屋顶冲刺，飞檐走壁跑过雾气浓重的计时路线；GLM-5.4 模型版第一人称跑酷。</sub><br>
+<sub><a href="https://fable52.games/play/rooftop-flow-glm54">在线试玩</a> · <a href="https://parkour.cubityfir.st/glm54-max/">作者演示站</a> · <a href="https://github.com/CubityFirst/parkour-bench">源码</a></sub><br>
+<sub>感谢作者 @CubityFirst 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/rooftop-flow-neon"><img src="screenshots/402.jpg" width="100%" alt="Rooftop Flow · Gemini 4 Neon"></a><br>
+<b><a href="https://fable52.games/play/rooftop-flow-neon">Rooftop Flow · Gemini 4 Neon</a></b><br>
+<sub>类别：跑酷 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>跑过六个具名屋顶区段，跨越 13 米墙跑缺口、翻越红色障碍，在检查点间与计时赛跑；Gemini 4 Neon 模型版。</sub><br>
+<sub><a href="https://fable52.games/play/rooftop-flow-neon">在线试玩</a> · <a href="https://parkour.cubityfir.st/gemini4-neon-high/">作者演示站</a> · <a href="https://github.com/CubityFirst/parkour-bench">源码</a></sub><br>
+<sub>感谢作者 @CubityFirst 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/kraken-tentacle-escape"><img src="screenshots/408.jpg" width="100%" alt="Kraken Tentacle Escape"></a><br>
+<b><a href="https://fable52.games/play/kraken-tentacle-escape">Kraken Tentacle Escape</a></b><br>
+<sub>类别：跑酷 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>在蠕动的巨型海怪触手上下冲刺，金色巨眼实时映出你的身影，三条跑道躲避激光、闸门与砸击；无尽跑酷。</sub><br>
+<sub><a href="https://fable52.games/play/kraken-tentacle-escape">在线试玩</a> · <a href="https://fanhhh1103.github.io/kraken-tentacle-escape/">作者演示站</a> · <a href="https://github.com/fanhhh1103/kraken-tentacle-escape">源码</a></sub><br>
+<sub>感谢作者 @fanhhh1103 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/skyrush-astra"><img src="screenshots/409.jpg" width="100%" alt="SkyRush"></a><br>
+<b><a href="https://fable52.games/play/skyrush-astra">SkyRush</a></b><br>
+<sub>类别：跑酷 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>穿越子午线城六个屋顶区段冲向方格终点门，翻越红色障碍、墙跑加速与计时赛跑；GPT-6.3 Astra 模型版跑酷。</sub><br>
+<sub><a href="https://fable52.games/play/skyrush-astra">在线试玩</a> · <a href="https://parkour.cubityfir.st/astra-6-3-max/">作者演示站</a> · <a href="https://github.com/CubityFirst/parkour-bench">源码</a></sub><br>
+<sub>感谢作者 @CubityFirst 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/parapet-fable"><img src="screenshots/421.jpg" width="100%" alt="PARAPET"></a><br>
+<b><a href="https://fable52.games/play/parapet-fable">PARAPET</a></b><br>
+<sub>类别：跑酷 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>跑过子午线高地六个屋顶区段，翻越红障、墙跑跨越缺口并滑索滑行，与计时赛跑；Fable 5.2 模型版跑酷。</sub><br>
+<sub><a href="https://fable52.games/play/parapet-fable">在线试玩</a> · <a href="https://parkour.cubityfir.st/fable52-max/">作者演示站</a> · <a href="https://github.com/CubityFirst/parkour-bench">源码</a></sub><br>
+<sub>感谢作者 @CubityFirst 的开源分享</sub>
+</td>
+<td></td>
 <td></td>
 </tr>
 </table>
@@ -1261,7 +1412,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="rpg"></a>
-## RPG（9）
+## RPG（11）
 
 <table>
 <tr>
@@ -1342,12 +1493,31 @@
 <sub>感谢作者 @shioa2006-game 的开源分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/ashfall-covenant-oneshot-fable"><img src="screenshots/400.jpg" width="100%" alt="Ashfall · Claude Fable 5.2 build"></a><br>
+<b><a href="https://fable52.games/play/ashfall-covenant-oneshot-fable">Ashfall · Claude Fable 5.2 build</a></b><br>
+<sub>类别：RPG · 技术：Babylon.js · 语言：JavaScript</sub><br>
+<sub>点击移动与战斗，扮演两名守卫职业之一穿越随机荒野与三层地穴，沿途打造带词缀的战利品；动作 ARPG。</sub><br>
+<sub><a href="https://fable52.games/play/ashfall-covenant-oneshot-fable">在线试玩</a> · <a href="https://jamestsetsekas.github.io/oneshot-arcade/play/claude-fable-5.2-high/ashfall/">作者演示站</a> · <a href="https://github.com/JamesTsetsekas/oneshot-arcade">源码</a></sub><br>
+<sub>感谢作者 @JamesTsetsekas 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/the-bell-that-forgot-the-sea"><img src="screenshots/414.jpg" width="100%" alt="The Bell That Forgot the Sea"></a><br>
+<b><a href="https://fable52.games/play/the-bell-that-forgot-the-sea">The Bell That Forgot the Sea</a></b><br>
+<sub>类别：RPG · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>带领三名旅人穿行浮岛的实时组队 RPG，支持战术暂停，含四个结局与一封十年前的信；剧情向。</sub><br>
+<sub><a href="https://fable52.games/play/the-bell-that-forgot-the-sea">在线试玩</a> · <a href="https://ecooxai.github.io/the-bell-that-forgot-the-sea-gpt-6-3-astra/">作者演示站</a> · <a href="https://github.com/ecooxai/the-bell-that-forgot-the-sea-gpt-6-3-astra">源码</a></sub><br>
+<sub>感谢作者 @ecooxai 的开源分享</sub>
+</td>
+<td></td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="strategy"></a>
-## 策略（22）
+## 策略（24）
 
 <table>
 <tr>
@@ -1541,15 +1711,29 @@
 <sub><a href="https://fable52.games/play/karari-kunidori">在线试玩</a> · <a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game13/index.html">作者演示站</a> · <a href="https://github.com/shioa2006-game/ONE_PROMPT_WORLDS">源码</a></sub><br>
 <sub>感谢作者 @shioa2006-game 的开源分享</sub>
 </td>
-<td></td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/haitian-yitong-1582"><img src="screenshots/406.jpg" width="100%" alt="海天一統 — 1582"></a><br>
+<b><a href="https://fable52.games/play/haitian-yitong-1582">海天一統 — 1582</a></b><br>
+<sub>类别：策略 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>本能寺之变未曾发生的平行历史里，指挥信长的安土城走完横跨日本与海外地图的两篇章历史策略战役。</sub><br>
+<sub><a href="https://fable52.games/play/haitian-yitong-1582">在线试玩</a> · <a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game29/index.html">作者演示站</a> · <a href="https://github.com/shioa2006-game/ONE_PROMPT_WORLDS">源码</a></sub><br>
+<sub>感谢作者 @shioa2006-game 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/crownfall"><img src="screenshots/413.jpg" width="100%" alt="Crownfall"></a><br>
+<b><a href="https://fable52.games/play/crownfall">Crownfall</a></b><br>
+<sub>类别：策略 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>与三名电脑对手或同屏好友下计时 3D 国际象棋，带吃子动画决斗与四个主题棋盘；本地双人。</sub><br>
+<sub><a href="https://fable52.games/play/crownfall">在线试玩</a> · <a href="https://nuel09123.github.io/Crownfall/">作者演示站</a> · <a href="https://github.com/nuel09123/Crownfall">源码</a></sub><br>
+<sub>感谢作者 @nuel09123 的开源分享</sub>
+</td>
 </tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="rts"></a>
-## RTS（1）
+## RTS（2）
 
 <table>
 <tr>
@@ -1561,7 +1745,14 @@
 <sub><a href="games/06/">离线归档</a> · <a href="https://fable52.games/play/ironvale">在线试玩</a> · <a href="https://sharpwizard.github.io/ironvale/">作者演示站</a> · <a href="https://github.com/SharpWizard/ironvale">源码</a></sub><br>
 <sub>感谢作者 @SharpWizard 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/shardfront-oneshot-astra"><img src="screenshots/389.jpg" width="100%" alt="Shardfront · GPT-6.3 Astra build"></a><br>
+<b><a href="https://fable52.games/play/shardfront-oneshot-astra">Shardfront · GPT-6.3 Astra build</a></b><br>
+<sub>类别：RTS · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>采矿与熔剂、搭建双阵营基地，在玻璃峡谷指挥混编部队推平敌方总部；即时策略。</sub><br>
+<sub><a href="https://fable52.games/play/shardfront-oneshot-astra">在线试玩</a> · <a href="https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.3-astra-high/shardfront/">作者演示站</a> · <a href="https://github.com/JamesTsetsekas/oneshot-arcade">源码</a></sub><br>
+<sub>感谢作者 @JamesTsetsekas 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -1615,7 +1806,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="puzzle"></a>
-## 解谜（56）
+## 解谜（57）
 
 <table>
 <tr>
@@ -2103,14 +2294,21 @@
 <sub><a href="https://fable52.games/play/particularly-greedy-snake">在线试玩</a> · <a href="https://prbbing.github.io/GreedySnake/">作者演示站</a> · <a href="https://github.com/prbbing/GreedySnake">源码</a></sub><br>
 <sub>感谢作者 @prbbing 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/ceba"><img src="screenshots/418.jpg" width="100%" alt="CEBA · El mundo de siete capas"></a><br>
+<b><a href="https://fable52.games/play/ceba">CEBA · El mundo de siete capas</a></b><br>
+<sub>类别：解谜 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>扮演一颗甜洋葱闯入七层 picoCAD 低模世界：剥去图层解谜、挥舞叶片，找出十二颗隐藏金种子；3D 冒险解谜。</sub><br>
+<sub><a href="https://fable52.games/play/ceba">在线试玩</a> · <a href="https://gavilanbe.github.io/ceba/">作者演示站</a> · <a href="https://github.com/gavilanbe/ceba">源码</a></sub><br>
+<sub>感谢作者 @gavilanbe 的开源分享</sub>
+</td>
 </tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="casual"></a>
-## 休闲（55）
+## 休闲（57）
 
 <table>
 <tr>
@@ -2590,15 +2788,29 @@
 <sub><a href="https://fable52.games/play/mizzle">在线试玩</a> · <a href="https://mizzle-eight.vercel.app">作者演示站</a> · <a href="https://github.com/HelgeSverre/mizzle">源码</a></sub><br>
 <sub>感谢作者 @HelgeSverre 的开源分享</sub>
 </td>
-<td></td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/simit-oyunu-astra"><img src="screenshots/403.jpg" width="100%" alt="Simit Kapmaca · Karaköy Vapuru (GPT-6.3 Astra)"></a><br>
+<b><a href="https://fable52.games/play/simit-oyunu-astra">Simit Kapmaca · Karaköy Vapuru (GPT-6.3 Astra)</a></b><br>
+<sub>类别：休闲 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>在卡拉柯伊渡轮上看守一盘土耳其圈饼：60 秒内点击偷饼海鸥，把剩下的圈饼全卖掉换分；土耳其语触屏休闲。</sub><br>
+<sub><a href="https://fable52.games/play/simit-oyunu-astra">在线试玩</a> · <a href="https://umutkulgi-png.github.io/simit-oyunu/astra-6-3.html">作者演示站</a> · <a href="https://github.com/umutkulgi-png/simit-oyunu">源码</a></sub><br>
+<sub>感谢作者 @umutkulgi-png 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/pluck-the-halls"><img src="screenshots/416.jpg" width="100%" alt="Pluck the Halls"></a><br>
+<b><a href="https://fable52.games/play/pluck-the-halls">Pluck the Halls</a></b><br>
+<sub>类别：休闲 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>把六首圣诞颂歌演奏成金属乐，在三档难度里于五弦琴颈上击中飞下的玻璃挂球；圣诞吉他节奏游戏。</sub><br>
+<sub><a href="https://fable52.games/play/pluck-the-halls">在线试玩</a> · <a href="https://ogrodmichal.github.io/advent-of-slop-10-musical-instrument/">作者演示站</a> · <a href="https://github.com/OgrodMichal/advent-of-slop-10-musical-instrument">源码</a></sub><br>
+<sub>感谢作者 @OgrodMichal 的开源分享</sub>
+</td>
 </tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="simulation"></a>
-## 模拟（19）
+## 模拟（22）
 
 <table>
 <tr>
@@ -2764,6 +2976,32 @@
 <sub><a href="https://fable52.games/play/bay-pilot">在线试玩</a> · <a href="https://cargoshipcaptain.com">作者演示站</a> · <a href="https://github.com/snowmaker/bay-pilot">源码</a></sub><br>
 <sub>感谢作者 @snowmaker 的开源分享</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/compute-frontier"><img src="screenshots/404.jpg" width="100%" alt="Compute Frontier"></a><br>
+<b><a href="https://fable52.games/play/compute-frontier">Compute Frontier</a></b><br>
+<sub>类别：模拟 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>从第一张 GPU 起步经营 AI 公司直到全球网络：设计机房、资助研究、竞标项目，跑赢 26 家竞品实验室；经营模拟。</sub><br>
+<sub><a href="https://fable52.games/play/compute-frontier">在线试玩</a> · <a href="https://compute-frontier.eggsyzac85545.chatgpt.site/advanced/">作者演示站</a> · <a href="https://github.com/eggsyzac-lab/compute-frontier">源码</a></sub><br>
+<sub>感谢作者 @eggsyzac-lab 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/iron-dome-aftershock"><img src="screenshots/407.jpg" width="100%" alt="IRON DOME: AFTERSHOCK"></a><br>
+<b><a href="https://fable52.games/play/iron-dome-aftershock">IRON DOME: AFTERSHOCK</a></b><br>
+<sub>类别：模拟 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>要么在太平洋湾拦截饱和导弹波，要么发动高超音速打击、看摩天楼实时倒塌；带破坏沙盒的防御模拟。</sub><br>
+<sub><a href="https://fable52.games/play/iron-dome-aftershock">在线试玩</a> · <a href="https://lastwhisper9312-creator.github.io/astra-games/aftershock/">作者演示站</a> · <a href="https://github.com/lastwhisper9312-creator/astra-games">源码</a></sub><br>
+<sub>感谢作者 @lastwhisper9312-creator 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/skyglide"><img src="screenshots/411.jpg" width="100%" alt="SkyGlide"></a><br>
+<b><a href="https://fable52.games/play/skyglide">SkyGlide</a></b><br>
+<sub>类别：模拟 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>穿翼装飞下三条山地赛道，坠毁也有每公里 100 美元、安全着陆每公里 150 美元外加奖励；翼装飞行模拟。</sub><br>
+<sub><a href="https://fable52.games/play/skyglide">在线试玩</a> · <a href="https://joji228.github.io/SkyGlide/">作者演示站</a> · <a href="https://github.com/Joji228/SkyGlide">源码</a></sub><br>
+<sub>感谢作者 @Joji228 的开源分享</sub>
+</td>
 <td></td>
 <td></td>
 </tr>
@@ -2772,7 +3010,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="open-world"></a>
-## 开放世界（10）
+## 开放世界（12）
 
 <table>
 <tr>
@@ -2859,8 +3097,22 @@
 <sub><a href="https://fable52.games/play/petalwake">在线试玩</a> · <a href="https://petalwake.non.io/v2/">作者演示站</a> · <a href="https://github.com/jjcm/petalwake">源码</a></sub><br>
 <sub>感谢作者 @jjcm 的开源分享</sub>
 </td>
-<td></td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/meridian-run-oneshot-astra"><img src="screenshots/391.jpg" width="100%" alt="Meridian · GPT-6.3 Astra build"></a><br>
+<b><a href="https://fable52.games/play/meridian-run-oneshot-astra">Meridian · GPT-6.3 Astra build</a></b><br>
+<sub>类别：开放世界 · 技术：Babylon.js · 语言：JavaScript</sub><br>
+<sub>在阳光海港街区步行、骑行或驾车，接快递订单、躲避巡逻，再到码头服务站消费；开放世界街头生活。</sub><br>
+<sub><a href="https://fable52.games/play/meridian-run-oneshot-astra">在线试玩</a> · <a href="https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.3-astra-high/meridian/">作者演示站</a> · <a href="https://github.com/JamesTsetsekas/oneshot-arcade">源码</a></sub><br>
+<sub>感谢作者 @JamesTsetsekas 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/meridian-run-oneshot-fable"><img src="screenshots/396.jpg" width="100%" alt="Meridian · Claude Fable 5.2 build"></a><br>
+<b><a href="https://fable52.games/play/meridian-run-oneshot-fable">Meridian · Claude Fable 5.2 build</a></b><br>
+<sub>类别：开放世界 · 技术：Babylon.js · 语言：JavaScript</sub><br>
+<sub>徒步或驾驶八种载具探索 900×900 米港区，跑快递任务并躲避五级警察通缉；Fable 5.2 模型版开放世界。</sub><br>
+<sub><a href="https://fable52.games/play/meridian-run-oneshot-fable">在线试玩</a> · <a href="https://jamestsetsekas.github.io/oneshot-arcade/play/claude-fable-5.2-high/meridian/">作者演示站</a> · <a href="https://github.com/JamesTsetsekas/oneshot-arcade">源码</a></sub><br>
+<sub>感谢作者 @JamesTsetsekas 的开源分享</sub>
+</td>
 </tr>
 </table>
 
@@ -3150,7 +3402,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="moba"></a>
-## MOBA（2）
+## MOBA（4）
 
 <table>
 <tr>
@@ -3170,6 +3422,25 @@
 <sub><a href="https://fable52.games/play/splitpushio-pjxh2g">在线试玩</a> · <a href="https://splitpush.io/?utm_source=aiarcade\u0026utm_medium=directory\u0026utm_campaign=launch">作者演示站</a></sub><br>
 <sub>感谢作者 @splitpushio 的分享</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/crownfall-oneshot-astra"><img src="screenshots/393.jpg" width="100%" alt="Crownfall · GPT-6.3 Astra build"></a><br>
+<b><a href="https://fable52.games/play/crownfall-oneshot-astra">Crownfall · GPT-6.3 Astra build</a></b><br>
+<sub>类别：MOBA · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>从六名英雄中选角，与机器人队友推进两路兵线，摧毁敌方王冠引擎；天空岛 3v3 迷你 MOBA。</sub><br>
+<sub><a href="https://fable52.games/play/crownfall-oneshot-astra">在线试玩</a> · <a href="https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.3-astra-high/crownfall/">作者演示站</a> · <a href="https://github.com/JamesTsetsekas/oneshot-arcade">源码</a></sub><br>
+<sub>感谢作者 @JamesTsetsekas 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/crownfall-oneshot-fable"><img src="screenshots/398.jpg" width="100%" alt="Crownfall · Claude Fable 5.2 build"></a><br>
+<b><a href="https://fable52.games/play/crownfall-oneshot-fable">Crownfall · Claude Fable 5.2 build</a></b><br>
+<sub>类别：MOBA · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>六名英雄选角，在双线天空岛打 3v3 MOBA：32 件装备、战争迷雾与最终王冠引擎攻城；Fable 5.2 模型版。</sub><br>
+<sub><a href="https://fable52.games/play/crownfall-oneshot-fable">在线试玩</a> · <a href="https://jamestsetsekas.github.io/oneshot-arcade/play/claude-fable-5.2-high/crownfall/">作者演示站</a> · <a href="https://github.com/JamesTsetsekas/oneshot-arcade">源码</a></sub><br>
+<sub>感谢作者 @JamesTsetsekas 的开源分享</sub>
+</td>
+<td></td>
 <td></td>
 </tr>
 </table>
@@ -3237,7 +3508,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="building"></a>
-## 建造（4）
+## 建造（5）
 
 <table>
 <tr>
@@ -3275,7 +3546,14 @@
 <sub><a href="https://fable52.games/play/realmforge-i-town">在线试玩</a> · <a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game23/index.html">作者演示站</a> · <a href="https://github.com/shioa2006-game/ONE_PROMPT_WORLDS">源码</a></sub><br>
 <sub>感谢作者 @shioa2006-game 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/vaquitas-de-bloque"><img src="screenshots/417.jpg" width="100%" alt="Vaquitas de Bloque"></a><br>
+<b><a href="https://fable52.games/play/vaquitas-de-bloque">Vaquitas de Bloque</a></b><br>
+<sub>类别：建造 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>探索方块世界，按图案填满三个全息投影让奶牛活过来，并在夜间抵御偷牛贼保护牛群；方块建造加防守。</sub><br>
+<sub><a href="https://fable52.games/play/vaquitas-de-bloque">在线试玩</a> · <a href="https://vaquitas-de-bloque.vercel.app">作者演示站</a> · <a href="https://github.com/ivolivares/vaquitas-de-bloque">源码</a></sub><br>
+<sub>感谢作者 @ivolivares 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
