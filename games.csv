@@ -418,3 +418,30 @@ id,name,repo,play_url,author_demo,render,build,delivery,language,stars,category,
 419,Bumblebee — Echo Garden,arjunreddy91100/bumblebee-echo-garden,https://fable52.games/play/bumblebee-echo-garden,https://bumblebee-echo-garden.vercel.app/,three.js,,源码仓库,JavaScript,1,竞速,2026-12-26
 420,Toon Prix,alexkli/toon-prix,https://fable52.games/play/toon-prix,https://alexkli.github.io/toon-prix/,three.js,,源码仓库,JavaScript,0,竞速,2026-12-26
 421,PARAPET,CubityFirst/parkour-bench,https://fable52.games/play/parapet-fable,https://parkour.cubityfir.st/fable52-max/,three.js,,源码仓库,JavaScript,0,跑酷,2026-12-26
+422,Domino Composer Remix · GPT-6.3 Astra remix,emilyduet/game-remix,https://fable52.games/play/domino-composer-remix,https://emilyduet.github.io/game-remix/games/domino-music/,three.js,,源码仓库,JavaScript,0,解谜,2026-12-28
+423,Arrow Escape Remix · GPT-6.3 Astra remix,emilyduet/game-remix,https://fable52.games/play/arrow-escape-remix,https://emilyduet.github.io/game-remix/games/arrow/,Canvas 2D,,源码仓库,JavaScript,0,解谜,2026-12-28
+424,New Year Fireworks Remix · GPT-6.3 Astra remix,emilyduet/game-remix,https://fable52.games/play/new-year-fireworks-remix,https://emilyduet.github.io/game-remix/games/firework/,three.js,,源码仓库,JavaScript,0,休闲,2026-12-28
+425,Mahjong Bowling Remix · GPT-6.3 Astra remix,emilyduet/game-remix,https://fable52.games/play/mahjong-bowling-remix,https://emilyduet.github.io/game-remix/games/mahjong-bowling/,three.js,,源码仓库,JavaScript,0,体育,2026-12-28
+426,Goldfish Scoop Remix · GPT-6.3 Astra remix,emilyduet/game-remix,https://fable52.games/play/goldfish-scoop-remix,https://emilyduet.github.io/game-remix/games/fish/,three.js,,源码仓库,JavaScript,0,休闲,2026-12-28
+427,One More Before Bed,talentlesssghoul/one-more-before-bed,https://fable52.games/play/one-more-before-bed,https://talentlesssghoul.github.io/one-more-before-bed/,three.js,,源码仓库,JavaScript,0,休闲,2026-12-28
+428,Echoes of Bronze · 一鸣千年,shawnsiao/yiming-echoes,https://fable52.games/play/yiming-echoes,https://shawnsiao.github.io/yiming-echoes/,three.js,,源码仓库,JavaScript,0,休闲,2026-12-28
+429,Auto Door Remix · GPT-6.3 Astra remix,emilyduet/game-remix,https://fable52.games/play/auto-door-remix,https://emilyduet.github.io/game-remix/games/door/,Canvas 2D,,源码仓库,JavaScript,0,休闲,2026-12-28
+430,Five More Minutes Remix · GPT-6.3 Astra remix,emilyduet/game-remix,https://fable52.games/play/five-more-minutes-remix,https://emilyduet.github.io/game-remix/games/clock/,Canvas 2D,,源码仓库,JavaScript,0,休闲,2026-12-28
+431,One More Bowl Remix · GPT-6.3 Astra remix,emilyduet/game-remix,https://fable52.games/play/one-more-bowl-remix,https://emilyduet.github.io/game-remix/games/bowl/,Canvas 2D,,源码仓库,JavaScript,0,休闲,2026-12-28
+432,Tea Hill Truck Remix · GPT-6.3 Astra remix,emilyduet/game-remix,https://fable52.games/play/tea-hill-truck-remix,https://emilyduet.github.io/game-remix/games/tea-truck/,three.js,,源码仓库,JavaScript,0,驾驶,2026-12-28
+433,Rooftop Mini Golf Remix · GPT-6.3 Astra remix,emilyduet/game-remix,https://fable52.games/play/rooftop-mini-golf-remix,https://emilyduet.github.io/game-remix/games/rooftop-golf/,three.js,,源码仓库,JavaScript,0,体育,2026-12-28
+434,Night Market Pinball Remix · GPT-6.3 Astra remix,emilyduet/game-remix,https://fable52.games/play/night-market-pinball-remix,https://emilyduet.github.io/game-remix/games/pinball/,three.js,,源码仓库,JavaScript,0,休闲,2026-12-28
+435,Arcade Hoops Remix · GPT-6.3 Astra remix,emilyduet/game-remix,https://fable52.games/play/arcade-hoops-remix,https://emilyduet.github.io/game-remix/games/hoops/,three.js,,源码仓库,JavaScript,0,体育,2026-12-28
+436,Container Stack Remix · GPT-6.3 Astra remix,emilyduet/game-remix,https://fable52.games/play/container-stack-remix,https://emilyduet.github.io/game-remix/games/container-stack/,three.js,,源码仓库,JavaScript,0,休闲,2026-12-28
+437,Night Market Claw Remix · GPT-6.3 Astra remix,emilyduet/game-remix,https://fable52.games/play/night-market-claw-remix,https://emilyduet.github.io/game-remix/games/claw-machine/,three.js,,源码仓库,JavaScript,0,休闲,2026-12-28
+438,One-Stroke Draw Remix · GPT-6.3 Astra remix,emilyduet/game-remix,https://fable52.games/play/one-stroke-draw-remix,https://emilyduet.github.io/game-remix/games/draw/,Canvas 2D,,源码仓库,JavaScript,0,解谜,2026-12-28
+439,Bus Jam Remix · GPT-6.3 Astra remix,emilyduet/game-remix,https://fable52.games/play/bus-jam-remix,https://emilyduet.github.io/game-remix/games/bus/,three.js,,源码仓库,JavaScript,0,解谜,2026-12-28
+440,Block Fill Remix · GPT-6.3 Astra remix,emilyduet/game-remix,https://fable52.games/play/block-fill-remix,https://emilyduet.github.io/game-remix/games/block/,Canvas 2D,,源码仓库,JavaScript,0,解谜,2026-12-28
+441,Harbor Fishing Remix · GPT-6.3 Astra remix,emilyduet/game-remix,https://fable52.games/play/harbor-fishing-remix,https://emilyduet.github.io/game-remix/games/fishing/,three.js,,源码仓库,JavaScript,0,休闲,2026-12-28
+442,Hamster Crossing Remix · GPT-6.3 Astra remix,emilyduet/game-remix,https://fable52.games/play/hamster-crossing-remix,https://emilyduet.github.io/game-remix/games/hamster/,three.js,,源码仓库,JavaScript,0,休闲,2026-12-28
+443,Boba Toss Remix · GPT-6.3 Astra remix,emilyduet/game-remix,https://fable52.games/play/boba-toss-remix,https://emilyduet.github.io/game-remix/games/boba/,three.js,,源码仓库,JavaScript,0,休闲,2026-12-28
+444,Bitbench · Clover Cay,eltwor/bitbench,https://fable52.games/play/bitbench,https://eltwor.github.io/BitBench/en/,three.js,,源码仓库,JavaScript,0,模拟,2026-12-28
+445,"Empire State, 1931 — The 13th Pass",zkrausman/empire-state-1931,https://fable52.games/play/empire-state-1931,https://zkrausman.github.io/empire-state-1931/,three.js,,源码仓库,JavaScript,0,休闲,2026-12-28
+446,RATTLEJAW,sn3hhaa/rattlejaw,https://fable52.games/play/rattlejaw,https://sn3hhaa.github.io/rattlejaw/,three.js,,源码仓库,JavaScript,0,平台,2026-12-28
+447,KNELL · The Tenth Toll,mrdreg0/knell,https://fable52.games/play/knell-the-ninth-toll,https://knell.shumikhin-aa.chatgpt.site/,three.js,,源码仓库,JavaScript,0,RPG,2026-12-28
+448,Lantern Wake,syunkuro123/lantern-wake,https://fable52.games/play/lantern-wake,https://syunkuro123.github.io/lantern-wake/,three.js,,源码仓库,JavaScript,0,休闲,2026-12-28

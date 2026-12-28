@@ -4,10 +4,10 @@
 
 ### 多款 AI 编程模型生成、可直接在浏览器打开的网页小游戏合集
 
-[![收录 419](https://img.shields.io/badge/收录-419-6b4eff)](#toc)
+[![收录 446](https://img.shields.io/badge/收录-446-6b4eff)](#toc)
 [![离线归档 36](https://img.shields.io/badge/离线归档-36-2ea44f)]()
-[![附源码 349](https://img.shields.io/badge/附源码-349-ff7a59)]()
-[![快照 2026-12-26](https://img.shields.io/badge/快照-2026--12--26-8b949e)]()
+[![附源码 376](https://img.shields.io/badge/附源码-376-ff7a59)]()
+[![快照 2026-12-28](https://img.shields.io/badge/快照-2026--12--28-8b949e)]()
 
 </div>
 
@@ -15,12 +15,12 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：419 款（本地离线归档 36 款，其余为在线演示或源码链接） · 数据快照：2026-12-26
+**收录**：446 款（本地离线归档 36 款，其余为在线演示或源码链接） · 数据快照：2026-12-28
 
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（36）](#fps) · [动作（31）](#action) · [射击（10）](#shooter) · [竞速（33）](#racing) · [驾驶（6）](#driving) · [体育（12）](#sports) · [平台（11）](#platform) · [跑酷（13）](#runner) · [RPG（11）](#rpg) · [策略（24）](#strategy) · [RTS（2）](#rts) · [回合制（4）](#turn-based) · [解谜（57）](#puzzle) · [休闲（57）](#casual) · [模拟（22）](#simulation) · [开放世界（12）](#open-world) · [探索（20）](#exploration) · [冒险（2）](#adventure) · [恐怖（5）](#horror) · [仙侠（1）](#xianxia) · [MOBA（4）](#moba) · [竞技（6）](#arena) · [建造（5）](#building) · [io 贪吃蛇（3）](#io-snake) · [未分类（33）](#misc)
+[FPS（36）](#fps) · [动作（31）](#action) · [射击（10）](#shooter) · [竞速（33）](#racing) · [驾驶（7）](#driving) · [体育（15）](#sports) · [平台（12）](#platform) · [跑酷（13）](#runner) · [RPG（12）](#rpg) · [策略（24）](#strategy) · [RTS（2）](#rts) · [回合制（4）](#turn-based) · [解谜（62）](#puzzle) · [休闲（72）](#casual) · [模拟（23）](#simulation) · [开放世界（12）](#open-world) · [探索（20）](#exploration) · [冒险（2）](#adventure) · [恐怖（5）](#horror) · [仙侠（1）](#xianxia) · [MOBA（4）](#moba) · [竞技（6）](#arena) · [建造（5）](#building) · [io 贪吃蛇（3）](#io-snake) · [未分类（33）](#misc)
 
 <a id="fps"></a>
 ## FPS（36）
@@ -1012,7 +1012,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="driving"></a>
-## 驾驶（6）
+## 驾驶（7）
 
 <table>
 <tr>
@@ -1067,12 +1067,24 @@
 <sub>感谢作者 @JamesTsetsekas 的开源分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/tea-hill-truck-remix"><img src="screenshots/432.jpg" width="100%" alt="Tea Hill Truck Remix · GPT-6.3 Astra remix"></a><br>
+<b><a href="https://fable52.games/play/tea-hill-truck-remix">Tea Hill Truck Remix · GPT-6.3 Astra remix</a></b><br>
+<sub>类别：驾驶 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>驾驶小货车把 16 箱没固定的茶叶运下雾气弥漫的山路，在碎石、桥梁与坡道间保持平衡，五个路段各盖一枚印章；3D 茶山货车驾驶，手机可玩。</sub><br>
+<sub><a href="https://fable52.games/play/tea-hill-truck-remix">在线试玩</a> · <a href="https://emilyduet.github.io/game-remix/games/tea-truck/">作者演示站</a> · <a href="https://github.com/emilyduet/game-remix">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+<td></td>
+<td></td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="sports"></a>
-## 体育（12）
+## 体育（15）
 
 <table>
 <tr>
@@ -1179,12 +1191,38 @@
 <sub>感谢作者 @StarKnightt 的开源分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/mahjong-bowling-remix"><img src="screenshots/425.jpg" width="100%" alt="Mahjong Bowling Remix · GPT-6.3 Astra remix"></a><br>
+<b><a href="https://fable52.games/play/mahjong-bowling-remix">Mahjong Bowling Remix · GPT-6.3 Astra remix</a></b><br>
+<sub>类别：体育 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>五局里向十张麻将牌投出保龄球，用弧线球凑出对子与顺子，每达成目标牌型收集一枚梅花印章；麻将牌型与保龄球物理结合的 3D 小游戏。</sub><br>
+<sub><a href="https://fable52.games/play/mahjong-bowling-remix">在线试玩</a> · <a href="https://emilyduet.github.io/game-remix/games/mahjong-bowling/">作者演示站</a> · <a href="https://github.com/emilyduet/game-remix">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/rooftop-mini-golf-remix"><img src="screenshots/433.jpg" width="100%" alt="Rooftop Mini Golf Remix · GPT-6.3 Astra remix"></a><br>
+<b><a href="https://fable52.games/play/rooftop-mini-golf-remix">Rooftop Mini Golf Remix · GPT-6.3 Astra remix</a></b><br>
+<sub>类别：体育 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>在台湾公寓屋顶的六个迷你高尔夫球洞推杆，从花槽到水塔滑梯一路打到屋顶；按标准杆数收集脚印，3D 屋顶高尔夫，手机可玩。</sub><br>
+<sub><a href="https://fable52.games/play/rooftop-mini-golf-remix">在线试玩</a> · <a href="https://emilyduet.github.io/game-remix/games/rooftop-golf/">作者演示站</a> · <a href="https://github.com/emilyduet/game-remix">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/arcade-hoops-remix"><img src="screenshots/435.jpg" width="100%" alt="Arcade Hoops Remix · GPT-6.3 Astra remix"></a><br>
+<b><a href="https://fable52.games/play/arcade-hoops-remix">Arcade Hoops Remix · GPT-6.3 Astra remix</a></b><br>
+<sub>类别：体育 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>在雨夜街机厅的投篮机前挑战 45 秒，累积连击倍率；最后 15 秒雷声会移动篮筐，稳住节奏多投多中。3D 街头投篮小品，手机可玩。</sub><br>
+<sub><a href="https://fable52.games/play/arcade-hoops-remix">在线试玩</a> · <a href="https://emilyduet.github.io/game-remix/games/hoops/">作者演示站</a> · <a href="https://github.com/emilyduet/game-remix">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="platform"></a>
-## 平台（11）
+## 平台（12）
 
 <table>
 <tr>
@@ -1282,7 +1320,14 @@
 <sub><a href="https://fable52.games/play/slashforward">在线试玩</a> · <a href="https://thefilmshooter.github.io/slashforward/">作者演示站</a> · <a href="https://github.com/TheFilmShooter/slashforward">源码</a></sub><br>
 <sub>感谢作者 @TheFilmShooter 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/rattlejaw"><img src="screenshots/446.jpg" width="100%" alt="RATTLEJAW"></a><br>
+<b><a href="https://fable52.games/play/rattlejaw">RATTLEJAW</a></b><br>
+<sub>类别：平台 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>扮演骷髅脸小恐龙，在断电的霓虹都市里奔跑、二段跳与滑翔，重新点亮电网，越过屋顶赶回家；3D 霓虹平台跳跃。</sub><br>
+<sub><a href="https://fable52.games/play/rattlejaw">在线试玩</a> · <a href="https://sn3hhaa.github.io/rattlejaw/">作者演示站</a> · <a href="https://github.com/sn3hhaa/rattlejaw">源码</a></sub><br>
+<sub>感谢作者 @sn3hhaa 的开源分享</sub>
+</td>
 </tr>
 </table>
 
@@ -1412,7 +1457,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="rpg"></a>
-## RPG（11）
+## RPG（12）
 
 <table>
 <tr>
@@ -1510,7 +1555,14 @@
 <sub><a href="https://fable52.games/play/the-bell-that-forgot-the-sea">在线试玩</a> · <a href="https://ecooxai.github.io/the-bell-that-forgot-the-sea-gpt-6-3-astra/">作者演示站</a> · <a href="https://github.com/ecooxai/the-bell-that-forgot-the-sea-gpt-6-3-astra">源码</a></sub><br>
 <sub>感谢作者 @ecooxai 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/knell-the-ninth-toll"><img src="screenshots/447.jpg" width="100%" alt="KNELL · The Tenth Toll"></a><br>
+<b><a href="https://fable52.games/play/knell-the-ninth-toll">KNELL · The Tenth Toll</a></b><br>
+<sub>类别：RPG · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>骑士在被水淹没的修道院里自动战斗，关键时刻接管闪避、格挡与治疗，穿越九个大厅；3D 暗黑奇幻放置动作 RPG，支持中英双语。</sub><br>
+<sub><a href="https://fable52.games/play/knell-the-ninth-toll">在线试玩</a> · <a href="https://knell.shumikhin-aa.chatgpt.site/">作者演示站</a> · <a href="https://github.com/mrdreg0/knell">源码</a></sub><br>
+<sub>感谢作者 @mrdreg0 的开源分享</sub>
+</td>
 </tr>
 </table>
 
@@ -1806,7 +1858,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="puzzle"></a>
-## 解谜（57）
+## 解谜（62）
 
 <table>
 <tr>
@@ -2303,12 +2355,57 @@
 <sub>感谢作者 @gavilanbe 的开源分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/domino-composer-remix"><img src="screenshots/422.jpg" width="100%" alt="Domino Composer Remix · GPT-6.3 Astra remix"></a><br>
+<b><a href="https://fable52.games/play/domino-composer-remix">Domino Composer Remix · GPT-6.3 Astra remix</a></b><br>
+<sub>类别：解谜 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>画出多米诺骨牌的倾倒轨迹，让连锁倒塌奏出旋律；在六个关卡里触发四种机关，还能挑战用更少骨牌完成同一解答。3D 物理加音乐的骨牌解谜，繁体中文界面。</sub><br>
+<sub><a href="https://fable52.games/play/domino-composer-remix">在线试玩</a> · <a href="https://emilyduet.github.io/game-remix/games/domino-music/">作者演示站</a> · <a href="https://github.com/emilyduet/game-remix">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/arrow-escape-remix"><img src="screenshots/423.jpg" width="100%" alt="Arrow Escape Remix · GPT-6.3 Astra remix"></a><br>
+<b><a href="https://fable52.games/play/arrow-escape-remix">Arrow Escape Remix · GPT-6.3 Astra remix</a></b><br>
+<sub>类别：解谜 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>为纠缠成一团的箭头网格找出正确的发射顺序，让每支箭都能无障碍飞出；含 20 个可解关卡与带连击计分的每日谜题，手机也能玩。</sub><br>
+<sub><a href="https://fable52.games/play/arrow-escape-remix">在线试玩</a> · <a href="https://emilyduet.github.io/game-remix/games/arrow/">作者演示站</a> · <a href="https://github.com/emilyduet/game-remix">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/one-stroke-draw-remix"><img src="screenshots/438.jpg" width="100%" alt="One-Stroke Draw Remix · GPT-6.3 Astra remix"></a><br>
+<b><a href="https://fable52.games/play/one-stroke-draw-remix">One-Stroke Draw Remix · GPT-6.3 Astra remix</a></b><br>
+<sub>类别：解谜 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>在笔记本纸页上画一条线，它会变成有物理质感的实物，帮小橘子越过障碍抵达旗帜；共 14 关，一笔画成的物理画线解谜。</sub><br>
+<sub><a href="https://fable52.games/play/one-stroke-draw-remix">在线试玩</a> · <a href="https://emilyduet.github.io/game-remix/games/draw/">作者演示站</a> · <a href="https://github.com/emilyduet/game-remix">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/bus-jam-remix"><img src="screenshots/439.jpg" width="100%" alt="Bus Jam Remix · GPT-6.3 Astra remix"></a><br>
+<b><a href="https://fable52.games/play/bus-jam-remix">Bus Jam Remix · GPT-6.3 Astra remix</a></b><br>
+<sub>类别：解谜 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>理顺拥堵的公交场站：让等待的公交车按正确顺序进站接客，一次装满多辆可触发连击印章；3D 公交调度排序解谜，含每日路线。</sub><br>
+<sub><a href="https://fable52.games/play/bus-jam-remix">在线试玩</a> · <a href="https://emilyduet.github.io/game-remix/games/bus/">作者演示站</a> · <a href="https://github.com/emilyduet/game-remix">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/block-fill-remix"><img src="screenshots/440.jpg" width="100%" alt="Block Fill Remix · GPT-6.3 Astra remix"></a><br>
+<b><a href="https://fable52.games/play/block-fill-remix">Block Fill Remix · GPT-6.3 Astra remix</a></b><br>
+<sub>类别：解谜 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>把果冻糖果塞进巧克力模具填满整行来消除，连锁叠出高分；每天还有固定的 30 块棋盘挑战，轻松上手的方块填充解谜。</sub><br>
+<sub><a href="https://fable52.games/play/block-fill-remix">在线试玩</a> · <a href="https://emilyduet.github.io/game-remix/games/block/">作者演示站</a> · <a href="https://github.com/emilyduet/game-remix">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+<td></td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="casual"></a>
-## 休闲（57）
+## 休闲（72）
 
 <table>
 <tr>
@@ -2805,12 +2902,142 @@
 <sub>感谢作者 @OgrodMichal 的开源分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/new-year-fireworks-remix"><img src="screenshots/424.jpg" width="100%" alt="New Year Fireworks Remix · GPT-6.3 Astra remix"></a><br>
+<b><a href="https://fable52.games/play/new-year-fireworks-remix">New Year Fireworks Remix · GPT-6.3 Astra remix</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>在 60 秒的新年夜空中燃放七种烟花，把三种不同烟花连放可触发奖励星环，随着时间窗口收紧挑战连击。繁体中文的跨年烟花小品，手机可玩。</sub><br>
+<sub><a href="https://fable52.games/play/new-year-fireworks-remix">在线试玩</a> · <a href="https://emilyduet.github.io/game-remix/games/firework/">作者演示站</a> · <a href="https://github.com/emilyduet/game-remix">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/goldfish-scoop-remix"><img src="screenshots/426.jpg" width="100%" alt="Goldfish Scoop Remix · GPT-6.3 Astra remix"></a><br>
+<b><a href="https://fable52.games/play/goldfish-scoop-remix">Goldfish Scoop Remix · GPT-6.3 Astra remix</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>在夜市摊位用三张纸网捞金鱼，60 秒内连续捞中可累积加分，还要避开把纸网弄破；3D 夜市捞金鱼小品，手机也能玩。</sub><br>
+<sub><a href="https://fable52.games/play/goldfish-scoop-remix">在线试玩</a> · <a href="https://emilyduet.github.io/game-remix/games/fish/">作者演示站</a> · <a href="https://github.com/emilyduet/game-remix">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/one-more-before-bed"><img src="screenshots/427.jpg" width="100%" alt="One More Before Bed"></a><br>
+<b><a href="https://fable52.games/play/one-more-before-bed">One More Before Bed</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>在五个 3D 小世界里各选一件物品，再引导一只虎斑猫穿过金色圆环飞行，把这趟旅程变成一张可分享的明信片；温馨的 3D 飞行收集小品。</sub><br>
+<sub><a href="https://fable52.games/play/one-more-before-bed">在线试玩</a> · <a href="https://talentlesssghoul.github.io/one-more-before-bed/">作者演示站</a> · <a href="https://github.com/talentlesssghoul/one-more-before-bed">源码</a></sub><br>
+<sub>感谢作者 @talentlesssghoul 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/yiming-echoes"><img src="screenshots/428.jpg" width="100%" alt="Echoes of Bronze · 一鸣千年"></a><br>
+<b><a href="https://fable52.games/play/yiming-echoes">Echoes of Bronze · 一鸣千年</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>用耳朵辨音，在 17 种编排中敲响四到九只 3D 青铜编钟；也能自己谱写旋律或导入 MIDI 演奏并分享，把千年编钟变成可弹奏的音乐玩具。</sub><br>
+<sub><a href="https://fable52.games/play/yiming-echoes">在线试玩</a> · <a href="https://shawnsiao.github.io/yiming-echoes/">作者演示站</a> · <a href="https://github.com/shawnsiao/yiming-echoes">源码</a></sub><br>
+<sub>感谢作者 @shawnsiao 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/auto-door-remix"><img src="screenshots/429.jpg" width="100%" alt="Auto Door Remix · GPT-6.3 Astra remix"></a><br>
+<b><a href="https://fable52.games/play/auto-door-remix">Auto Door Remix · GPT-6.3 Astra remix</a></b><br>
+<sub>类别：休闲 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>先看一段 40 秒的喜剧短片：一扇固执的自动门不停捉弄路人；再用五个动作、三次命中挑战它的感应传感器，逼它乖乖打开。繁体中文互动小品。</sub><br>
+<sub><a href="https://fable52.games/play/auto-door-remix">在线试玩</a> · <a href="https://emilyduet.github.io/game-remix/games/door/">作者演示站</a> · <a href="https://github.com/emilyduet/game-remix">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/five-more-minutes-remix"><img src="screenshots/430.jpg" width="100%" alt="Five More Minutes Remix · GPT-6.3 Astra remix"></a><br>
+<b><a href="https://fable52.games/play/five-more-minutes-remix">Five More Minutes Remix · GPT-6.3 Astra remix</a></b><br>
+<sub>类别：休闲 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>在五种闹钟花招里，用十次尝试把指针打进绿色区域叫醒赖床的人；满分 100 分、命中金心，还有三条命，考验反应与节奏。</sub><br>
+<sub><a href="https://fable52.games/play/five-more-minutes-remix">在线试玩</a> · <a href="https://emilyduet.github.io/game-remix/games/clock/">作者演示站</a> · <a href="https://github.com/emilyduet/game-remix">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/one-more-bowl-remix"><img src="screenshots/431.jpg" width="100%" alt="One More Bowl Remix · GPT-6.3 Astra remix"></a><br>
+<b><a href="https://fable52.games/play/one-more-bowl-remix">One More Bowl Remix · GPT-6.3 Astra remix</a></b><br>
+<sub>类别：休闲 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>先看一段冬至短片，再按示意顺序捞起汤圆装满三个碗；倒计时从 4 秒收紧到 2.8 秒，考验记忆与手速。繁体中文冬至主题小品。</sub><br>
+<sub><a href="https://fable52.games/play/one-more-bowl-remix">在线试玩</a> · <a href="https://emilyduet.github.io/game-remix/games/bowl/">作者演示站</a> · <a href="https://github.com/emilyduet/game-remix">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/night-market-pinball-remix"><img src="screenshots/434.jpg" width="100%" alt="Night Market Pinball Remix · GPT-6.3 Astra remix"></a><br>
+<b><a href="https://fable52.games/play/night-market-pinball-remix">Night Market Pinball Remix · GPT-6.3 Astra remix</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>一台 3D 夜市弹珠台：每撞到一根钉柱就响起一个音符，点亮七盏灯触发弹珠雨，连续点亮新灯最高可叠到 60 连击；融合 Rapier 物理与音乐。</sub><br>
+<sub><a href="https://fable52.games/play/night-market-pinball-remix">在线试玩</a> · <a href="https://emilyduet.github.io/game-remix/games/pinball/">作者演示站</a> · <a href="https://github.com/emilyduet/game-remix">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/container-stack-remix"><img src="screenshots/436.jpg" width="100%" alt="Container Stack Remix · GPT-6.3 Astra remix"></a><br>
+<b><a href="https://fable52.games/play/container-stack-remix">Container Stack Remix · GPT-6.3 Astra remix</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>黄昏时分把集装箱一块块叠上随波摇晃的货船，尽量保持船体平衡；完美堆叠会增加稳定浮筒，还有每日订单挑战。3D 物理堆叠休闲。</sub><br>
+<sub><a href="https://fable52.games/play/container-stack-remix">在线试玩</a> · <a href="https://emilyduet.github.io/game-remix/games/container-stack/">作者演示站</a> · <a href="https://github.com/emilyduet/game-remix">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/night-market-claw-remix"><img src="screenshots/437.jpg" width="100%" alt="Night Market Claw Remix · GPT-6.3 Astra remix"></a><br>
+<b><a href="https://fable52.games/play/night-market-claw-remix">Night Market Claw Remix · GPT-6.3 Astra remix</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>操作一台物理娃娃机，在 60 秒回合里抓七种台湾小吃玩偶；集满印章卡可跨局保留进度，3D 夜市夹娃娃机，手机可玩。</sub><br>
+<sub><a href="https://fable52.games/play/night-market-claw-remix">在线试玩</a> · <a href="https://emilyduet.github.io/game-remix/games/claw-machine/">作者演示站</a> · <a href="https://github.com/emilyduet/game-remix">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/harbor-fishing-remix"><img src="screenshots/441.jpg" width="100%" alt="Harbor Fishing Remix · GPT-6.3 Astra remix"></a><br>
+<b><a href="https://fable52.games/play/harbor-fishing-remix">Harbor Fishing Remix · GPT-6.3 Astra remix</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>从黎明钓到午夜，在港口填完 20 种鱼的图鉴；连续钓起三条鱼还会引出金色暗影。3D 港口钓鱼收集小品，手机可玩。</sub><br>
+<sub><a href="https://fable52.games/play/harbor-fishing-remix">在线试玩</a> · <a href="https://emilyduet.github.io/game-remix/games/fishing/">作者演示站</a> · <a href="https://github.com/emilyduet/game-remix">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/hamster-crossing-remix"><img src="screenshots/442.jpg" width="100%" alt="Hamster Crossing Remix · GPT-6.3 Astra remix"></a><br>
+<b><a href="https://fable52.games/play/hamster-crossing-remix">Hamster Crossing Remix · GPT-6.3 Astra remix</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>扮演仓鼠躲开汽车、火车与老鹰，把瓜子塞进腮帮，再到洞穴里翻倍囤粮；每日更换路线的 3D 过马路躲避小品，手机可玩。</sub><br>
+<sub><a href="https://fable52.games/play/hamster-crossing-remix">在线试玩</a> · <a href="https://emilyduet.github.io/game-remix/games/hamster/">作者演示站</a> · <a href="https://github.com/emilyduet/game-remix">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/boba-toss-remix"><img src="screenshots/443.jpg" width="100%" alt="Boba Toss Remix · GPT-6.3 Astra remix"></a><br>
+<b><a href="https://fable52.games/play/boba-toss-remix">Boba Toss Remix · GPT-6.3 Astra remix</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>在地铁出口 60 秒内把珍珠奶茶抛给五种通勤者，连中五次进入狂热模式，服务全部五人额外加 300 分；3D 街头投掷小品。</sub><br>
+<sub><a href="https://fable52.games/play/boba-toss-remix">在线试玩</a> · <a href="https://emilyduet.github.io/game-remix/games/boba/">作者演示站</a> · <a href="https://github.com/emilyduet/game-remix">源码</a></sub><br>
+<sub>感谢作者 @emilyduet 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/empire-state-1931"><img src="screenshots/445.jpg" width="100%" alt="Empire State, 1931 — The 13th Pass"></a><br>
+<b><a href="https://fable52.games/play/empire-state-1931">Empire State, 1931 — The 13th Pass</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>1931 年的飞艇救援：按住或松开，把邮包沿缆绳卷上帝国大厦桅杆；一键时机操作，结尾是半调报纸风格的结算画面。</sub><br>
+<sub><a href="https://fable52.games/play/empire-state-1931">在线试玩</a> · <a href="https://zkrausman.github.io/empire-state-1931/">作者演示站</a> · <a href="https://github.com/zkrausman/empire-state-1931">源码</a></sub><br>
+<sub>感谢作者 @zkrausman 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/lantern-wake"><img src="screenshots/448.jpg" width="100%" alt="Lantern Wake"></a><br>
+<b><a href="https://fable52.games/play/lantern-wake">Lantern Wake</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>驾一只纸船顺灯笼照亮的河流而下，一分钟内捞起 72 盏金灯笼，抵达终点时把每一盏折成纸鹤；氛围 3D 收集小品。</sub><br>
+<sub><a href="https://fable52.games/play/lantern-wake">在线试玩</a> · <a href="https://syunkuro123.github.io/lantern-wake/">作者演示站</a> · <a href="https://github.com/syunkuro123/lantern-wake">源码</a></sub><br>
+<sub>感谢作者 @syunkuro123 的开源分享</sub>
+</td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="simulation"></a>
-## 模拟（22）
+## 模拟（23）
 
 <table>
 <tr>
@@ -3002,7 +3229,14 @@
 <sub><a href="https://fable52.games/play/skyglide">在线试玩</a> · <a href="https://joji228.github.io/SkyGlide/">作者演示站</a> · <a href="https://github.com/Joji228/SkyGlide">源码</a></sub><br>
 <sub>感谢作者 @Joji228 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/bitbench"><img src="screenshots/444.jpg" width="100%" alt="Bitbench · Clover Cay"></a><br>
+<b><a href="https://fable52.games/play/bitbench">Bitbench · Clover Cay</a></b><br>
+<sub>类别：模拟 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>连接逻辑门搭出一个会自己干活的园艺机器人，看它浇水、摘花、赚硬币，再扩建你的小岛机器舰队；编程逻辑加自动化经营，支持中英双语。</sub><br>
+<sub><a href="https://fable52.games/play/bitbench">在线试玩</a> · <a href="https://eltwor.github.io/BitBench/en/">作者演示站</a> · <a href="https://github.com/eltwor/bitbench">源码</a></sub><br>
+<sub>感谢作者 @eltwor 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
