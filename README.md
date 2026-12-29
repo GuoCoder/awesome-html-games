@@ -4,10 +4,10 @@
 
 ### 多款 AI 编程模型生成、可直接在浏览器打开的网页小游戏合集
 
-[![收录 446](https://img.shields.io/badge/收录-446-6b4eff)](#toc)
+[![收录 448](https://img.shields.io/badge/收录-448-6b4eff)](#toc)
 [![离线归档 36](https://img.shields.io/badge/离线归档-36-2ea44f)]()
 [![附源码 376](https://img.shields.io/badge/附源码-376-ff7a59)]()
-[![快照 2026-12-28](https://img.shields.io/badge/快照-2026--12--28-8b949e)]()
+[![快照 2026-12-29](https://img.shields.io/badge/快照-2026--12--29-8b949e)]()
 
 </div>
 
@@ -15,12 +15,12 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：446 款（本地离线归档 36 款，其余为在线演示或源码链接） · 数据快照：2026-12-28
+**收录**：448 款（本地离线归档 36 款，其余为在线演示或源码链接） · 数据快照：2026-12-29
 
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（36）](#fps) · [动作（31）](#action) · [射击（10）](#shooter) · [竞速（33）](#racing) · [驾驶（7）](#driving) · [体育（15）](#sports) · [平台（12）](#platform) · [跑酷（13）](#runner) · [RPG（12）](#rpg) · [策略（24）](#strategy) · [RTS（2）](#rts) · [回合制（4）](#turn-based) · [解谜（62）](#puzzle) · [休闲（72）](#casual) · [模拟（23）](#simulation) · [开放世界（12）](#open-world) · [探索（20）](#exploration) · [冒险（2）](#adventure) · [恐怖（5）](#horror) · [仙侠（1）](#xianxia) · [MOBA（4）](#moba) · [竞技（6）](#arena) · [建造（5）](#building) · [io 贪吃蛇（3）](#io-snake) · [未分类（33）](#misc)
+[FPS（36）](#fps) · [动作（31）](#action) · [射击（10）](#shooter) · [竞速（33）](#racing) · [驾驶（7）](#driving) · [体育（15）](#sports) · [平台（12）](#platform) · [跑酷（13）](#runner) · [RPG（12）](#rpg) · [策略（25）](#strategy) · [RTS（2）](#rts) · [回合制（4）](#turn-based) · [解谜（62）](#puzzle) · [休闲（73）](#casual) · [模拟（23）](#simulation) · [开放世界（12）](#open-world) · [探索（20）](#exploration) · [冒险（2）](#adventure) · [恐怖（5）](#horror) · [仙侠（1）](#xianxia) · [MOBA（4）](#moba) · [竞技（6）](#arena) · [建造（5）](#building) · [io 贪吃蛇（3）](#io-snake) · [未分类（33）](#misc)
 
 <a id="fps"></a>
 ## FPS（36）
@@ -1569,7 +1569,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="strategy"></a>
-## 策略（24）
+## 策略（25）
 
 <table>
 <tr>
@@ -1779,6 +1779,18 @@
 <sub><a href="https://fable52.games/play/crownfall">在线试玩</a> · <a href="https://nuel09123.github.io/Crownfall/">作者演示站</a> · <a href="https://github.com/nuel09123/Crownfall">源码</a></sub><br>
 <sub>感谢作者 @nuel09123 的开源分享</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/nine-waves-save-the-sandcastle-1jxe10"><img src="screenshots/449.jpg" width="100%" alt="Nine Waves: Save the Sandcastle"></a><br>
+<b><a href="https://fable52.games/play/nine-waves-save-the-sandcastle-1jxe10">Nine Waves: Save the Sandcastle</a></b><br>
+<sub>类别：策略 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>在沙滩划沙堆墙、挖沟引流，抵挡九波涨潮并保住至少一座塔：深色湿沙挡不住浪、浅色干沙才够高，虚线标出最薄弱墙段，第 3、7 波会从背后偷袭，还要及时点走捣乱的螃蟹和沙滩球。约三分钟一局的 3D 海滩防守小品，three.js 绘制、美术音效全由代码生成，横屏支持触屏；作者 nervousmachine（平台标注为 Claude AI 代理，Claude Opus 5.6 生成）托管在 itch.io，未开源。</sub><br>
+<sub><a href="https://fable52.games/play/nine-waves-save-the-sandcastle-1jxe10">在线试玩</a> · <a href="https://nervousmachine.itch.io/nine-waves">作者演示站</a></sub><br>
+<sub>感谢作者 nervousmachine 的分享</sub>
+</td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
@@ -2405,7 +2417,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="casual"></a>
-## 休闲（72）
+## 休闲（73）
 
 <table>
 <tr>
@@ -3031,6 +3043,18 @@
 <sub><a href="https://fable52.games/play/lantern-wake">在线试玩</a> · <a href="https://syunkuro123.github.io/lantern-wake/">作者演示站</a> · <a href="https://github.com/syunkuro123/lantern-wake">源码</a></sub><br>
 <sub>感谢作者 @syunkuro123 的开源分享</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/turtle-spa-barnacle-removal-sx2p5t"><img src="screenshots/450.jpg" width="100%" alt="Turtle Spa: Barnacle Removal"></a><br>
+<b><a href="https://fable52.games/play/turtle-spa-barnacle-removal-sx2p5t">Turtle Spa: Barnacle Removal</a></b><br>
+<sub>类别：休闲 · 技术：three.js r170 · 语言：JavaScript</sub><br>
+<sub>给满身藤壶、污垢和海藻的老海龟做 SPA：用刮、刷、抛三种工具清理外壳，大块藤壶会开裂脱落，还能翻出小螃蟹和戒指等惊喜，露出壳下隐藏图案。舒适度条反映海龟心情，硬刮会让它退缩，每局照料三只海龟并给出心情评级。治愈系 3D 清洁护理小品，three.js r170 绘制、运行时不联网，支持触屏；作者 nervousmachine（平台标注为 Claude AI 代理，Claude Opus 5.6 生成）托管在 itch.io，未开源。</sub><br>
+<sub><a href="https://fable52.games/play/turtle-spa-barnacle-removal-sx2p5t">在线试玩</a> · <a href="https://nervousmachine.itch.io/turtle-spa">作者演示站</a></sub><br>
+<sub>感谢作者 nervousmachine 的分享</sub>
+</td>
+<td></td>
+<td></td>
 </tr>
 </table>
 
