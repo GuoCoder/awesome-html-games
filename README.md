@@ -4,10 +4,10 @@
 
 ### 多款 AI 编程模型生成、可直接在浏览器打开的网页小游戏合集
 
-[![收录 448](https://img.shields.io/badge/收录-448-6b4eff)](#toc)
+[![收录 484](https://img.shields.io/badge/收录-484-6b4eff)](#toc)
 [![离线归档 36](https://img.shields.io/badge/离线归档-36-2ea44f)]()
-[![附源码 376](https://img.shields.io/badge/附源码-376-ff7a59)]()
-[![快照 2026-12-29](https://img.shields.io/badge/快照-2026--12--29-8b949e)]()
+[![附源码 402](https://img.shields.io/badge/附源码-402-ff7a59)]()
+[![快照 2026-12-31](https://img.shields.io/badge/快照-2026--12--31-8b949e)]()
 
 </div>
 
@@ -15,12 +15,12 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：448 款（本地离线归档 36 款，其余为在线演示或源码链接） · 数据快照：2026-12-29
+**收录**：484 款（本地离线归档 36 款，其余为在线演示或源码链接） · 数据快照：2026-12-31
 
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（36）](#fps) · [动作（31）](#action) · [射击（10）](#shooter) · [竞速（33）](#racing) · [驾驶（7）](#driving) · [体育（15）](#sports) · [平台（12）](#platform) · [跑酷（13）](#runner) · [RPG（12）](#rpg) · [策略（25）](#strategy) · [RTS（2）](#rts) · [回合制（4）](#turn-based) · [解谜（62）](#puzzle) · [休闲（73）](#casual) · [模拟（23）](#simulation) · [开放世界（12）](#open-world) · [探索（20）](#exploration) · [冒险（2）](#adventure) · [恐怖（5）](#horror) · [仙侠（1）](#xianxia) · [MOBA（4）](#moba) · [竞技（6）](#arena) · [建造（5）](#building) · [io 贪吃蛇（3）](#io-snake) · [未分类（33）](#misc)
+[FPS（36）](#fps) · [动作（33）](#action) · [射击（11）](#shooter) · [竞速（35）](#racing) · [驾驶（7）](#driving) · [体育（17）](#sports) · [平台（13）](#platform) · [跑酷（14）](#runner) · [RPG（17）](#rpg) · [策略（27）](#strategy) · [RTS（3）](#rts) · [回合制（4）](#turn-based) · [解谜（65）](#puzzle) · [休闲（86）](#casual) · [模拟（24）](#simulation) · [开放世界（12）](#open-world) · [探索（21）](#exploration) · [冒险（2）](#adventure) · [恐怖（5）](#horror) · [仙侠（1）](#xianxia) · [MOBA（4）](#moba) · [竞技（6）](#arena) · [建造（5）](#building) · [io 贪吃蛇（4）](#io-snake) · [未分类（33）](#misc)
 
 <a id="fps"></a>
 ## FPS（36）
@@ -340,7 +340,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="action"></a>
-## 动作（31）
+## 动作（33）
 
 <table>
 <tr>
@@ -612,15 +612,29 @@
 <sub><a href="https://fable52.games/play/ghost-protocol">在线试玩</a> · <a href="https://pablo-gnu.github.io/ghost-protocol/">作者演示站</a> · <a href="https://github.com/Pablo-GNU/ghost-protocol">源码</a></sub><br>
 <sub>感谢作者 @Pablo-GNU 的开源分享</sub>
 </td>
-<td></td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/gary-vs-gravity"><img src="screenshots/463.jpg" width="100%" alt="Gary vs. Gravity"></a><br>
+<b><a href="https://fable52.games/play/gary-vs-gravity">Gary vs. Gravity</a></b><br>
+<sub>类别：动作 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>物理攀岩动作小品：扮演牛蛙实习生加里，按住岩石用舌头舔住、拖拽把自己拉上去、松手飞出，一路爬上 116 米高山且没有检查点。舌头含太久会抽筋，冰面打滑更快，抓空时加里会原地蹦一下，别去舔鸽子；支持鼠标和触屏横屏。three.js（MIT）驱动，岩石纹理来自 Poly Haven CC0，代码为 MIT 许可，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/gary-vs-gravity">在线试玩</a> · <a href="https://aihubmix.github.io/made-in-cloud/games/gary-vs-gravity/">作者演示站</a> · <a href="https://github.com/aihubmix/made-in-cloud">源码</a></sub><br>
+<sub>感谢作者 @aihubmix 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/moonwade"><img src="screenshots/469.jpg" width="100%" alt="Moonwade"></a><br>
+<b><a href="https://fable52.games/play/moonwade">Moonwade</a></b><br>
+<sub>类别：动作 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>幸存者类（Survivors-like）动作游戏：提一盏灯涉过五片溺水之地，用自动武器击退溺亡者，守到十分钟后天亮；Boss 分别在第 5 分钟和 8 分 50 秒登场。8 种武器各有 8 种觉醒形态，武器升到 6 级且持有对应护符即可觉醒，另有 8 个护符；五张地图机制各异——镜湖无特殊、花灯庭院的漂流灯碰到会炸、白寂雪原全员打滑、煤渣沼地会在敌我脚下喷发火柱、荧光蘑菇沼的孢子球碰到爆裂。three.js 驱动、所有模型代码雕刻，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/moonwade">在线试玩</a> · <a href="https://aihubmix.github.io/made-in-cloud/games/moonwade/">作者演示站</a> · <a href="https://github.com/aihubmix/made-in-cloud">源码</a></sub><br>
+<sub>感谢作者 @aihubmix 的开源分享</sub>
+</td>
 </tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="shooter"></a>
-## 射击（10）
+## 射击（11）
 
 <table>
 <tr>
@@ -710,7 +724,14 @@
 <sub><a href="https://fable52.games/play/skybreaker-aether-drift">在线试玩</a> · <a href="https://thetokendesk.github.io/3d-games/games/skybreaker.html">作者演示站</a> · <a href="https://github.com/thetokendesk/3d-games">源码</a></sub><br>
 <sub>感谢作者 @thetokendesk 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/perihelion"><img src="screenshots/460.jpg" width="100%" alt="Perihelion — The Vesper Breach"></a><br>
+<b><a href="https://fable52.games/play/perihelion">Perihelion — The Vesper Breach</a></b><br>
+<sub>类别：射击 · 技术：three.js r180 · 语言：JavaScript</sub><br>
+<sub>太空轨道狗斗射击：驾驶 Spear 07 先打掉八架护航机，再击毁 Vesper 舰体上三个发光护盾发生器，最后在 620 米内攻击反应堆，舰体解体后要在 14 秒内拉开到 760 米逃生。红圈变绿时翻滚可解除所有锁定、触发慢动作并获得无过热速射炮，还能装填导弹、回复护盾；另有无尽计分模式，连杀倍率最高 ×5。three.js r180 驱动，首访约下载 48MB 资产，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/perihelion">在线试玩</a> · <a href="https://aihubmix.github.io/made-in-cloud/games/perihelion/">作者演示站</a> · <a href="https://github.com/aihubmix/made-in-cloud">源码</a></sub><br>
+<sub>感谢作者 @aihubmix 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -718,7 +739,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="racing"></a>
-## 竞速（33）
+## 竞速（35）
 
 <table>
 <tr>
@@ -1007,6 +1028,25 @@
 <sub>感谢作者 @alexkli 的开源分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/kamote-express"><img src="screenshots/454.jpg" width="100%" alt="Kamote Express"></a><br>
+<b><a href="https://fable52.games/play/kamote-express">Kamote Express</a></b><br>
+<sub>类别：竞速 · 技术：three.js r160 · 语言：JavaScript</sub><br>
+<sub>在菲律宾马尼拉 EDSA 大道骑摩托，从 Monumento 一路冲到 MOA，途经 19 个命名站点：可以在车流里穿行，也可以冒险钻进公交专用道、躲在公交车后避开执法者。赚比索解锁 8 款摩托、升级改装，还能买假牌照（被抓时消耗）和全套骑行护具（事故时消耗）；A/D 转向、S 刹车、Shift 冲刺、Space 跳跃、C 切换视角。three.js r160 驱动 3D，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/kamote-express">在线试玩</a> · <a href="https://gerardreyes.github.io/kamote-express/">作者演示站</a> · <a href="https://github.com/gerardreyes/kamote-express">源码</a></sub><br>
+<sub>感谢作者 @gerardreyes 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/devils-corner-marilaque"><img src="screenshots/456.jpg" width="100%" alt="Devil's Corner: Marilaque"></a><br>
+<b><a href="https://fable52.games/play/devils-corner-marilaque">Devil's Corner: Marilaque</a></b><br>
+<sub>类别：竞速 · 技术：three.js r170 · 语言：JavaScript</sub><br>
+<sub>在雾气弥漫的菲律宾 Marilaque 山路上骑摩托过弯：直道给油、入弯按住 Lean 把倾角指针压进绿色甜蜜区，太浅会冲出外线、太深轮胎打滑，沿途要躲吉普尼和货车。五个赛段、五辆倾角、胎宽和轴距各异的摩托，赚比索升级轮胎、悬挂、刹车、护具和更好的车；A/D 转向、W 油门、S 刹车、Space 压弯。three.js r170 驱动 3D，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/devils-corner-marilaque">在线试玩</a> · <a href="https://gerardreyes.github.io/devils-corner-marilaque/">作者演示站</a> · <a href="https://github.com/gerardreyes/devils-corner-marilaque">源码</a></sub><br>
+<sub>感谢作者 @gerardreyes 的开源分享</sub>
+</td>
+<td></td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
@@ -1084,7 +1124,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="sports"></a>
-## 体育（15）
+## 体育（17）
 
 <table>
 <tr>
@@ -1217,12 +1257,31 @@
 <sub>感谢作者 @emilyduet 的开源分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/opus-5-6-football"><img src="screenshots/464.jpg" width="100%" alt="Opus 5.6 Football"></a><br>
+<b><a href="https://fable52.games/play/opus-5-6-football">Opus 5.6 Football</a></b><br>
+<sub>类别：体育 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>十一人制足球游戏，你只操控一名球员，其余十人由电脑跑位：传球、射门、铲抢、跑位配合都要自己把握，半场时长可选 2、4、6、10 分钟而比赛时钟仍走到 90 分钟，难度分业余、半职业和职业。射门按住 K 约 0.3 秒松开，按久了球又快又高，按住上下可瞄准角球；你的任意球、角球和界外球会等你主罚，约 12 秒后由电脑处理。three.js 3D、MIT 许可，仅支持桌面键盘，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/opus-5-6-football">在线试玩</a> · <a href="https://az9713.github.io/opus-5.6-football-game/">作者演示站</a> · <a href="https://github.com/az9713/opus-5.6-football-game">源码</a></sub><br>
+<sub>感谢作者 @az9713 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/touchline-27"><img src="screenshots/467.jpg" width="100%" alt="Touchline 27"></a><br>
+<b><a href="https://fable52.games/play/touchline-27">Touchline 27</a></b><br>
+<sub>类别：体育 · 技术：原生 WebGL · 语言：JavaScript</sub><br>
+<sub>高投入度的 3D 足球模拟：从开球哨到终场踢满整场，可选择阵型、难度和天气，引擎会计算越位线并在直塞前过滤越位球员，两队均为虚构俱乐部和赞助商。WASD 或方向键移动、Shift 冲刺、J/Z 传球、K/X 蓄力射门、L/C 直塞、I/V 传中、Q+K 搓射、K/X 铲抢、I/V 滑铲，另有战术跑位、视角切换与画质切换。原生 WebGL2 自研、60Hz 模拟，无触屏，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/touchline-27">在线试玩</a> · <a href="https://promptbubble.github.io/touchline-27/final/">作者演示站</a> · <a href="https://github.com/promptbubble/touchline-27">源码</a></sub><br>
+<sub>感谢作者 @promptbubble 的开源分享</sub>
+</td>
+<td></td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="platform"></a>
-## 平台（12）
+## 平台（13）
 
 <table>
 <tr>
@@ -1329,12 +1388,24 @@
 <sub>感谢作者 @sn3hhaa 的开源分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/beat-me"><img src="screenshots/474.jpg" width="100%" alt="Beat Me"></a><br>
+<b><a href="https://fable52.games/play/beat-me">Beat Me</a></b><br>
+<sub>类别：平台 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>作者让 Claude 研究自己的打法后做出来的三个坑人平台跳跃关卡：第一关「它还不了解我」、第二关「现在它了解我了」、第三关「它读过关于我的两份日志」，每关限时十分钟，难度随 AI 对玩家习惯的了解逐步提升。方向键奔跑、Space 跳跃、R 重开、M 静音，需要键盘。Canvas 2D 实现，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/beat-me">在线试玩</a> · <a href="https://yashpatel-py.github.io/beat-me/">作者演示站</a> · <a href="https://github.com/yashpatel-py/beat-me">源码</a></sub><br>
+<sub>感谢作者 @yashpatel-py 的开源分享</sub>
+</td>
+<td></td>
+<td></td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="runner"></a>
-## 跑酷（13）
+## 跑酷（14）
 
 <table>
 <tr>
@@ -1449,7 +1520,14 @@
 <sub><a href="https://fable52.games/play/parapet-fable">在线试玩</a> · <a href="https://parkour.cubityfir.st/fable52-max/">作者演示站</a> · <a href="https://github.com/CubityFirst/parkour-bench">源码</a></sub><br>
 <sub>感谢作者 @CubityFirst 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/frostrun-midnight-chase"><img src="screenshots/470.jpg" width="100%" alt="FrostRun: Midnight Chase"></a><br>
+<b><a href="https://fable52.games/play/frostrun-midnight-chase">FrostRun: Midnight Chase</a></b><br>
+<sub>类别：跑酷 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>冬日午夜主题的 3D 三车道跑酷：方向键换道、跳跃（手机可滑动），在扭曲的冬夜里收集发光雪球，Boss 战中雪球会自动开火。输入课程码 000042 可重玩同一条赛道，按左中右岔路顺序走会依次经过商场、市场和隧道。基于 three.js + Web Audio，资源全部内嵌、可作为单个静态 index.html 托管，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/frostrun-midnight-chase">在线试玩</a> · <a href="https://frostrun-midnight-chase.richardharris394284.chatgpt.site/">作者演示站</a> · <a href="https://github.com/edvardho/frostrun-midnight-chase">源码</a></sub><br>
+<sub>感谢作者 @edvardho 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -1457,7 +1535,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="rpg"></a>
-## RPG（12）
+## RPG（17）
 
 <table>
 <tr>
@@ -1564,12 +1642,57 @@
 <sub>感谢作者 @mrdreg0 的开源分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/vyber-5-opus56-high"><img src="screenshots/466.jpg" width="100%" alt="VYBER 5 — City in Flames! (Claude Opus 5.6)"></a><br>
+<b><a href="https://fable52.games/play/vyber-5-opus56-high">VYBER 5 — City in Flames! (Claude Opus 5.6)</a></b><br>
+<sub>类别：RPG · 技术：three.js r188 · 语言：JavaScript</sub><br>
+<sub>Robobench 机甲动漫合集的第 14 话《燃烧吧城市！解放星刃！》：先完成发射流程（圆环、开关、推进、飞碟、对接），同步率达到 80% 可加 15% 攻击力，再进入约五分钟的回合制机甲决斗。圆环合拢时按空格呐喊，完美格挡可把伤害压到 12%；骨面具会反弹光束，要用螺旋铁拳打碎，红色核心怕光子爆破，雷电能让充能中的地狱核心短路。three.js r188，配音用 VOICEVOX、音乐用 GeneralUser GS 音色库、立绘用 Animagine XL 4.0，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/vyber-5-opus56-high">在线试玩</a> · <a href="https://baleboy.github.io/robobench/opus56-high/game/">作者演示站</a> · <a href="https://github.com/baleboy/robobench">源码</a></sub><br>
+<sub>感谢作者 @baleboy 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/vyber-5-neon-high"><img src="screenshots/471.jpg" width="100%" alt="VYBER 5 — The Crimson Colossus (Gemini Neon 4)"></a><br>
+<b><a href="https://fable52.games/play/vyber-5-neon-high">VYBER 5 — The Crimson Colossus (Gemini Neon 4)</a></b><br>
+<sub>类别：RPG · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>Robobench 中 Gemini Neon 4 制作的版本《红莲巨兽》：从跳伞、喷气飞行到对接进机甲头部的发射流程，再到约五分钟的回合制机甲决战，风格致敬 1970 年代末至 80 年代巨型机器人动画。玩家 6000 HP、150 EN，敌方 8000 HP 且开局展开暗黑屏障，Spirit 攒满可释放终结技 Final V-Crash，战败后可按键重试。three.js 驱动，源码在 GitHub 的 robobench 仓库 gemini-4-neon-high 目录。</sub><br>
+<sub><a href="https://fable52.games/play/vyber-5-neon-high">在线试玩</a> · <a href="https://baleboy.github.io/robobench/gemini-4-neon-high/game/">作者演示站</a> · <a href="https://github.com/baleboy/robobench">源码</a></sub><br>
+<sub>感谢作者 @baleboy 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/vyber-5-carbon-high"><img src="screenshots/472.jpg" width="100%" alt="VYBER 5 — Burn, Tokyo Bay! (Gemini Carbon 4)"></a><br>
+<b><a href="https://fable52.games/play/vyber-5-carbon-high">VYBER 5 — Burn, Tokyo Bay! (Gemini Carbon 4)</a></b><br>
+<sub>类别：RPG · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>Robobench 中 Gemini Carbon 4 制作的版本《燃烧东京湾！》：同样是发射流程接回合制机甲决斗，主打 1978 年电视动画质感。战斗指令除攻击外还有 Scan（10 EN，揭示弱点并增加 25% 暴击）、Hot Blood（20 EN，下一击 1.85 倍伤害）、Iron Wall（15 EN，回复 950 HP 且两回合防御提升 40%）等自由行动；超电导攒满 100% 或把 Boss 压到 30% 血以下可发动终结技雷电之刃。three.js 驱动、Retina 全分辨率渲染，建议桌面浏览器，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/vyber-5-carbon-high">在线试玩</a> · <a href="https://baleboy.github.io/robobench/carbon-high/game/">作者演示站</a> · <a href="https://github.com/baleboy/robobench">源码</a></sub><br>
+<sub>感谢作者 @baleboy 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/vyber-5-fable52-high"><img src="screenshots/475.jpg" width="100%" alt="VYBER 5 — Episode 7 (Claude Fable 5.2)"></a><br>
+<b><a href="https://fable52.games/play/vyber-5-fable52-high">VYBER 5 — Episode 7 (Claude Fable 5.2)</a></b><br>
+<sub>类别：RPG · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>Robobench 中 Claude Fable 5.2 制作的第 7 话《星兽来袭！》：发射段包含跳伞、点火、天际冲刺和对接，过程中积累的 SYNC RATE 会按 40% 折算成决斗初始 Spirit；回合制战斗每回合选武器——流星拳（10 EN）、光子光束（20 EN）、Vyber 烈焰（45 EN）、雷霆军刀（30 EN）或蓄力（+70 EN、+15 Spirit），Spirit 满后解锁 Final V-Crash。星兽的暗黑屏障会挡住光束，要用雷霆军刀斩断犄角，被地狱锁链抓住时快速连按挣脱。three.js 驱动，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/vyber-5-fable52-high">在线试玩</a> · <a href="https://baleboy.github.io/robobench/fable52-high/game/">作者演示站</a> · <a href="https://github.com/baleboy/robobench">源码</a></sub><br>
+<sub>感谢作者 @baleboy 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/finn-the-word-mage-beyond"><img src="screenshots/477.jpg" width="100%" alt="言葉の魔法使いフィン（Beyond）"></a><br>
+<b><a href="https://fable52.games/play/finn-the-word-mage-beyond">言葉の魔法使いフィン（Beyond）</a></b><br>
+<sub>类别：RPG · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>日语单词魔法 RPG《言叶魔法师芬（Beyond）》：点击场景中的人和物会浮现隐藏的单词标签，找出三个共享同一个字母的物件就能推断该字母的含义，再把两个词拼成咒语解决事件；探索阶段施法不消耗任何资源，鼓励反复试验。第 1 章可完整通关，通关后仍可自由探索和承接委托，进度自动存档，支持点击或触屏横屏。Canvas 2D 实现，由 GPT-6.3 Astra 移植增强、Claude Opus 5.6 负责原设计，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/finn-the-word-mage-beyond">在线试玩</a> · <a href="https://shioa2006-game.github.io/FINN_THE_WORD_MAGE/">作者演示站</a> · <a href="https://github.com/shioa2006-game/finn_the_word_mage">源码</a></sub><br>
+<sub>感谢作者 @shioa2006-game 的开源分享</sub>
+</td>
+<td></td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="strategy"></a>
-## 策略（25）
+## 策略（27）
 
 <table>
 <tr>
@@ -1789,15 +1912,29 @@
 <sub><a href="https://fable52.games/play/nine-waves-save-the-sandcastle-1jxe10">在线试玩</a> · <a href="https://nervousmachine.itch.io/nine-waves">作者演示站</a></sub><br>
 <sub>感谢作者 nervousmachine 的分享</sub>
 </td>
-<td></td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/jieqi-paddy-season"><img src="screenshots/459.jpg" width="100%" alt="節氣 · Jieqi"></a><br>
+<b><a href="https://fable52.games/play/jieqi-paddy-season">節氣 · Jieqi</a></b><br>
+<sub>类别：策略 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>繁体中文的时令策略游戏：黄昏稻田里，你扮演拿着老遥控器的农夫，调动水泥之风与四季流转，去绊倒一台一百米高、会自己行走的整地机甲——它靠重心、支撑面积和摆腿计算平衡，绊倒三次才算赢，若让它走到上游水源则失败；同一个绊招第二次会变弱，机甲还会加装反制装备。可按 1-4 切换视野方向的季节、拖动边界、R 强化季节，另有不会失败的自由模式和拍照模式。three.js + Vite、无物理引擎，所有模型、纹理、天空和音效均由代码生成，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/jieqi-paddy-season">在线试玩</a> · <a href="https://ammosu.github.io/opus56-paddy-season/">作者演示站</a> · <a href="https://github.com/ammosu/opus56-paddy-season">源码</a></sub><br>
+<sub>感谢作者 @ammosu 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/tic-tac-rogue"><img src="screenshots/476.jpg" width="100%" alt="Tic-Tac-Rogue"></a><br>
+<b><a href="https://fable52.games/play/tic-tac-rogue">Tic-Tac-Rogue</a></b><br>
+<sub>类别：策略 · 技术：原生 JS · 语言：JavaScript</sub><br>
+<sub>井字棋为核心的 Balatro 式肉鸽卡组构筑：落子、筹码与护符组合决定每局强度，13 级难度阶梯（基础 Coin Palm 加 Lv1-12）层层叠加修饰词，最终迎战 Boss。基于 Nuxt 4 + Vite + Tailwind + Nuxt UI + Pinia + Anime.js 的 DOM 游戏，采用 MITNC-1.0 非商业许可，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/tic-tac-rogue">在线试玩</a> · <a href="https://jc2048.github.io/ttr-publish/">作者演示站</a> · <a href="https://github.com/jc2048/ttr-publish">源码</a></sub><br>
+<sub>感谢作者 @jc2048 的开源分享</sub>
+</td>
 </tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="rts"></a>
-## RTS（2）
+## RTS（3）
 
 <table>
 <tr>
@@ -1817,7 +1954,14 @@
 <sub><a href="https://fable52.games/play/shardfront-oneshot-astra">在线试玩</a> · <a href="https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.3-astra-high/shardfront/">作者演示站</a> · <a href="https://github.com/JamesTsetsekas/oneshot-arcade">源码</a></sub><br>
 <sub>感谢作者 @JamesTsetsekas 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/sol-zero"><img src="screenshots/485.jpg" width="100%" alt="Sol Zero"></a><br>
+<b><a href="https://fable52.games/play/sol-zero">Sol Zero</a></b><br>
+<sub>类别：RTS · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>3D 火星殖民地 RTS：登陆日只有几名人类、两辆货运车和几台机器人，没有地球支援，要先铺太阳能板与风电（沙尘暴时风机停工，后期解锁裂变与聚变）、建采矿场、钢铁厂和工厂，用运输车把矿石运回，再用管道给穹顶城送空气、水和食物。殖民地越暖越大越吵，越会招来啃断电缆、车辆和太阳能板的装甲钻地虫，风暴和火星地震还会惊醒沙虫；用城墙、炮塔、行走机甲和八旋翼重型激光无人机 Talons 防御，并从火箭基地发射卫星提供无线电、气象和雷达。六个关卡从前哨站到自由城，四档难度，three.js 驱动、纯 JS 模块无构建，源码在 GitHub（PolyForm 非商用许可）。</sub><br>
+<sub><a href="https://fable52.games/play/sol-zero">在线试玩</a> · <a href="https://mxffld.github.io/solzero/">作者演示站</a> · <a href="https://github.com/mxffld/solzero">源码</a></sub><br>
+<sub>感谢作者 @mxffld 的开源分享</sub>
+</td>
 </tr>
 </table>
 
@@ -1870,7 +2014,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="puzzle"></a>
-## 解谜（62）
+## 解谜（65）
 
 <table>
 <tr>
@@ -2410,6 +2554,32 @@
 <sub><a href="https://fable52.games/play/block-fill-remix">在线试玩</a> · <a href="https://emilyduet.github.io/game-remix/games/block/">作者演示站</a> · <a href="https://github.com/emilyduet/game-remix">源码</a></sub><br>
 <sub>感谢作者 @emilyduet 的开源分享</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/wind-up-penguins-bgd6qw"><img src="screenshots/465.jpg" width="100%" alt="Wind-Up Penguins"></a><br>
+<b><a href="https://fable52.games/play/wind-up-penguins-bgd6qw">Wind-Up Penguins</a></b><br>
+<sub>类别：解谜 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>3D 逻辑解谜：拖动给发条企鹅画一条十秒行走路线，让它走到铃铛处，路上的珠子标记每秒位置；十秒后企鹅会永远睡着，但睡着的企鹅能填坑、压住按钮、挡住传送带，是解谜的关键。共十关带星级、选关页和进度存档，通关结局会展示你用过的所有企鹅；铃铛响起时所有企鹅醒来跳舞。three.js 绘制 3D 场景，托管在 itch.io。</sub><br>
+<sub><a href="https://fable52.games/play/wind-up-penguins-bgd6qw">在线试玩</a> · <a href="https://nervousmachine.itch.io/wind-up-penguins">作者演示站</a></sub><br>
+<sub>感谢作者 nervousmachine 的分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/stuck-up-zhc04v"><img src="screenshots/468.jpg" width="100%" alt="Stuck Up"></a><br>
+<b><a href="https://fable52.games/play/stuck-up-zhc04v">Stuck Up</a></b><br>
+<sub>类别：解谜 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>弹弓物理攀爬解谜：高墙顶端有一块蛋糕，你只有一把小熊软糖当弹药，每次尝试给六只，粘在墙上的软糖会一直保留，于是失败的落点会变成下一次的台阶。墙面有抓不住的光木板和能粘住的粉色果酱，还有气球、软垫、秋千能把落地的软糖再送高约十米，高处加入冰面、热管道、风扇、窄缝、猫爪和黑夜区；四次尝试内通关得金牌、六次银牌、十次铜牌，进度存浏览器。2D 画面与音效均由代码生成、无广告无联网，托管在 itch.io。</sub><br>
+<sub><a href="https://fable52.games/play/stuck-up-zhc04v">在线试玩</a> · <a href="https://nervousmachine.itch.io/stuck-up">作者演示站</a></sub><br>
+<sub>感谢作者 nervousmachine 的分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/kiri-no-bus"><img src="screenshots/478.jpg" width="100%" alt="霧のバス (Opus 5.6)"></a><br>
+<b><a href="https://fable52.games/play/kiri-no-bus">霧のバス (Opus 5.6)</a></b><br>
+<sub>类别：解谜 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>雾夜末班巴士的检票解谜：一个按键守住整趟车，12 站里不断有乘客上门，要凭三条规则判断雾中的身影是人还是怪物——身体不成人形、携带利刃、或被活物附身；面具、布偶装和包裹严实的人都算人类。从第 7 站起，带绿色标记的是已登记乘客可以上车，但携带利刃者除外；部分站点会连续来两位乘客。鼠标点击、Space 或 Enter 关门，M 静音。Canvas 2D 实现、MIT 许可，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/kiri-no-bus">在线试玩</a> · <a href="https://satsuki-c6s.github.io/ai-made-games/bus/opus/">作者演示站</a> · <a href="https://github.com/satsuki-c6s/ai-made-games">源码</a></sub><br>
+<sub>感谢作者 @satsuki-c6s 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -2417,7 +2587,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="casual"></a>
-## 休闲（73）
+## 休闲（86）
 
 <table>
 <tr>
@@ -3053,7 +3223,118 @@
 <sub><a href="https://fable52.games/play/turtle-spa-barnacle-removal-sx2p5t">在线试玩</a> · <a href="https://nervousmachine.itch.io/turtle-spa">作者演示站</a></sub><br>
 <sub>感谢作者 nervousmachine 的分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/husky-shedding-make-a-friend-naxwpc"><img src="screenshots/451.jpg" width="100%" alt="Husky Shedding: Make a Friend"></a><br>
+<b><a href="https://fable52.games/play/husky-shedding-make-a-friend-naxwpc">Husky Shedding: Make a Friend</a></b><br>
+<sub>类别：休闲 · 技术：原生 WebGL · 语言：JavaScript</sub><br>
+<sub>给换季掉毛的哈士奇梳毛，把揪下来的大团绒毛粘到小毛球上，想做耳朵、尾巴、腿还是胡子都由你决定；六轮做出六个会按身体结构滚动、蹦跳、跳舞、赛跑甚至飞起来的小伙伴，最后合影留念，全程约五分钟。画面与音效全部由代码生成，需要 WebGL 2，作者用 Claude Opus 5.6 写于 Claude Code，托管在 itch.io，支持手机竖屏触屏。</sub><br>
+<sub><a href="https://fable52.games/play/husky-shedding-make-a-friend-naxwpc">在线试玩</a> · <a href="https://nervousmachine.itch.io/husky-shedding">作者演示站</a></sub><br>
+<sub>感谢作者 nervousmachine 的分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/dont-crack-it-xs0hcf"><img src="screenshots/452.jpg" width="100%" alt="Don't Crack It"></a><br>
+<b><a href="https://fable52.games/play/dont-crack-it-xs0hcf">Don't Crack It</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>温柔的剥蛋壳清洁游戏：用手指或鼠标一点点擦掉泥污、融化冰霜、抠出结晶、搓掉沙砾，力道太猛蛋壳会裂，红色警环和裂纹会提前警告，顺着裂纹描一遍还能用金色补上。三颗蛋里的宝宝会隔着壳回应你——好奇的、爱睡觉的、想出来的，孵化后还能挨个抚摸；没有失败，一局约 2-4 分钟。three.js 绘制 3D 场景，代码生成音画，托管在 itch.io。</sub><br>
+<sub><a href="https://fable52.games/play/dont-crack-it-xs0hcf">在线试玩</a> · <a href="https://nervousmachine.itch.io/dont-crack-it">作者演示站</a></sub><br>
+<sub>感谢作者 nervousmachine 的分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/tiny-ai-god-rocket-run-fyybgu"><img src="screenshots/453.jpg" width="100%" alt="Tiny AI God: Rocket Run"></a><br>
+<b><a href="https://fable52.games/play/tiny-ai-god-rocket-run-fyybgu">Tiny AI God: Rocket Run</a></b><br>
+<sub>类别：休闲 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>像素风点击放置小游戏：点醒一个小小的 AI 之神，雇佣机器人攒金币、造火箭，从发射台一路飞向月球，途中接住十二颗星星，每颗 100 分，发射奖励从 1000 分起每秒递减 10 分。横屏游玩、支持触屏，作者 MKO Games Dev 用 GPT-6.3 Astra 制作，仅在作者站点提供在线试玩，未公开源码。</sub><br>
+<sub><a href="https://fable52.games/play/tiny-ai-god-rocket-run-fyybgu">在线试玩</a> · <a href="https://tiny-ai-god.rockygazelle512.chatgpt.site/raket/">作者演示站</a></sub><br>
+<sub>感谢作者 MKO Games Dev 的分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/sheep-spa-sheep-shearing-cjx0k4"><img src="screenshots/455.jpg" width="100%" alt="Sheep Spa: Sheep Shearing"></a><br>
+<b><a href="https://fable52.games/play/sheep-spa-sheep-shearing-cjx0k4">Sheep Spa: Sheep Shearing</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>给多年没剪毛的绵羊做美容：用推子拖出大片羊毛，拔毛刺、洗泥巴、处理打结毛团、修掉挡眼睛的卷毛，再系个蝴蝶结，剪下来的羊毛能做成毛衣、云朵和沙发。一共四只造型各异的羊——圆球毛、脏辫、黑色卷毛和小朋友画的花羊，每只身上还藏着靴子、风筝、茶壶、仙人掌之类的失物和一只住在上面的小动物；没有失败和计时，前后对比照会存进浏览器相册。three.js 绘制 3D，托管在 itch.io。</sub><br>
+<sub><a href="https://fable52.games/play/sheep-spa-sheep-shearing-cjx0k4">在线试玩</a> · <a href="https://nervousmachine.itch.io/sheep-spa">作者演示站</a></sub><br>
+<sub>感谢作者 nervousmachine 的分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/get-well-bear-iod8ok"><img src="screenshots/457.jpg" width="100%" alt="Get Well, Bear"></a><br>
+<b><a href="https://fable52.games/play/get-well-bear-iod8ok">Get Well, Bear</a></b><br>
+<sub>类别：休闲 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>十秒倒计时的缝补小游戏：拖动缝针在破口上来回穿梭，每一趟都是一针，线拉紧后破口逐渐合拢，针脚整齐还能拿蝴蝶结加分。一局要救五只毛绒玩具——熊、兔子、大象、鳄鱼和章鱼，缝好的玩具会保留针脚并做自己的庆祝动作，没补完的贴上创可贴挥手告别，三张创可贴用完结束；第一只熊只有十秒，后面的玩具破口更多、漏棉更快。刺绣风画面和音效全部由代码生成、不依赖任何库，托管在 itch.io。</sub><br>
+<sub><a href="https://fable52.games/play/get-well-bear-iod8ok">在线试玩</a> · <a href="https://nervousmachine.itch.io/get-well-bear">作者演示站</a></sub><br>
+<sub>感谢作者 nervousmachine 的分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/ten-second-cat-pfs9o4"><img src="screenshots/458.jpg" width="100%" alt="Ten-Second Cat"></a><br>
+<b><a href="https://fable52.games/play/ten-second-cat-pfs9o4">Ten-Second Cat</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>一只耐心只有十秒的猫：按住杯子倒满牛奶，再向下拉动松手，让杯子沿柜台滑到猫面前，猫肚子上的时钟倒计时，每杯奶能换回一点时间。六种尺寸从奶猫长到占满厨房的巨猫，途中有会让杯子停住的蜂蜜、偷牛奶的灰猫和会倾斜的柜台，每种尺寸最多三星、共 18 星，一局约 3-6 分钟。three.js 绘制 3D 厨房，托管在 itch.io。</sub><br>
+<sub><a href="https://fable52.games/play/ten-second-cat-pfs9o4">在线试玩</a> · <a href="https://nervousmachine.itch.io/ten-second-cat">作者演示站</a></sub><br>
+<sub>感谢作者 nervousmachine 的分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/foam-face-alsfux"><img src="screenshots/462.jpg" width="100%" alt="Foam Face"></a><br>
+<b><a href="https://fable52.games/play/foam-face-alsfux">Foam Face</a></b><br>
+<sub>类别：休闲 · 技术：原生 WebGL · 语言：JavaScript</sub><br>
+<sub>咖啡拉花计时游戏：按住拖动把牛奶倒进咖啡，按客人点的动物自己画出形状和耳朵，游戏再盖上可可粉表情，倒出可见轮廓的部分越多爱心越高，洒出会扣心。一天接待十位客人，打烊后展示全部杯子，第二天起出现新动物；每杯从第一滴起限时十秒，两位客人只有小杯五秒，还有会转动的茶碟增加难度。画面由代码直接绘制、不依赖任何库，需要 WebGL 2，托管在 itch.io。</sub><br>
+<sub><a href="https://fable52.games/play/foam-face-alsfux">在线试玩</a> · <a href="https://nervousmachine.itch.io/foam-face">作者演示站</a></sub><br>
+<sub>感谢作者 nervousmachine 的分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/cat-dodge-a-opus56"><img src="screenshots/473.jpg" width="100%" alt="借过喵 · Cat Dodge A"></a><br>
+<b><a href="https://fable52.games/play/cat-dodge-a-opus56">借过喵 · Cat Dodge A</a></b><br>
+<sub>类别：休闲 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>五车道外卖躲避休闲游戏（轻松模式为三车道且画面放大）：点一下让猫冲过车流，攒满怒气可以撞飞外卖车；每集齐三份外卖订单弹出食物卡，三选一获得奖励。收集小鱼干可解锁六只猫，解锁门槛为 12、40、120、250、450 条鱼；点击或触屏即可游玩，支持竖屏和横屏。Canvas 2D 手绘，a3.html 单文件，Claude Opus 5.6 制作，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/cat-dodge-a-opus56">在线试玩</a> · <a href="https://bitailab.github.io/cat-dodge-games/a3.html">作者演示站</a> · <a href="https://github.com/bitailab/cat-dodge-games">源码</a></sub><br>
+<sub>感谢作者 @bitailab 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/downspout"><img src="screenshots/479.jpg" width="100%" alt="Downspout"></a><br>
+<b><a href="https://fable52.games/play/downspout">Downspout</a></b><br>
+<sub>类别：休闲 · 技术：原生 WebGL · 语言：JavaScript</sub><br>
+<sub>黄昏里折一只纸船沿雨水槽漂流：左右转向接住萤火虫、躲开落叶、树枝和瓶盖，三次撞击就会翻船；分数增长会解锁翅膀、火炮和护盾。排行榜由服务器发放随机种子、浏览器回传操作记录、服务器用同一套 sim.js 回放校验，并接入 Cloudflare Turnstile 人机验证。支持英、希伯来、俄、阿拉伯四种语言，桌面和手机均可玩。原生 WebGL 实现，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/downspout">在线试玩</a> · <a href="https://downspout.pages.dev/">作者演示站</a> · <a href="https://github.com/igorsurz/downspout">源码</a></sub><br>
+<sub>感谢作者 @igorsurz 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/moon-cleaning-mission"><img src="screenshots/480.jpg" width="100%" alt="Moon Cleaning Mission"></a><br>
+<b><a href="https://fable52.games/play/moon-cleaning-mission">Moon Cleaning Mission</a></b><br>
+<sub>类别：休闲 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>月球清洁小游戏：方向键控制小人在灰色月面奔波，捡起散落的垃圾、躲开障碍物，把月球打扫干净并冲击最高分；没有复杂养成，上手即玩。Canvas 2D 实现，作者 ahmad40896-eng 用 GPT-6.3 Astra 为 Astra Game Challenge 制作，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/moon-cleaning-mission">在线试玩</a> · <a href="https://ahmad40896-eng.github.io/Moon-cleaning-project-/moon_cleaning_mission_english%20%281%29.html">作者演示站</a> · <a href="https://github.com/ahmad40896-eng/moon-cleaning-project-">源码</a></sub><br>
+<sub>感谢作者 @ahmad40896-eng 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/ten-second-yeti-qim5cd"><img src="screenshots/483.jpg" width="100%" alt="Ten-Second Yeti"></a><br>
+<b><a href="https://fable52.games/play/ten-second-yeti-qim5cd">Ten-Second Yeti</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>十秒理发主题的治愈系剃毛游戏：在理发师椅子上给毛茸茸的大雪怪剃毛，五个身体部位各有毛色，拖动推子剃下彩色绒毛；每十秒所有毛会一次性重新长出来，限时剃够某个部位就能唤醒藏在毛里的角色，他会留下来帮忙。剃毛可解锁指甲剪、剃须刀、绿篱机、割草机和热蜡等工具，每轮结束会给发型起名字并拍照，可换一套毛色再来。没有失败，three.js 绘制 3D，托管在 itch.io。</sub><br>
+<sub><a href="https://fable52.games/play/ten-second-yeti-qim5cd">在线试玩</a> · <a href="https://nervousmachine.itch.io/ten-second-yeti">作者演示站</a></sub><br>
+<sub>感谢作者 nervousmachine 的分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/cat-dodge-b-astra"><img src="screenshots/484.jpg" width="100%" alt="猫猫躲外卖 · Cat Dodge B"></a><br>
+<b><a href="https://fable52.games/play/cat-dodge-b-astra">猫猫躲外卖 · Cat Dodge B</a></b><br>
+<sub>类别：休闲 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>像素风三车道躲外卖摩托的休闲游戏：左右切换车道、跳过冲来的外卖车，收集小鱼干解锁更多猫咪，三条命、经典模式与一键点击的简单模式并存（简单模式速度更慢、受伤无敌更长，会提示「现在点一下」）。由 GPT-6.3 Astra 根据三条提示词生成、未做人工修改，b3.html 单文件可直接游玩，Canvas 2D 实现，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/cat-dodge-b-astra">在线试玩</a> · <a href="https://bitailab.github.io/cat-dodge-games/b3.html">作者演示站</a> · <a href="https://github.com/bitailab/cat-dodge-games">源码</a></sub><br>
+<sub>感谢作者 @bitailab 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/the-37th-view"><img src="screenshots/486.jpg" width="100%" alt="The 37th View"></a><br>
+<b><a href="https://fable52.games/play/the-37th-view">The 37th View</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>浮世绘风的一键蓄力跳跃艺术小品：按住俯冲、松手跃起，操纵一条锦鲤穿过葛饰北斋风格的巨浪，在浪尖附近再按一次可收身切入浪面。包含《神奈川冲浪里》普鲁士蓝黎明、《红富士风暴》绯红黄昏两张可玩版画，以及追逐最长连续笔触的无尽潮模式；每次腾空定格后可 360 度旋转观赏实时 3D 雕塑，把选定角度压印到和纸上、收入两册版画集，并导出 1600×1000 的 PNG。由 11 个 GPT-6.3 Astra 智能体组成的 Hokusai Studio 完成研究、概念、Blender 建模与 Three.js/WebGL2 工程，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/the-37th-view">在线试玩</a> · <a href="https://zkrausman.github.io/the-37th-view/">作者演示站</a> · <a href="https://github.com/zkrausman/the-37th-view">源码</a></sub><br>
+<sub>感谢作者 @zkrausman 的开源分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -3061,7 +3342,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="simulation"></a>
-## 模拟（23）
+## 模拟（24）
 
 <table>
 <tr>
@@ -3261,7 +3542,14 @@
 <sub><a href="https://fable52.games/play/bitbench">在线试玩</a> · <a href="https://eltwor.github.io/BitBench/en/">作者演示站</a> · <a href="https://github.com/eltwor/bitbench">源码</a></sub><br>
 <sub>感谢作者 @eltwor 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/event-horizon-12-lights"><img src="screenshots/481.jpg" width="100%" alt="EVENT HORIZON — 12 Lights of Astra"></a><br>
+<b><a href="https://fable52.games/play/event-horizon-12-lights">EVENT HORIZON — 12 Lights of Astra</a></b><br>
+<sub>类别：模拟 · 技术：原生 WebGL · 语言：JavaScript</sub><br>
+<sub>光帆飞船环绕光线追踪史瓦西黑洞的飞行模拟：驾驶小艇逼近黑洞，在距每盏轨道灯 0.9 倍史瓦西半径内穿过，共 12 盏灯；飞行在 r 不大于 1.02 倍史瓦西半径时终结，低于 2.6 倍半径出现琥珀色警告、低于光子球 1.5 倍半径变红，要与两只时钟赛跑。按住 G 可辅助瞄准前方最近的灯，推力仍需手动控制；无构建、无服务器、无依赖、无资源下载，游戏中不发起任何外部请求。原生 WebGL2 光线追踪，仅支持桌面键鼠，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/event-horizon-12-lights">在线试玩</a> · <a href="https://mevlanayalcin.github.io/astra-horizon/">作者演示站</a> · <a href="https://github.com/mevlanayalcin/astra-horizon">源码</a></sub><br>
+<sub>感谢作者 @mevlanayalcin 的开源分享</sub>
+</td>
 </tr>
 </table>
 
@@ -3377,7 +3665,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="exploration"></a>
-## 探索（20）
+## 探索（21）
 
 <table>
 <tr>
@@ -3553,7 +3841,14 @@
 <sub><a href="https://fable52.games/play/a-world-within">在线试玩</a> · <a href="https://alanjlj2202.github.io/a_world_within/">作者演示站</a> · <a href="https://github.com/AlanJLJ2202/a_world_within">源码</a></sub><br>
 <sub>感谢作者 @AlanJLJ2202 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/after-the-answer-v2b"><img src="screenshots/482.jpg" width="100%" alt="After the Answer (v2b)"></a><br>
+<b><a href="https://fable52.games/play/after-the-answer-v2b">After the Answer (v2b)</a></b><br>
+<sub>类别：探索 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>科幻叙事探索游戏《答案之后（v2b）》，主题是「迟到四分钟」：八章、十一段流程，每段都对时间有着自己的理解；包含 30 多个场景的对话、物品调查与选择，也穿插跑酷、拨号、信件等十一种玩法不同的迷你流程。v2b 脱胎于 v2a（六个可玩回忆的点击冒险），v2c 则是发生在悉尼与里约的独立谜题故事，三个版本标题屏可切换、存档各自独立，支持中文（?lang=zh）及阿拉伯语、印地语、日语草稿。Canvas 2D 实现，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/after-the-answer-v2b">在线试玩</a> · <a href="https://viiika.github.io/after-the-answer/v2/">作者演示站</a> · <a href="https://github.com/viiika/after-the-answer">源码</a></sub><br>
+<sub>感谢作者 @viiika 的开源分享</sub>
+</td>
 </tr>
 </table>
 
@@ -3819,7 +4114,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="io-snake"></a>
-## io 贪吃蛇（3）
+## io 贪吃蛇（4）
 
 <table>
 <tr>
@@ -3847,6 +4142,18 @@
 <sub><a href="https://fable52.games/play/tailbite">在线试玩</a> · <a href="https://jonghyun-an.github.io/ai-game-duel-play/tailbite/">作者演示站</a> · <a href="https://github.com/jonghyun-an/ai-game-duel-play">源码</a></sub><br>
 <sub>感谢作者 @jonghyun-an 的开源分享</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/desert-raider"><img src="screenshots/461.jpg" width="100%" alt="Desert Raider"></a><br>
+<b><a href="https://fable52.games/play/desert-raider">Desert Raider</a></b><br>
+<sub>类别：io 贪吃蛇 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>骑巨型沙虫在沙漠竞技场里互相咬断身体的 io 类对战：三名骑手从 7 节身体开始，咬下对手侧腹一节，或吞食跳鼠、风鳐、甲虫等沙漠动物即可变长，先长到 14 节成为沙王；只剩 3 节时再被咬一口就出局。可潜水躲避攻击（憋气仅 10 秒，水下无法咬水面对手），每分钟收缩一圈的暴风雪环会把你弹回。支持转向、跳跃、潜水和切换第一人称视角，四名沙虫仅外观不同；WebGL2、繁体中文，源码在 GitHub（仅供个人非商用学习）。</sub><br>
+<sub><a href="https://fable52.games/play/desert-raider">在线试玩</a> · <a href="https://ascentek.info/game/desert-raider/">作者演示站</a> · <a href="https://github.com/ascentek-info/desert-raider">源码</a></sub><br>
+<sub>感谢作者 @ascentek-info 的开源分享</sub>
+</td>
+<td></td>
+<td></td>
 </tr>
 </table>
 

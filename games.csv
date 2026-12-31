@@ -447,3 +447,39 @@ id,name,repo,play_url,author_demo,render,build,delivery,language,stars,category,
 448,Lantern Wake,syunkuro123/lantern-wake,https://fable52.games/play/lantern-wake,https://syunkuro123.github.io/lantern-wake/,three.js,,源码仓库,JavaScript,0,休闲,2026-12-28
 449,Nine Waves: Save the Sandcastle,,https://fable52.games/play/nine-waves-save-the-sandcastle-1jxe10,https://nervousmachine.itch.io/nine-waves,three.js,,作者站点,JavaScript,0,策略,2026-12-29
 450,Turtle Spa: Barnacle Removal,,https://fable52.games/play/turtle-spa-barnacle-removal-sx2p5t,https://nervousmachine.itch.io/turtle-spa,three.js r170,,作者站点,JavaScript,0,休闲,2026-12-29
+451,Husky Shedding: Make a Friend,,https://fable52.games/play/husky-shedding-make-a-friend-naxwpc,https://nervousmachine.itch.io/husky-shedding,原生 WebGL,,作者站点,JavaScript,0,休闲,2026-12-31
+452,Don't Crack It,,https://fable52.games/play/dont-crack-it-xs0hcf,https://nervousmachine.itch.io/dont-crack-it,three.js,,作者站点,JavaScript,0,休闲,2026-12-31
+453,Tiny AI God: Rocket Run,,https://fable52.games/play/tiny-ai-god-rocket-run-fyybgu,https://tiny-ai-god.rockygazelle512.chatgpt.site/raket/,Canvas 2D,,作者站点,JavaScript,0,休闲,2026-12-31
+454,Kamote Express,gerardreyes/kamote-express,https://fable52.games/play/kamote-express,https://gerardreyes.github.io/kamote-express/,three.js r160,,源码仓库,JavaScript,0,竞速,2026-12-31
+455,Sheep Spa: Sheep Shearing,,https://fable52.games/play/sheep-spa-sheep-shearing-cjx0k4,https://nervousmachine.itch.io/sheep-spa,three.js,,作者站点,JavaScript,0,休闲,2026-12-31
+456,Devil's Corner: Marilaque,gerardreyes/devils-corner-marilaque,https://fable52.games/play/devils-corner-marilaque,https://gerardreyes.github.io/devils-corner-marilaque/,three.js r170,,源码仓库,JavaScript,0,竞速,2026-12-31
+457,"Get Well, Bear",,https://fable52.games/play/get-well-bear-iod8ok,https://nervousmachine.itch.io/get-well-bear,Canvas 2D,,作者站点,JavaScript,0,休闲,2026-12-31
+458,Ten-Second Cat,,https://fable52.games/play/ten-second-cat-pfs9o4,https://nervousmachine.itch.io/ten-second-cat,three.js,,作者站点,JavaScript,0,休闲,2026-12-31
+459,節氣 · Jieqi,ammosu/opus56-paddy-season,https://fable52.games/play/jieqi-paddy-season,https://ammosu.github.io/opus56-paddy-season/,three.js,,源码仓库,JavaScript,0,策略,2026-12-31
+460,Perihelion — The Vesper Breach,aihubmix/made-in-cloud,https://fable52.games/play/perihelion,https://aihubmix.github.io/made-in-cloud/games/perihelion/,three.js r180,,源码仓库,JavaScript,0,射击,2026-12-31
+461,Desert Raider,ascentek-info/desert-raider,https://fable52.games/play/desert-raider,https://ascentek.info/game/desert-raider/,three.js,,源码仓库,JavaScript,0,io 贪吃蛇,2026-12-31
+462,Foam Face,,https://fable52.games/play/foam-face-alsfux,https://nervousmachine.itch.io/foam-face,原生 WebGL,,作者站点,JavaScript,0,休闲,2026-12-31
+463,Gary vs. Gravity,aihubmix/made-in-cloud,https://fable52.games/play/gary-vs-gravity,https://aihubmix.github.io/made-in-cloud/games/gary-vs-gravity/,three.js,,源码仓库,JavaScript,0,动作,2026-12-31
+464,Opus 5.6 Football,az9713/opus-5.6-football-game,https://fable52.games/play/opus-5-6-football,https://az9713.github.io/opus-5.6-football-game/,three.js,,源码仓库,JavaScript,0,体育,2026-12-31
+465,Wind-Up Penguins,,https://fable52.games/play/wind-up-penguins-bgd6qw,https://nervousmachine.itch.io/wind-up-penguins,three.js,,作者站点,JavaScript,0,解谜,2026-12-31
+466,VYBER 5 — City in Flames! (Claude Opus 5.6),baleboy/robobench,https://fable52.games/play/vyber-5-opus56-high,https://baleboy.github.io/robobench/opus56-high/game/,three.js r188,,源码仓库,JavaScript,0,RPG,2026-12-31
+467,Touchline 27,promptbubble/touchline-27,https://fable52.games/play/touchline-27,https://promptbubble.github.io/touchline-27/final/,原生 WebGL,,源码仓库,JavaScript,1,体育,2026-12-31
+468,Stuck Up,,https://fable52.games/play/stuck-up-zhc04v,https://nervousmachine.itch.io/stuck-up,Canvas 2D,,作者站点,JavaScript,0,解谜,2026-12-31
+469,Moonwade,aihubmix/made-in-cloud,https://fable52.games/play/moonwade,https://aihubmix.github.io/made-in-cloud/games/moonwade/,three.js,,源码仓库,JavaScript,0,动作,2026-12-31
+470,FrostRun: Midnight Chase,edvardho/frostrun-midnight-chase,https://fable52.games/play/frostrun-midnight-chase,https://frostrun-midnight-chase.richardharris394284.chatgpt.site/,three.js,,源码仓库,JavaScript,0,跑酷,2026-12-31
+471,VYBER 5 — The Crimson Colossus (Gemini Neon 4),baleboy/robobench,https://fable52.games/play/vyber-5-neon-high,https://baleboy.github.io/robobench/gemini-4-neon-high/game/,three.js,,源码仓库,JavaScript,0,RPG,2026-12-31
+472,"VYBER 5 — Burn, Tokyo Bay! (Gemini Carbon 4)",baleboy/robobench,https://fable52.games/play/vyber-5-carbon-high,https://baleboy.github.io/robobench/carbon-high/game/,three.js,,源码仓库,JavaScript,0,RPG,2026-12-31
+473,借过喵 · Cat Dodge A,bitailab/cat-dodge-games,https://fable52.games/play/cat-dodge-a-opus56,https://bitailab.github.io/cat-dodge-games/a3.html,Canvas 2D,,源码仓库,JavaScript,0,休闲,2026-12-31
+474,Beat Me,yashpatel-py/beat-me,https://fable52.games/play/beat-me,https://yashpatel-py.github.io/beat-me/,Canvas 2D,,源码仓库,JavaScript,0,平台,2026-12-31
+475,VYBER 5 — Episode 7 (Claude Fable 5.2),baleboy/robobench,https://fable52.games/play/vyber-5-fable52-high,https://baleboy.github.io/robobench/fable52-high/game/,three.js,,源码仓库,JavaScript,0,RPG,2026-12-31
+476,Tic-Tac-Rogue,jc2048/ttr-publish,https://fable52.games/play/tic-tac-rogue,https://jc2048.github.io/ttr-publish/,原生 JS,,源码仓库,JavaScript,0,策略,2026-12-31
+477,言葉の魔法使いフィン（Beyond）,shioa2006-game/finn_the_word_mage,https://fable52.games/play/finn-the-word-mage-beyond,https://shioa2006-game.github.io/FINN_THE_WORD_MAGE/,Canvas 2D,,源码仓库,JavaScript,0,RPG,2026-12-31
+478,霧のバス (Opus 5.6),satsuki-c6s/ai-made-games,https://fable52.games/play/kiri-no-bus,https://satsuki-c6s.github.io/ai-made-games/bus/opus/,Canvas 2D,,源码仓库,JavaScript,0,解谜,2026-12-31
+479,Downspout,igorsurz/downspout,https://fable52.games/play/downspout,https://downspout.pages.dev/,原生 WebGL,,源码仓库,JavaScript,0,休闲,2026-12-31
+480,Moon Cleaning Mission,ahmad40896-eng/moon-cleaning-project-,https://fable52.games/play/moon-cleaning-mission,https://ahmad40896-eng.github.io/Moon-cleaning-project-/moon_cleaning_mission_english%20%281%29.html,Canvas 2D,,源码仓库,JavaScript,1,休闲,2026-12-31
+481,EVENT HORIZON — 12 Lights of Astra,mevlanayalcin/astra-horizon,https://fable52.games/play/event-horizon-12-lights,https://mevlanayalcin.github.io/astra-horizon/,原生 WebGL,,源码仓库,JavaScript,0,模拟,2026-12-31
+482,After the Answer (v2b),viiika/after-the-answer,https://fable52.games/play/after-the-answer-v2b,https://viiika.github.io/after-the-answer/v2/,Canvas 2D,,源码仓库,JavaScript,0,探索,2026-12-31
+483,Ten-Second Yeti,,https://fable52.games/play/ten-second-yeti-qim5cd,https://nervousmachine.itch.io/ten-second-yeti,three.js,,作者站点,JavaScript,0,休闲,2026-12-31
+484,猫猫躲外卖 · Cat Dodge B,bitailab/cat-dodge-games,https://fable52.games/play/cat-dodge-b-astra,https://bitailab.github.io/cat-dodge-games/b3.html,Canvas 2D,,源码仓库,JavaScript,0,休闲,2026-12-31
+485,Sol Zero,mxffld/solzero,https://fable52.games/play/sol-zero,https://mxffld.github.io/solzero/,three.js,,源码仓库,JavaScript,0,RTS,2026-12-31
+486,The 37th View,zkrausman/the-37th-view,https://fable52.games/play/the-37th-view,https://zkrausman.github.io/the-37th-view/,three.js,,源码仓库,JavaScript,0,休闲,2026-12-31
