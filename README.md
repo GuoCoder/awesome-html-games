@@ -4,10 +4,10 @@
 
 ### 多款 AI 编程模型生成、可直接在浏览器打开的网页小游戏合集
 
-[![收录 484](https://img.shields.io/badge/收录-484-6b4eff)](#toc)
+[![收录 491](https://img.shields.io/badge/收录-491-6b4eff)](#toc)
 [![离线归档 36](https://img.shields.io/badge/离线归档-36-2ea44f)]()
 [![附源码 402](https://img.shields.io/badge/附源码-402-ff7a59)]()
-[![快照 2026-12-31](https://img.shields.io/badge/快照-2026--12--31-8b949e)]()
+[![快照 2027-01-01](https://img.shields.io/badge/快照-2027--01--01-8b949e)]()
 
 </div>
 
@@ -15,12 +15,12 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：484 款（本地离线归档 36 款，其余为在线演示或源码链接） · 数据快照：2026-12-31
+**收录**：491 款（本地离线归档 36 款，其余为在线演示或源码链接） · 数据快照：2027-01-01
 
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（36）](#fps) · [动作（33）](#action) · [射击（11）](#shooter) · [竞速（35）](#racing) · [驾驶（7）](#driving) · [体育（17）](#sports) · [平台（13）](#platform) · [跑酷（14）](#runner) · [RPG（17）](#rpg) · [策略（27）](#strategy) · [RTS（3）](#rts) · [回合制（4）](#turn-based) · [解谜（65）](#puzzle) · [休闲（86）](#casual) · [模拟（24）](#simulation) · [开放世界（12）](#open-world) · [探索（21）](#exploration) · [冒险（2）](#adventure) · [恐怖（5）](#horror) · [仙侠（1）](#xianxia) · [MOBA（4）](#moba) · [竞技（6）](#arena) · [建造（5）](#building) · [io 贪吃蛇（4）](#io-snake) · [未分类（33）](#misc)
+[FPS（36）](#fps) · [动作（33）](#action) · [射击（11）](#shooter) · [竞速（35）](#racing) · [驾驶（7）](#driving) · [体育（17）](#sports) · [平台（13）](#platform) · [跑酷（14）](#runner) · [RPG（17）](#rpg) · [策略（27）](#strategy) · [RTS（3）](#rts) · [回合制（4）](#turn-based) · [解谜（71）](#puzzle) · [休闲（87）](#casual) · [模拟（24）](#simulation) · [开放世界（12）](#open-world) · [探索（21）](#exploration) · [冒险（2）](#adventure) · [恐怖（5）](#horror) · [仙侠（1）](#xianxia) · [MOBA（4）](#moba) · [竞技（6）](#arena) · [建造（5）](#building) · [io 贪吃蛇（4）](#io-snake) · [未分类（33）](#misc)
 
 <a id="fps"></a>
 ## FPS（36）
@@ -2014,7 +2014,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="puzzle"></a>
-## 解谜（65）
+## 解谜（71）
 
 <table>
 <tr>
@@ -2580,6 +2580,58 @@
 <sub><a href="https://fable52.games/play/kiri-no-bus">在线试玩</a> · <a href="https://satsuki-c6s.github.io/ai-made-games/bus/opus/">作者演示站</a> · <a href="https://github.com/satsuki-c6s/ai-made-games">源码</a></sub><br>
 <sub>感谢作者 @satsuki-c6s 的开源分享</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/untie-2027-my5loq"><img src="screenshots/487.jpg" width="100%" alt="Untie 2027"></a><br>
+<b><a href="https://fable52.games/play/untie-2027-my5loq">Untie 2027</a></b><br>
+<sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript</sub><br>
+<sub>跨年主题的箭头抽线解谜：20 根彩色箭头线互相阻挡，沿箭头尖端方向找出到边缘畅通的出口，把挡路的线一根根抽出，逐步点亮 2027 四个数字。可挑战 27 秒内完成（27 秒只是挑战目标、不是倒计时），通关后还能把一句新年祝福藏进谜题发给朋友，祝福为可选环节；被挡住的线会弹回且不扣生命，灯泡可提示一步。点击或轻触抽线，也支持方向键选择、Enter 抽出，手机竖屏带触屏按键。原生 JavaScript（SVG 绘制）实现、音画代码生成，Volimbo 用 Claude Opus 5.6 制作，托管在作者站点 volimbo.com，未公开源码。</sub><br>
+<sub><a href="https://fable52.games/play/untie-2027-my5loq">在线试玩</a> · <a href="https://volimbo.yowyo.dev/2027?s=aiarcade&view=game">作者演示站</a></sub><br>
+<sub>感谢作者 Volimbo 的分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/trunk-full-of-friends-elephant-game-zcxwet"><img src="screenshots/488.jpg" width="100%" alt="Trunk Full of Friends: Elephant Game"></a><br>
+<b><a href="https://fable52.games/play/trunk-full-of-friends-elephant-game-zcxwet">Trunk Full of Friends: Elephant Game</a></b><br>
+<sub>类别：解谜 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>单指瞄准弹射解谜：按住场景里的物品让小象用长鼻吸满，按住时移动鼠标或手指调整方向，松手把物品弹射出去，送到对应的动物朋友手里；吸得太久小象会打喷嚏，本次尝试作废但可立刻重来。十二个关卡分布在草地、海滩与夜晚三个世界，最后还有一场终章，一发命中即可获得金牌，通关后能从关卡列表重玩刷金牌。鼠标或单指按住吸起、移动瞄准、松手发射，M 键或喇叭按钮开关声音，手机竖屏可触屏游玩。2D 画面与音效均由代码生成，作者 nervousmachine 用 Claude Opus 5.6 在 Claude Code 中完成，托管在 itch.io（站点禁止嵌入，需新标签页打开），无广告、内购或追踪。</sub><br>
+<sub><a href="https://fable52.games/play/trunk-full-of-friends-elephant-game-zcxwet">在线试玩</a> · <a href="https://nervousmachine.itch.io/trunk-full-of-friends">作者演示站</a></sub><br>
+<sub>感谢作者 nervousmachine 的分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/paper-blocks-xrneen"><img src="screenshots/489.jpg" width="100%" alt="Paper Blocks"></a><br>
+<b><a href="https://fable52.games/play/paper-blocks-xrneen">Paper Blocks</a></b><br>
+<sub>类别：解谜 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>折纸主题的消行方块解谜：从候选纸块中选一块拖进棋盘空格，也可以先点纸块再点目标位置；填满任意一整行或一整列就会消除，并放飞被困在该线或该列上的小风筝。放置前要先确认剩余空格能容纳下一块，首关用三格横向纸块即可上手，作者站点标注共 200 关。支持 1、2、3 键选择纸块，方向键移动、Enter 放置，手机触屏可玩、横竖屏皆可。Canvas 2D 绘制、音画由代码生成，Volimbo 用 Claude Opus 5.6 制作，托管在作者站点 volimbo.com，未公开源码。</sub><br>
+<sub><a href="https://fable52.games/play/paper-blocks-xrneen">在线试玩</a> · <a href="https://volimbo.yowyo.dev/paper-blocks/?s=aiarcade&view=game">作者演示站</a></sub><br>
+<sub>感谢作者 Volimbo 的分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/arrow-knot-l4ffnj"><img src="screenshots/490.jpg" width="100%" alt="Arrow Knot"></a><br>
+<b><a href="https://fable52.games/play/arrow-knot-l4ffnj">Arrow Knot</a></b><br>
+<sub>类别：解谜 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>针线布主题的箭头抽线解谜：把针线布当成棋盘，沿箭头尖端所指方向抽出前方到边缘没有阻挡的彩色编织线，判断关键是箭头朝向而不是线条弯曲的形状；每抽出一根就为其他线腾出空间，逐步揭开布面下藏着的刺绣图案。作者介绍共 300 关，第一关从三根彩线开始，卡住时可用灯泡提示，界面另有剪刀和重开按钮。点击或轻触抽线，也支持方向键选择、Enter 抽出、H 键提示，手机横竖屏均可触屏游玩。Canvas 2D 绘制、音画代码生成，Volimbo 用 Claude Opus 5.6 制作，托管在作者站点 volimbo.com，未公开源码。</sub><br>
+<sub><a href="https://fable52.games/play/arrow-knot-l4ffnj">在线试玩</a> · <a href="https://volimbo.yowyo.dev/arrow-knot/?s=aiarcade&view=game">作者演示站</a></sub><br>
+<sub>感谢作者 Volimbo 的分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/snow-slab-roof-snow-removal-vmh1ok"><img src="screenshots/491.jpg" width="100%" alt="Snow Slab: Roof Snow Removal"></a><br>
+<b><a href="https://fable52.games/play/snow-slab-roof-snow-removal-vmh1ok">Snow Slab: Roof Snow Removal</a></b><br>
+<sub>类别：解谜 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>雪夜屋顶物理切割谜题：在积雪屋顶上画一条切口，线以下的雪会作为一整块重物垂直落下，砸向下方目标；画完后可以先按住让雪块悬在半空、微调对准再松手，雪块只会垂直下落，切口位置和形状决定成败。一个雪夜共十一个场景并含最终章——埋掉按喇叭的汽车、别吵醒睡着的猫、打断雪轨、拼出会走路的雪人、公平对待两只嫉妒的狗、用跷跷板把奶奶送上去、帮助两位音乐家、给发抖的小狗盖雪、装运经过的企鹅列车、把雪球滚下坡等。每关最多三颗星：达成下方愿望、切口不超出剪刀标示范围、不砸到任何人，地图界面可随时重玩补星。鼠标或单指拖动画线，按住悬挂、松手释放，M 键或喇叭按钮静音。2D 画面与音效均由代码生成，作者 nervousmachine 用 Claude Opus 5.6 在 Claude Code 中完成，托管在 itch.io（站点禁止嵌入，需新标签页打开），无广告、内购或追踪。</sub><br>
+<sub><a href="https://fable52.games/play/snow-slab-roof-snow-removal-vmh1ok">在线试玩</a> · <a href="https://nervousmachine.itch.io/snow-slab">作者演示站</a></sub><br>
+<sub>感谢作者 nervousmachine 的分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/almost-untied-wrkwkg"><img src="screenshots/492.jpg" width="100%" alt="Almost Untied"></a><br>
+<b><a href="https://fable52.games/play/almost-untied-wrkwkg">Almost Untied</a></b><br>
+<sub>类别：解谜 · 技术：原生 JS · 语言：JavaScript</sub><br>
+<sub>一款故意做成无限循环的箭头抽线小谜题：抽出一根路径畅通的箭头线后棋盘会重新排列，但数一数，剩下的线条永远是 12 根——这不是故障，而是设计好的恶作剧式循环。沿箭头尖端方向找到畅通出口，抽出后重新观察棋盘寻找下一根即可；它没有关卡、没有胜利终点，随时停下都可以，适合随手解闷。点击或轻触抽线，也支持方向键选择、Enter 抽出，手机竖屏带触屏按键。原生 JavaScript（SVG 绘制）实现、音画代码生成，Volimbo 用 Claude Opus 5.6 制作，托管在作者站点 volimbo.com，未公开源码。</sub><br>
+<sub><a href="https://fable52.games/play/almost-untied-wrkwkg">在线试玩</a> · <a href="https://volimbo.yowyo.dev/almost?s=aiarcade&view=game">作者演示站</a></sub><br>
+<sub>感谢作者 Volimbo 的分享</sub>
+</td>
 <td></td>
 </tr>
 </table>
@@ -2587,7 +2639,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="casual"></a>
-## 休闲（86）
+## 休闲（87）
 
 <table>
 <tr>
@@ -3335,7 +3387,14 @@
 <sub><a href="https://fable52.games/play/the-37th-view">在线试玩</a> · <a href="https://zkrausman.github.io/the-37th-view/">作者演示站</a> · <a href="https://github.com/zkrausman/the-37th-view">源码</a></sub><br>
 <sub>感谢作者 @zkrausman 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/price-tag-peeler-rnuevo"><img src="screenshots/493.jpg" width="100%" alt="Price Tag Peeler"></a><br>
+<b><a href="https://fable52.games/play/price-tag-peeler-rnuevo">Price Tag Peeler</a></b><br>
+<sub>类别：休闲 · 技术：原生 WebGL · 语言：JavaScript</sub><br>
+<sub>模拟撕价签的轻量解压玩具：从杯子、苹果等日常物品上把 12 张价签一张张完整揭下，第一张在杯子上。捏住标签一角沿表面缓慢拉动，拉得太快纸会撕破；当折痕发白或听到纸张摩擦声，说明张力变大，要减速或停一下再继续，尽量完整揭下。画面里的标签和价格都是模拟道具，并非真实购买入口。鼠标或触屏拖动即可，键盘可按住空格拉动一段、松开暂停，不要一直按住，手机竖屏游玩。原生 WebGL 手写着色器渲染、贴图由 2D 画布生成，音画代码生成，Volimbo 用 Claude Opus 5.6 制作，托管在作者站点 volimbo.com，未公开源码。</sub><br>
+<sub><a href="https://fable52.games/play/price-tag-peeler-rnuevo">在线试玩</a> · <a href="https://volimbo.yowyo.dev/peel?s=aiarcade&view=game">作者演示站</a></sub><br>
+<sub>感谢作者 Volimbo 的分享</sub>
+</td>
 </tr>
 </table>
 
