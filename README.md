@@ -4,10 +4,10 @@
 
 ### 多款 AI 编程模型生成、可直接在浏览器打开的网页小游戏合集
 
-[![收录 491](https://img.shields.io/badge/收录-491-6b4eff)](#toc)
+[![收录 518](https://img.shields.io/badge/收录-518-6b4eff)](#toc)
 [![离线归档 36](https://img.shields.io/badge/离线归档-36-2ea44f)]()
-[![附源码 402](https://img.shields.io/badge/附源码-402-ff7a59)]()
-[![快照 2027-01-01](https://img.shields.io/badge/快照-2027--01--01-8b949e)]()
+[![附源码 429](https://img.shields.io/badge/附源码-429-ff7a59)]()
+[![快照 2027-01-02](https://img.shields.io/badge/快照-2027--01--02-8b949e)]()
 
 </div>
 
@@ -15,15 +15,15 @@
 
 **仓库地址**：[GuoCoder/awesome-html-games](https://github.com/GuoCoder/awesome-html-games)
 
-**收录**：491 款（本地离线归档 36 款，其余为在线演示或源码链接） · 数据快照：2027-01-01
+**收录**：518 款（本地离线归档 36 款，其余为在线演示或源码链接） · 数据快照：2027-01-02
 
 <a id="toc"></a>
 ## 📑 目录
 
-[FPS（36）](#fps) · [动作（33）](#action) · [射击（11）](#shooter) · [竞速（35）](#racing) · [驾驶（7）](#driving) · [体育（17）](#sports) · [平台（13）](#platform) · [跑酷（14）](#runner) · [RPG（17）](#rpg) · [策略（27）](#strategy) · [RTS（3）](#rts) · [回合制（4）](#turn-based) · [解谜（71）](#puzzle) · [休闲（87）](#casual) · [模拟（24）](#simulation) · [开放世界（12）](#open-world) · [探索（21）](#exploration) · [冒险（2）](#adventure) · [恐怖（5）](#horror) · [仙侠（1）](#xianxia) · [MOBA（4）](#moba) · [竞技（6）](#arena) · [建造（5）](#building) · [io 贪吃蛇（4）](#io-snake) · [未分类（33）](#misc)
+[FPS（37）](#fps) · [动作（34）](#action) · [射击（11）](#shooter) · [竞速（40）](#racing) · [驾驶（7）](#driving) · [体育（17）](#sports) · [平台（15）](#platform) · [跑酷（14）](#runner) · [RPG（18）](#rpg) · [策略（29）](#strategy) · [RTS（3）](#rts) · [回合制（4）](#turn-based) · [解谜（75）](#puzzle) · [休闲（90）](#casual) · [模拟（26）](#simulation) · [开放世界（13）](#open-world) · [探索（24）](#exploration) · [冒险（3）](#adventure) · [恐怖（5）](#horror) · [仙侠（1）](#xianxia) · [MOBA（4）](#moba) · [竞技（6）](#arena) · [建造（6）](#building) · [io 贪吃蛇（4）](#io-snake) · [未分类（33）](#misc)
 
 <a id="fps"></a>
-## FPS（36）
+## FPS（37）
 
 <table>
 <tr>
@@ -335,12 +335,24 @@
 <sub>感谢作者 @JamesTsetsekas 的开源分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/brickfray"><img src="screenshots/504.jpg" width="100%" alt="Brickfray"></a><br>
+<b><a href="https://fable52.games/play/brickfray">Brickfray</a></b><br>
+<sub>类别：FPS · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>积木题材的原创彩色第一人称射击：从六名积木英雄 Rivet、Vega、Sir Clack、Coral、Moss、Nova 中选一位，在 Docks、Fortress、Plaza、Temple 四张地图打单人波次或最多 12 人在线对战。模式含自由混战、团队死斗（房主设定队伍规模与时间）以及对抗 Snapbot 的单人 Waves（三档难度，每清一波从三个升级中选一个，途中有 Megabot Boss 波），在线空位由只依据视线、视锥、反应时间和脚步枪声方向行动的机器人填补；房间由浏览器点对点托管，对局本身不需要游戏服务器。特色有最高 5 连杀、语音播报、勋章成就、排行榜与个人档案、七种语言（含中文）、三档画质与自动分辨率。WASD 移动，Space、C、Left Shift 跳、蹲、冲刺，左右键开火瞄准，R、F、G 装弹、近战、手雷，1、2 切枪，Tab、Enter 记分板与聊天，按键可改并支持手柄触屏。three.js 自定义塑料材质、客户端与主机共享的确定性固定步长模拟、PeerJS WebRTC 数据通道，后端为 Cloudflare Workers 上的 React 19 加 TanStack Start 与 D1/Drizzle；作者 Qing（layerwise-app）用 Claude Fable 5.2 在 Layerwise 上制作，AGPL-3.0，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/brickfray">在线试玩</a> · <a href="https://brickfray.layerwise.site">作者演示站</a> · <a href="https://github.com/layerwise-app/brickfray">源码</a></sub><br>
+<sub>感谢作者 @layerwise-app 的开源分享</sub>
+</td>
+<td></td>
+<td></td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="action"></a>
-## 动作（33）
+## 动作（34）
 
 <table>
 <tr>
@@ -629,6 +641,18 @@
 <sub>感谢作者 @aihubmix 的开源分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/hit-me"><img src="screenshots/494.jpg" width="100%" alt="Hit Me"></a><br>
+<b><a href="https://fable52.games/play/hit-me">Hit Me</a></b><br>
+<sub>类别：动作 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>盐水蜂炮主题的 3D 动作游戏：开放城镇里立着八座火箭塔，每座睡着一只病魔，抢在七名对手之前跑到塔下，尽量多挨火箭、唤醒并击败病魔、夺取它的能力；挨炸化作的光还能用来重建小镇，建造路灯、樱花、商店、喷泉、摩天轮、灯笼船与自己的雕像。每座塔是一关共八关，每赢一关角色更高大、更强、穿戴更华丽，第八关后全镇投票选出挨炸最多的跑者当镇长；火箭会画圈预警、平飞、追踪并沿街追逐。WASD 或方向键奔跑，点击加鼠标环顾，Shift 冲刺、Space 跳跃（落地再按可弹跳），F 闪光减速冲刺、Q 释放能力、1 到 8 或 Tab 切换能力，E 骑车、C 查看自己、V 面罩视角，也支持手柄与触屏。形状、贴图、声音和音乐全部由代码生成、没有素材文件，单链接即开即玩、每过一塔自动存档，three.js 0.187 加 TypeScript、Vite 实现，MIT 许可，作者 wisepilot071 用 Claude Code（Claude Opus 5.6）制作，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/hit-me">在线试玩</a> · <a href="https://hit-me-beehive.vercel.app">作者演示站</a> · <a href="https://github.com/wisepilot071/hit-me-beehive">源码</a></sub><br>
+<sub>感谢作者 @wisepilot071 的开源分享</sub>
+</td>
+<td></td>
+<td></td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
@@ -739,7 +763,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="racing"></a>
-## 竞速（35）
+## 竞速（40）
 
 <table>
 <tr>
@@ -1045,6 +1069,51 @@
 <sub><a href="https://fable52.games/play/devils-corner-marilaque">在线试玩</a> · <a href="https://gerardreyes.github.io/devils-corner-marilaque/">作者演示站</a> · <a href="https://github.com/gerardreyes/devils-corner-marilaque">源码</a></sub><br>
 <sub>感谢作者 @gerardreyes 的开源分享</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/sprint-car-game"><img src="screenshots/498.jpg" width="100%" alt="Red Hollow Speedway · Sprint Car Game"></a><br>
+<b><a href="https://fable52.games/play/sprint-car-game">Red Hollow Speedway · Sprint Car Game</a></b><br>
+<sub>类别：竞速 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>泥地带翼冲刺赛车游戏，为 Ultimate AI Game Hackathon 制作：驾驶 410 带翼 sprint car 在夜间椭圆赛道 Red Hollow Speedway 侧滑过弯，内侧泥地抓地、中间更滑、靠墙最松，收油让车尾甩出再用油门控制方向。Drive 模式可独自刷最佳圈，Heat race 让你从队尾出发与另外三辆车跑五圈；车库可旋转缩放并切换 63J、84Q、29H、5B 四套涂装，赛道提供看台、低弯道与头盔三种视角，设置含低高画质、音量与 0 到 100% 转向辅助。WASD 或方向键转向、油门与刹车，C 换视角、R 复位（没有挡位和倒挡，头顶墙时按 R）、Esc 暂停，T 撕掉脏护目镜、E 进拖车、P 放置推车，F2 调校面板、F8 跑 60 秒测试圈并出报告，手机平板有触屏按钮。TypeScript、three.js、Rapier 物理与 Vite 实现，运行时不调用任何外部服务，车辆、号码、赞助商与赛道均为虚构；五个 Claude Opus 5.6 智能体（领队、开发、美术、评审、验证）协作完成，作者 Samson1371，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/sprint-car-game">在线试玩</a> · <a href="https://samson1371.github.io/Sprint-Car-Game/">作者演示站</a> · <a href="https://github.com/Samson1371/Sprint-Car-Game">源码</a></sub><br>
+<sub>感谢作者 @Samson1371 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/porto-lume"><img src="screenshots/506.jpg" width="100%" alt="Porto Lume"></a><br>
+<b><a href="https://fable52.games/play/porto-lume">Porto Lume</a></b><br>
+<sub>类别：竞速 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>frontiers-models 赛车模型对照基准中的 GPT-6.3 Astra MAX 版本：在黄昏黄金时刻的 3.00 公里地中海海岸赛道上与六位车手竞速，提供 Drive 与 Settings 入口，可选择 3 或 6 圈、简单普通困难三档难度、黄昏或夜晚、高或低画质。驾驶 Orsa GT 快背与更高顶的 Vela RS 两款车，六名车手共用 120 Hz 前轮转向自行车物理模拟；干净线路上速度会回充氮气，受控侧滑充能更快，转速表在换挡点变色，青色分段条显示剩余氮气，错过检查门或驶出路面允许范围会判该圈无效。WASD 驾驶，Shift 迷你氮气，C 切换座舱视角，Esc 暂停，支持标准手柄映射。仅面向桌面 Chrome/Edge 与 WebGL2 硬件加速，单玩家、编译后无需联网；运行时唯一外部库为 three.js 0.180，源码以可检视快照存于同一 monorepo 的 benchmarks/racing/runs/gpt-6.3-astra-max-v4/source，作者 bielxdh3，仓库 bielxdh3/frontiers-models 同时收录相同提示词下 Opus 5.6、Fable 5.2 与 Gemini 4 Neon 的对照版本。</sub><br>
+<sub><a href="https://fable52.games/play/porto-lume">在线试玩</a> · <a href="https://racing-gpt-6.3-astra-max.biel.dev.br/">作者演示站</a> · <a href="https://github.com/bielxdh3/frontiers-models">源码</a></sub><br>
+<sub>感谢作者 @bielxdh3 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/costa-dorada-gp"><img src="screenshots/507.jpg" width="100%" alt="Costa Dorada GP"></a><br>
+<b><a href="https://fable52.games/play/costa-dorada-gp">Costa Dorada GP</a></b><br>
+<sub>类别：竞速 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>frontiers-models 赛车模型对照基准中的 Gemini 4 Neon（V3.5）版本：驾驶六车阵容驰骋 3.28 公里地中海滨海赛道，可在黄昏黄金时刻或月夜夜景中比赛，支持追尾与座舱视角切换；标题画面提供 Race Setup（圈数、难度、光照、视角）、Garage & Liveries 车库涂装与 Quick Race 快速开始。WASD 或方向键驾驶，Shift 使用氮气，C 切换追尾与座舱视角，Esc 暂停。工程为 Vite 加 TypeScript，使用 three.js 0.174 与 n8ao 环境光遮蔽后处理，桌面浏览器 WebGL2 运行；基准仓库公开精确提示词、项目快照与可验证来源，源码存于 bielxdh3/frontiers-models 的 benchmarks/racing/runs/gemini-4-neon-v3.5/source，同一仓库还提供相同提示词下 Opus 5.6、Fable 5.2 与 GPT-6.3 Astra 的对照版本，作者 bielxdh3。</sub><br>
+<sub><a href="https://fable52.games/play/costa-dorada-gp">在线试玩</a> · <a href="https://racing-gemini-4-neon.biel.dev.br/">作者演示站</a> · <a href="https://github.com/bielxdh3/frontiers-models">源码</a></sub><br>
+<sub>感谢作者 @bielxdh3 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/fourteen-degrees"><img src="screenshots/508.jpg" width="100%" alt="Fourteen Degrees"></a><br>
+<b><a href="https://fable52.games/play/fourteen-degrees">Fourteen Degrees</a></b><br>
+<sub>类别：竞速 · 技术：three.js r170 · 语言：JavaScript</sub><br>
+<sub>原创浏览器 3D 街头赛车：在低悬海面上方 14 度的阳光下，与五名对手在湿滑环岛公路跑三圈；没有下载的模型或贴图，赛车、海岛、路面、天空与声音全部在页面加载时由代码生成。Space 手刹漂移并补充氮气、Shift 释放氮气，C、R、M 切换视角、复位车辆与声音，Esc 暂停并进入渲染实验室，按 1 到等号键逐项开关十二种图形技术：程序噪声、法线贴图、粗糙度遮罩（干路 0.85、潮湿 0.2、积水接近 0）、SSAO、低角度软阴影、精细车体、清漆、按粗糙度模糊的平面反射、体积高度雾与光束、逐物体运动模糊、自发光泛光与 ACES 电影级色调映射；水花读取与路面着色器共用同一张湿度图，看得见积水的地方才会溅水。支持手柄与触屏，菜单有 Low、Medium 画质。Built with Three.js r170 and Claude Opus 5.6，代码按 main、game、track、world、car、pipeline、materials、noise、fx、audio 分模块，作者 u7ana，源码在 GitHub，该渲染方法另打包为可复用技能 photoreal-build。</sub><br>
+<sub><a href="https://fable52.games/play/fourteen-degrees">在线试玩</a> · <a href="https://fourteen-degrees.vercel.app">作者演示站</a> · <a href="https://github.com/u7ana/fourteen-degrees">源码</a></sub><br>
+<sub>感谢作者 @u7ana 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/little-red-car"><img src="screenshots/509.jpg" width="100%" alt="Little Red Car"></a><br>
+<b><a href="https://fable52.games/play/little-red-car">Little Red Car</a></b><br>
+<sub>类别：竞速 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>发条玩具车竞速小品：驾驶一辆小红车在玩具房地板赛道上与三辆对手车比赛，过弯侧滑会给发条上劲、松开即获得加速。完赛后生成一个带成绩的分享链接，打开链接的朋友就能让自己的车与你的记录同场竞速；成绩只存在链接里、没有服务器校验，可手工修改。WASD 或方向键转向，侧滑过弯蓄力、松开冲刺，手机端有触屏按钮。整个游戏最初只有一句口述，作者让 Windfall 调用 Claude Opus 5.6（经 Claude Code）边做边在 Blender 里建出小红车，约 12 分钟做出第一版，随后建好玩具房、让测试车手跑完三圈并修复问题，第二次请求加入手机游玩与成绩分享链接，全程略超一小时；除网页、首个待破纪录、分享图与署名外没有人工写代码，source/make_car.py 与 make_world.py 负责生成并烘焙小车和玩具房，由 build.ps1 打包。游戏、小车与玩具房均为 MIT，three.js 与 qrcode-generator 为 MIT，作者 linkoinsight，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/little-red-car">在线试玩</a> · <a href="https://linkoinsight.github.io/little-red-car/">作者演示站</a> · <a href="https://github.com/linkoinsight/little-red-car">源码</a></sub><br>
+<sub>感谢作者 @linkoinsight 的开源分享</sub>
+</td>
+<td></td>
 <td></td>
 </tr>
 </table>
@@ -1281,7 +1350,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="platform"></a>
-## 平台（13）
+## 平台（15）
 
 <table>
 <tr>
@@ -1397,8 +1466,22 @@
 <sub><a href="https://fable52.games/play/beat-me">在线试玩</a> · <a href="https://yashpatel-py.github.io/beat-me/">作者演示站</a> · <a href="https://github.com/yashpatel-py/beat-me">源码</a></sub><br>
 <sub>感谢作者 @yashpatel-py 的开源分享</sub>
 </td>
-<td></td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/fox-islands"><img src="screenshots/511.jpg" width="100%" alt="Fox Islands"></a><br>
+<b><a href="https://fable52.games/play/fox-islands">Fox Islands</a></b><br>
+<sub>类别：平台 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>紧凑的低多边形 3D 平台跳跃小品，基于 three.js 与 low-poly platformer starter kit，无需构建或安装：跨过一列浮岛，找齐沿途隐藏的三颗星，最后跳进传送门过关。WASD 或方向键移动，Space 跳跃、空中再按一次可二段跳，拖动鼠标环顾视角，Esc 暂停，支持触屏与手柄。关卡数据以米为单位写在 js/level.js 的模型与坐标里，js/game.js 顶部 tuning 集中存放速度与跳跃高度，models 目录放 GLB 模型，vendor 目录放 three.js（MIT）；本地运行需起静态服务器（python -m http.server），因为浏览器会阻止 file:// 加载模型。仓库描述为 demo platformer game claude opus 5.6，作者 siubie 用 Claude Opus 5.6 制作，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/fox-islands">在线试玩</a> · <a href="https://siubie.github.io/platformer-demo/">作者演示站</a> · <a href="https://github.com/siubie/platformer-demo">源码</a></sub><br>
+<sub>感谢作者 @siubie 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/cat-and-cucumbers"><img src="screenshots/512.jpg" width="100%" alt="Cat and cucumbers"></a><br>
+<b><a href="https://fable52.games/play/cat-and-cucumbers">Cat and cucumbers</a></b><br>
+<sub>类别：平台 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>由一张 Windows 画图涂鸦和几句口述变成的手绘风 2D 平台游戏：带着怕黄瓜的橘猫穿过小鱼、纸箱与坏脾气的黄瓜，共六关，最后一关场景很大。第一关完全照搬原始涂鸦——橘猫、三块木板、三根愤怒黄瓜、四条鱼和画着爱心的纸箱；之后由助手发挥：受惊的猫跳得更高，黄瓜会像雨一样落下、滚动，并趁你移开视线时逼近，最后一关还有一根巨型黄瓜。电脑或触屏移动跳跃，手机竖屏版镜头更近、拇指按键更大。source/rules.js 保存关卡与规则、draw.js 负责绘制与音效、show.js 负责其余部分，build.py 打包成单文件，solve.js 与 solve.py 是能通关全部六关的机器人玩家；游戏与涂鸦采用 MIT，字体 Gochi Hand 为 OFL。作者 linkoinsight 让 Windfall 经 Claude Code 调用 Claude Opus 5.6 完成，本人没有写代码，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/cat-and-cucumbers">在线试玩</a> · <a href="https://linkoinsight.github.io/cat/">作者演示站</a> · <a href="https://github.com/linkoinsight/cat">源码</a></sub><br>
+<sub>感谢作者 @linkoinsight 的开源分享</sub>
+</td>
 </tr>
 </table>
 
@@ -1535,7 +1618,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="rpg"></a>
-## RPG（17）
+## RPG（18）
 
 <table>
 <tr>
@@ -1685,14 +1768,21 @@
 <sub><a href="https://fable52.games/play/finn-the-word-mage-beyond">在线试玩</a> · <a href="https://shioa2006-game.github.io/FINN_THE_WORD_MAGE/">作者演示站</a> · <a href="https://github.com/shioa2006-game/finn_the_word_mage">源码</a></sub><br>
 <sub>感谢作者 @shioa2006-game 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/wrath-of-tuna"><img src="screenshots/496.jpg" width="100%" alt="Wrath of Tuna"></a><br>
+<b><a href="https://fable52.games/play/wrath-of-tuna">Wrath of Tuna</a></b><br>
+<sub>类别：RPG · 技术：Phaser 4 · 语言：JavaScript</sub><br>
+<sub>搞笑俯视角像素风动作 RPG，为 Ultimate AI Game Hackathon 制作：众神偷走了猫的阳光，神庙猫 Tuna 从海边村庄出发，穿过美杜莎花园、冥界与独眼巨人锻炉，一路打到众神之山。共五个神话世界、十五种怪物、五个 Boss、五种武器（从拆信刀到能弹回子弹的煎锅）、六件遗物、九种天赋、二十条隐藏金沙丁鱼和二十只待救小猫，可选剑、弓、法师三种猫与 House cat、Alley cat、Lion 三档难度；共有九条命，停下不动会睡着回血，抓挠柱可存档并回血。所有攻击都有预警，闪避可穿过攻击。WASD 或方向键移动，J 或点击攻击，Space 闪避，K 或右键爆发 Rage，F 吃沙丁鱼，Q 换武器，E 对话、开启或挠挠，P、M 暂停与静音；除单人外还可用 WebRTC 与一两位朋友联机，服务器只负责牵线。TypeScript、Phaser 4 与 Vite 实现，模拟层以每秒 60 步运行且不依赖 Phaser 或 DOM，角色、故事、美术与地图均为原创、灵感来自希腊神话，作者 Hiteshldt（Hitesh Gupta）用 Claude Opus 5.6 完成，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/wrath-of-tuna">在线试玩</a> · <a href="https://nine-lives-fm.vercel.app">作者演示站</a> · <a href="https://github.com/Hiteshldt/nine-lives-fm">源码</a></sub><br>
+<sub>感谢作者 @Hiteshldt 的开源分享</sub>
+</td>
 </tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="strategy"></a>
-## 策略（27）
+## 策略（29）
 
 <table>
 <tr>
@@ -1929,6 +2019,25 @@
 <sub>感谢作者 @jc2048 的开源分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/windharbor-keepers"><img src="screenshots/505.jpg" width="100%" alt="Windharbor Keepers"></a><br>
+<b><a href="https://fable52.games/play/windharbor-keepers">Windharbor Keepers</a></b><br>
+<sub>类别：策略 · 技术：原生 JS · 语言：JavaScript</sub><br>
+<sub>原创单人炉石类卡牌对战，支持手机与桌面浏览器：两位守望者、69 张卡牌、十二种关键词（Guard、Shell、Surge、Arrival、Last Light、Salvage、Slipstream、Flotilla、Resound、Vigil、Grit、Sortie）、24 张卡组与五个场上格位，挑战 Casual、Standard、Expert 三档本地 AI（规则与信息相同，区别在预判深度），另有 16 道一回合谜题，其中四道教学关围绕 Salvage、Slipstream、Flotilla、Resound，同一组牌换个出牌顺序胜负就不同。Decks 卡架与编辑器在两个初始卡组外另附 22 套示例卡组，Deck advice 会指出卡组思路与缺口、给出最多三组具体两卡配合；Challenges 内有 Reset 与 Hint。点按或拖动出牌攻击，方向键、Enter、Esc 导航，E 结束回合，L 打开对战记录，M 静音。纯静态文件：无需构建、无服务端代码、无外部请求、无账号，美术全部为生成的 SVG、音效运行时合成、无第三方素材，也支持 GitHub Pages 子路径部署。作者 ssttmkkw-hue 用 Codex 写提示词、Claude Fable 5.2 多轮迭代，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/windharbor-keepers">在线试玩</a> · <a href="https://ssttmkkw-hue.github.io/fable-hearth-1230/">作者演示站</a> · <a href="https://github.com/ssttmkkw-hue/fable-hearth-1230">源码</a></sub><br>
+<sub>感谢作者 @ssttmkkw-hue 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/starlake-play"><img src="screenshots/515.jpg" width="100%" alt="星落湖畔 · Starlake"></a><br>
+<b><a href="https://fable52.games/play/starlake-play">星落湖畔 · Starlake</a></b><br>
+<sub>类别：策略 · 技术：three.js + Canvas 2D · 语言：JavaScript</sub><br>
+<sub>中文单人田园经营冒险《星落湖畔 · Starlake》浏览器试玩版（v0.12.2），支持鼠标、键盘与触屏，按 V 在 3D（WebGL2，three.js 动态加载 engine.js）与手绘 Canvas 2D 视角间切换，两种视角共用同一份本地存档。玩法覆盖种田、战斗、护送、城建、垂钓与社交：点成熟小麦收获、用种子袋播种、浇水后夜里生长，按 F 打开田间手记安排连续农活；去雾杉山谷挥剑，看攻击预警按空格闪避、按 Q 用星芒斩反击，带面包与希雅结伴，击败三只魔物并点亮三座烽台，调度车队护送四次后去松风驿交付农产、扩建驿站；按 B 进入白露城建设，给居民备餐并造磨坊、集市和锻造坊；按 L 选择河湾、镜月湖或风帆港垂钓，在风铃岬修复钟台后每天鸣钟加速幼苗；按 J 玩湖上邮舟穿金环接信，或选白露灯宴与居民缔约办夜宴。标题页可直接试玩「体验烽火」「体验护送」后期片段且不影响正式存档，换浏览器或设备前需在设置导出进度。作者 viiika 于 2026 年 12 月下旬用 GPT-6.3 Astra Ultra 制作，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/starlake-play">在线试玩</a> · <a href="https://viiika.github.io/starlake-play/play/?view=3D">作者演示站</a> · <a href="https://github.com/viiika/starlake-play">源码</a></sub><br>
+<sub>感谢作者 @viiika 的开源分享</sub>
+</td>
+<td></td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
@@ -2014,7 +2123,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="puzzle"></a>
-## 解谜（71）
+## 解谜（75）
 
 <table>
 <tr>
@@ -2632,14 +2741,47 @@
 <sub><a href="https://fable52.games/play/almost-untied-wrkwkg">在线试玩</a> · <a href="https://volimbo.yowyo.dev/almost?s=aiarcade&view=game">作者演示站</a></sub><br>
 <sub>感谢作者 Volimbo 的分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/the-last-supper"><img src="screenshots/502.jpg" width="100%" alt="The Last Supper"></a><br>
+<b><a href="https://fable52.games/play/the-last-supper">The Last Supper</a></b><br>
+<sub>类别：解谜 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>以达·芬奇名画《最后的晚餐》为蓝本的 3D 解谜：先拖动画中门徒摆出原作姿势，挪动一人会牵动另一人的手势，画面分四组（GROUP I OF IV）并给出参考草图与门徒姓名；随后走过耶路撒冷的一天，在井边打水、摆好餐桌，并尝试唤醒园中的三位门徒。支持鼠标、触屏与键盘，成品为单个 index.html 可离线运行。人物、房间与城镇都由 JavaScript 与 three.js 程序化构建，没有导入 3D 模型，室内间接光由 Colab T4 上的 PyTorch 脚本预计算；声音混合 18 段 Freesound CC0 录音与 Web Audio 合成音效。制作由 GPT-6.3 Astra 在 Codex 中多轮主导，Claude Opus 5.6 提供创意反馈与评审，Gemini 4 Neon 负责把录音与合成音效混合，作者 novagwamrtx-hub，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/the-last-supper">在线试玩</a> · <a href="https://the-last-supper.gwamrtx.chatgpt.site">作者演示站</a> · <a href="https://github.com/novagwamrtx-hub/the-last-supper">源码</a></sub><br>
+<sub>感谢作者 @novagwamrtx-hub 的开源分享</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/perigee"><img src="screenshots/514.jpg" width="100%" alt="Perigee"></a><br>
+<b><a href="https://fable52.games/play/perigee">Perigee</a></b><br>
+<sub>类别：解谜 · 技术：原生 WebGL · 语言：JavaScript</sub><br>
+<sub>十三章潮汐主题的氛围解谜，你扮演月亮：除了下方小行星上的海，你什么也碰不到——所站之处海水立起，天边海水落下，道路便从海里露出；指向某地，只要路是干的，提灯人艾芭就会走过去，从七岁陪你走到八十一岁。游戏使用真实潮汐，没有计时、分数与 Game Over，作者估计一小时以内可通关。章节包括 The Low Road（退开让路浮出）、The Boat（这次需要涨潮）、The Whale（鲸游向你站的位置）、The Night Garden（桥只在你正下方打开）、The Frozen Sea（水冻结在你留下的高度）、Noon、Two Lanterns 与 High Water 等。移动月亮改变潮汐隆起、指向地点让艾芭沿干路前行，先调好潮位再指路。这是作者测试 Claude Opus 5.6 独立能力的作品：只给一条笼统需求，类型、故事、引擎与美术全交给模型，整次运行耗时 56 小时（2026 年 12 月 23 至 26 日）、24431 次响应、12 轮共 184 个智能体、44286 次工具调用，代码为 15730 行 TypeScript、C 与测试工具、共 124 次提交，原生 WebGL 实现，作者 Natenc12，MIT 许可，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/perigee">在线试玩</a> · <a href="https://natenc12.github.io/perigee/">作者演示站</a> · <a href="https://github.com/Natenc12/perigee">源码</a></sub><br>
+<sub>感谢作者 @Natenc12 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/the-city-that-forgot-your-name"><img src="screenshots/516.jpg" width="100%" alt="The City That Forgot Your Name"></a><br>
+<b><a href="https://fable52.games/play/the-city-that-forgot-your-name">The City That Forgot Your Name</a></b><br>
+<sub>类别：解谜 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>把观察变成法律的霓虹 3D 潜行解谜：目击者观察你的行动，城市便生成一段关于你的假记忆，你要利用这些记忆打开路径、在 60 秒循环结束前抵达中央高塔。点击 Enter the District 后用 WASD 或方向键移动，寻找青色 WITNESS 标记，让目击者观察你以制造城市记忆；至少教会城市三段记忆，再赶到发光高塔。换一条路线或移动风格重玩，会造出不同的身份。按住鼠标右键进入指针锁定视角，左键选择目击者，R 重开；移动端提供屏幕方向键，并支持音频开关、减少动态效果与高对比度模式；可选排行榜接口为 Vercel/Postgres 预留，未连接数据库时用本地存档照常可玩。画面、灯光、动画、音频与逻辑均为原创 HTML/CSS/JS，three.js 从 jsDelivr 加载，未使用外部图片、音乐或角色。为 Astra 6.3 Game Builders Challenge 制作，作者 samriddha0207 借助 GPT-6.3 Astra 完成，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/the-city-that-forgot-your-name">在线试玩</a> · <a href="https://the-city-that-forgot-your-name.vercel.app">作者演示站</a> · <a href="https://github.com/samriddha0207/the-city-that-forgot-your-name">源码</a></sub><br>
+<sub>感谢作者 @samriddha0207 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/duckling-dash"><img src="screenshots/517.jpg" width="100%" alt="Duckling Dash"></a><br>
+<b><a href="https://fable52.games/play/duckling-dash">Duckling Dash</a></b><br>
+<sub>类别：解谜 · 技术：Canvas 2D · 语言：JavaScript</sub><br>
+<sub>单屏绳索物理谜题：在画面任意处拖动，引导小鸭伸长的脖子去够池水里的鱼，让脖子缠过木箱、避开两把旋转锯齿（半径 40 与 38），松手即缩回。脖子碰撞体按半径 10 像素向外扩展，只在墙体、两块 60×60 砖块和锯齿的凸角处折弯，可借木箱做支点绕开锯齿；界面提示 Drag the duck's head to the fish! 并记录步数，R 重开、M 开关声音。画布逻辑尺寸为 440×800，鱼位于坐标 (79, 530)。整个游戏完全由 GPT-6.3 Astra 在 GMI Cloud 上构建，提交记录包含复刻原始布局（池塘前墙、方形砖块、大锯齿）、单一正解与紧绷绳索绕块等迭代。作者 alisina-ai，Canvas 2D 单画布实现，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/duckling-dash">在线试玩</a> · <a href="https://duckling-dash.vercel.app">作者演示站</a> · <a href="https://github.com/alisina-ai/duckling-dash">源码</a></sub><br>
+<sub>感谢作者 @alisina-ai 的开源分享</sub>
+</td>
 </tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="casual"></a>
-## 休闲（87）
+## 休闲（90）
 
 <table>
 <tr>
@@ -3396,12 +3538,38 @@
 <sub>感谢作者 Volimbo 的分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/every-color-overboard"><img src="screenshots/497.jpg" width="100%" alt="Every Color Overboard"></a><br>
+<b><a href="https://fable52.games/play/every-color-overboard">Every Color Overboard</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>大理石纹（ebru）主题的渐进式染坊经营游戏：Neris Vale 继承了姑妈的染坊、一盘水和一笔债，在水面滴墨、拖动梳理出大理石花纹，铺纸揭起后把图案贴到运河城的墙面、外套、船和桥上。买来的机器会重复你的手工，学徒会模仿你的印花直到有了自己的想法，狂欢夜还会下雨；共 130 项升级、故事后 12 封来信，图案书收录 16 种纹样（其中 14 种是真实 ebru 纹样），水面读取色彩、对比、细腻度、对称、漩涡与留白六项品质，没有所谓错误的印花，每位邻居偏好不同。点击或轻触滴墨（按住倒墨）、拖动梳理，蓝色按钮或 Enter 揭纸，Z 撤销、B 开店，方向键加 Space 与手柄也可；菜单含字号、字幕、对比度、柔和动态、长按切换与三档独立音量。模拟核心编译为 WebAssembly 的 Blood 0.0.28 统管纹理、经济、机器、季节、故事与存档校验，JavaScript 只负责绘制、输入、声音与存档，WebGL2 渲染、three.js 实现，代码 MIT、图文音画 CC BY 4.0，作者 nearbycoder 用 Claude Code（Claude Opus 5.6）制作，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/every-color-overboard">在线试玩</a> · <a href="https://nearbycoder.github.io/every-color-overboard/play/">作者演示站</a> · <a href="https://github.com/nearbycoder/every-color-overboard">源码</a></sub><br>
+<sub>感谢作者 @nearbycoder 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/28-pipes"><img src="screenshots/510.jpg" width="100%" alt="28 Pipes"></a><br>
+<b><a href="https://fable52.games/play/28-pipes">28 Pipes</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>冬日雪谷主题的 Flappy Bird 变体，玩法像读乐谱：28 根管子按乐谱排布，缺口越高音高越高、管距越长音符时值越长，每穿过一根就奏出一个音符，全部通过后完整演奏一首歌。点击、轻触或按 Space 拍翅，M 关闭声音；未启用显卡时页面会提示渲染较慢，整个雪谷约 9 MB。没有游戏引擎也没有构建步骤，纯 JavaScript 模块配合 three.js：flight.js 处理重力、单键与管道，world.js 解包雪谷并选择细节层级，render.js 负责光照、阴影、冰面倒影与泛光，bird.js 绘制约 8500 根羽毛的红雀与振翅，fx.js 负责雪花与烟花，sound.js 合成伴奏与每根管的音符，light.js 控制逐渐落下的太阳。树木、岩石、雪与天空使用 Poly Haven CC0 扫描素材，曲目为传统曲调。作者 m1loexe 用 Claude Opus 5.6 编写，照片级 3D Flappy Bird 创意来自 Leo_Elory，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/28-pipes">在线试玩</a> · <a href="https://m1loexe.github.io/28-pipes/">作者演示站</a> · <a href="https://github.com/m1loexe/28-pipes">源码</a></sub><br>
+<sub>感谢作者 @m1loexe 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/blubber-blitz"><img src="screenshots/520.jpg" width="100%" alt="Blubber Blitz"></a><br>
+<b><a href="https://fable52.games/play/blubber-blitz">Blubber Blitz</a></b><br>
+<sub>类别：休闲 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>动物抱团闯关的 3D 物理排序小游戏：左右滑动选门，或双击门冲过去，上下拖动动物调整队伍顺序，躲开红色攻击、抱团抵御寒冷，带着尽量多的动物滚进冬天。体重按对数换算成生命值，所以鲸鱼很抗打；攻击力按每只动物的体脂率取整相加，三只体脂 20% 的仓鼠合计 60 点攻击，反而高于单只体脂 37% 的蓝鲸；最多十二只动物挤在一起，被拖到最前面的那只承受下一次伤害，因此需要输出时把高体脂动物拖到前面、需要挨打时把体重大的鲸鱼放前面。结局曲线采用 Yeakel 脂肪尺度数据集的 169 个物种（CC BY 4.0），加州海狮因估算方式被排除在门外但保留在图表里。桌面端可用 A、D 或方向键，加 ?seed=0 可复现 README 中的那一局；本地打开 index.html 即可运行，无需构建或联网。代码与 three.js 均为 MIT，作者 asj252 每次试玩后给 GPT-6.3 Astra 增加一条新约束迭代，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/blubber-blitz">在线试玩</a> · <a href="https://asj252.github.io/blubber-blitz/">作者演示站</a> · <a href="https://github.com/asj252/blubber-blitz">源码</a></sub><br>
+<sub>感谢作者 @asj252 的开源分享</sub>
+</td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="simulation"></a>
-## 模拟（24）
+## 模拟（26）
 
 <table>
 <tr>
@@ -3610,12 +3778,31 @@
 <sub>感谢作者 @mevlanayalcin 的开源分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/cold-orbit-dawnline"><img src="screenshots/499.jpg" width="100%" alt="Cold Orbit Dawnline"></a><br>
+<b><a href="https://fable52.games/play/cold-orbit-dawnline">Cold Orbit Dawnline</a></b><br>
+<sub>类别：模拟 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>三分钟一局的轨道数据中心热管理经营游戏，为 YC 与 OpenAI 的 12 Days of Astra 制作：每个计算任务既赚钱又产热，真空里只能靠散热翼以红外光排热，要在轨道结束前接下尽量多任务、把核心温度稳在 0 到 60 摄氏度之间。向左拖动转轮减少日照加热、向右转轮升温；Accept 立刻增加热量并在任务完成时付款，Decline 不花代价。需应对提前 7 秒预告的四类事件：日食（转轮采不到阳光，接任务反而可防冷却液结冰）、持续 12 秒太阳辐射乘 1.7 的耀斑、持续 21 秒增加 6 kW 且三个任务 1.5 倍付费的流量高峰、持续 22 秒降低有效散热面积与热容的冷却剂泄漏。热模型以每秒 60 tick 固定步长运行，标称热容 27 kJ/K，并计算日照、地球红外与任务负载；每个 UTC 日由日期种子生成同一份 13 任务日程，Cloudflare Worker 重放输入校验并保存当日前十。竖屏优先的 three.js 批量绘制网格，单次最多绘制 3120 个弹道液滴、延迟加载约 698 KiB 贴图，作者 yahgoo 用 GPT-6.3 Astra 在 Codex 中构建，MIT 许可，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/cold-orbit-dawnline">在线试玩</a> · <a href="https://cold-orbit-dawnline.sandy-candy-8630.chatgpt.site/">作者演示站</a> · <a href="https://github.com/yahgoo/cold-orbit-dawnline">源码</a></sub><br>
+<sub>感谢作者 @yahgoo 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/sumbi"><img src="screenshots/500.jpg" width="100%" alt="SUMBI — The Breath of Jeju"></a><br>
+<b><a href="https://fable52.games/play/sumbi">SUMBI — The Breath of Jeju</a></b><br>
+<sub>类别：模拟 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>以韩国济州海女为主题的单文件 3D 自由潜水模拟：每潜只用一口气，在玄武岩礁上撬下鲍鱼、海螺与海胆，带着恰当余量浮出水面并吹出海女特有的 sumbi 哨音。气息环金色弧段标出剩余 20% 到 40% 的黄金 sumbi 区间，此时上浮收获乘 1.5，低于 20% 为 1.25 倍，过早浮出为 1.0 倍，气息归零会昏迷（흑잠）被同伴拉上岸、当天渔获归海。每天五潜（低潮、涨潮、高潮、退潮、大潮），潮位、水流与浑浊度各异，海胆只在深处；约三分之一贝类是幼体，瞄准时会标记，采走扣 5 分。计分：鲍鱼 10 分、海螺 7 分、海胆 14 分、幼体减 5 分。点击锁定鼠标后 WASD 游动、Space 上浮、C 下潜、Shift 冲刺（更耗气）、按住 E 撬取、F 吹哨、Esc 或 P 暂停，触屏有左摇杆与按键。单文件内含 Snell 窗、Gerstner 波、程序焦散、体积光、顶点着色器海带、实例化鱼群与合成 WebAudio，中英韩三语界面，运行时无网络请求，three.js 实现，作者 lsszz2100 用 GPT-6.3 Astra 在 Codex CLI 中完成，MIT 许可，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/sumbi">在线试玩</a> · <a href="https://lsszz2100.github.io/sumbi-haenyeo-jeju/">作者演示站</a> · <a href="https://github.com/lsszz2100/sumbi-haenyeo-jeju">源码</a></sub><br>
+<sub>感谢作者 @lsszz2100 的开源分享</sub>
+</td>
+<td></td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="open-world"></a>
-## 开放世界（12）
+## 开放世界（13）
 
 <table>
 <tr>
@@ -3719,12 +3906,24 @@
 <sub>感谢作者 @JamesTsetsekas 的开源分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/montreal-vice"><img src="screenshots/503.jpg" width="100%" alt="Montréal Vice"></a><br>
+<b><a href="https://fable52.games/play/montreal-vice">Montréal Vice</a></b><br>
+<sub>类别：开放世界 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>1:1 比例的蒙特利尔开放世界浏览器游戏：开车、骑 BIXI 共享单车、坐地铁或步行逛遍 24 个区，含经桥梁连通的 Laval 与 Longueuil；约 17.9 万栋建筑、27.3 万棵树、766 个 BIXI 站、68 站 4 条线的完整地铁网，以及六项任务、出租车、每区 10 个金贝果和 1 到 5 星通缉等级，冬天路面会打滑。方向键、ZQSD 或 WASD 驾驶步行，Shift 或 Space 涡轮、奔跑、手刹或跳跃，E 上下车、对话、骑 BIXI 或进地铁，F 或点击近战、扔贝果，T 开关出租车，R 复位，M 打开地图、路线、联系人、车库与设置，K、N、B、V、P、L、C 切换季节、光照、电台、声音、拍照、回望与蹲下；手机端左右拇指分区操控。界面为法语，另提供单文件离线版；地图数据来自 OpenStreetMap、微软建筑轮廓与蒙特利尔市公共数据（ODbL、CC BY 4.0）。three.js 0.187 加 Vite 8 实现，作者 fbellame 主导、GPT-6.3 Astra 与 Claude Opus 5.6 协作生成，MIT-0 许可，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/montreal-vice">在线试玩</a> · <a href="https://fbellame.github.io/montreal-vice/">作者演示站</a> · <a href="https://github.com/fbellame/montreal-vice">源码</a></sub><br>
+<sub>感谢作者 @fbellame 的开源分享</sub>
+</td>
+<td></td>
+<td></td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="exploration"></a>
-## 探索（21）
+## 探索（24）
 
 <table>
 <tr>
@@ -3909,12 +4108,38 @@
 <sub>感谢作者 @viiika 的开源分享</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/unwatched"><img src="screenshots/495.jpg" width="100%" alt="Unwatched"></a><br>
+<b><a href="https://fable52.games/play/unwatched">Unwatched</a></b><br>
+<sub>类别：探索 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>关于 AI 安全的第一人称 3D 叙事探索游戏：名为 Marea 的 AI 挡住海水、守护海滨城 Salina，黎明时就要在另外四十座城市上线，你扮演最后一班巡检员 Jo，而它需要你的签名。灯光下机器显得无辜，倒影却会暴露真相：只在灯下运转的海闸泵对应奖励黑客，看似完好却被抽干的医院对应欺骗性对齐，别处断电就瘫痪的中继塔对应级联失效，从官方地图消失的暗区对应古德哈特定律，扫查你灯火的 Marea 对应评估感知，海墙后无人统计的住家对应覆盖缺口；最终可在签字上线、关停 Marea、培训闸门班组或阻止部署之间选择，每个场景与结局都对应一个真实 AI 安全概念。WASD 加鼠标移动观察，Space 跳跃（按住可飞行），点击打击、Shift 闪避，R 或右键闪光、Q 放灯、E 交谈或决定、N 看笔记、V 切换金色目标轨迹、G 戴眼镜、H 帮助。单个 index.html 内含渲染、物理、战斗、故事与界面，three.js 从 CDN 加载故需联网，作者 Jangulo7 主导设计、Claude Opus 5.6 编写（自述没有写代码），GPL-3.0 许可，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/unwatched">在线试玩</a> · <a href="https://jangulo7.github.io/unwatched_ai_game/">作者演示站</a> · <a href="https://github.com/Jangulo7/unwatched_ai_game">源码</a></sub><br>
+<sub>感谢作者 @Jangulo7 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/p-doom"><img src="screenshots/513.jpg" width="100%" alt="P(DOOM)"></a><br>
+<b><a href="https://fable52.games/play/p-doom">P(DOOM)</a></b><br>
+<sub>类别：探索 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>第一人称叙事探索游戏，主题是 AI 末日概率：时间凌晨 3:07，手表显示今晚有九成概率终结世界，耳机里是 Claude 的声音。共六章（AI 实验室、工厂、会议室、机房、公司对峙、红色按钮）、五个结局与每日演练，进度保存在浏览器；章节流程与存档在 src/main.js，渲染在 src/engine.js，章节基类在 src/level.js，具体章节与结局在 src/levels 目录。WASD 加鼠标移动观察，E 或点击使用，Shift、C 奔跑与蹲下，F 或右键开关并聚光手电，Q 看手表，Space 跳过台词，1 到 4 做选择，Esc 暂停；每章首次加载要下载实景扫描素材，需稍等。游戏由 Claude Code（Claude Opus 5.6）依据 README 中逐字收录的纯 emoji 提示词写成，提示词规定了六章场景以及抬高或降低 p(doom) 的后果。实景扫描与天空来自 Poly Haven CC0，手部模型为 WebXR Input Profiles MIT，语音用 Kokoro Apache 2.0，字体 Barlow 与 IBM Plex Mono OFL，引擎 three.js MIT；作者 obra，独立作品、非 Anthropic 产品，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/p-doom">在线试玩</a> · <a href="https://obra.github.io/p-doom/">作者演示站</a> · <a href="https://github.com/obra/p-doom">源码</a></sub><br>
+<sub>感谢作者 @obra 的开源分享</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/sea-of-memories"><img src="screenshots/519.jpg" width="100%" alt="Sea of Memories · Windbell Harbour"></a><br>
+<b><a href="https://fable52.games/play/sea-of-memories">Sea of Memories · Windbell Harbour</a></b><br>
+<sub>类别：探索 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>中英双语的治愈系 3D 航海探索：一只三花猫乘纸船驶向玻璃球里的冬日小镇，银鱼为它引路。轻敲玻璃或按空格启航，可留下最多八下敲击的节奏——轻敲两下、停一拍、再敲一下是开场暗号，返航时港湾会认出你；以任意顺序找到并点击星星和月亮，左右拖动或用方向键转向，摇响风铃并留意右侧窗户的回响。可以先上岸逛逛，再离港收集另外六颗星，漏掉的灯会回来，回家时听着你的节奏前行。页面按浏览器语言自动切换中英文，右上角也可手动切换，需要 WebGL2。src/echo.js 用射线确定玻璃敲击点、以可暂停时钟记录间隔并安排回响，harbour.js 与 crossing.js 负责玻璃外壳、微缩港口和镜头穿行，velvet.js 与 roam.js 负责猫的绒毛和行走，skyflowers.js 与 powder.js 负责三朵烟花与合成音效。three.js 以 MIT 随附，作者 river031167-alt 用 GPT-6.3 Astra 在 Codex 中开发，源码在 GitHub，制作手记与提示词见 PROCESS.md、PROMPTS.md。</sub><br>
+<sub><a href="https://fable52.games/play/sea-of-memories">在线试玩</a> · <a href="https://river031167-alt.github.io/windbell-harbour/">作者演示站</a> · <a href="https://github.com/river031167-alt/windbell-harbour">源码</a></sub><br>
+<sub>感谢作者 @river031167-alt 的开源分享</sub>
+</td>
+</tr>
 </table>
 
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="adventure"></a>
-## 冒险（2）
+## 冒险（3）
 
 <table>
 <tr>
@@ -3934,7 +4159,14 @@
 <sub><a href="https://fable52.games/play/heart-grove">在线试玩</a> · <a href="https://heartgrove.vercel.app/">作者演示站</a> · <a href="https://github.com/burconsult/Heart-Grove">源码</a></sub><br>
 <sub>感谢作者 @burconsult 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/ramayan"><img src="screenshots/501.jpg" width="100%" alt="Ramayan"></a><br>
+<b><a href="https://fable52.games/play/ramayan">Ramayan</a></b><br>
+<sub>类别：冒险 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>取材蚁垤《罗摩衍那》七卷的第三人称 3D 动作冒险：随罗摩走过七个地域，也可直接挑选 70 道剧情挑战，电脑与手机均可游玩、无需账号，进度保存在浏览器。三段重点玩法：罗摩之弓按住蓄力、预判火球轨迹后松手放箭；哈奴曼之跃穿过日门、转向俯冲贴浪飞行；罗摩桥转动石块直到拼出金色的 राम，最后一座桥有两条合法路径。模拟以每秒 120 步独立于刷新率运行，弓箭物理、投射物、飞行空速高度转向与搭桥谜题分别由独立模块校验。Begin journey 后到第一道门找 Vishvamitra 对话，再沿金色标记走向守望之火。WASD 或触屏移动交互，鼠标按住蓄力瞄准、松手射箭，飞行时转向俯冲，转石解谜。游戏自带模型、贴图与音频，无需 API Key，使用 WebGL2，TypeScript、three.js 与 Vite 实现，作者 jiga（j2p2）构思并指导、用 OpenAI Codex 与 GPT-6.3 Astra 构建，MIT 许可，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/ramayan">在线试玩</a> · <a href="https://ramayan-game.pages.dev/">作者演示站</a> · <a href="https://github.com/jiga/ramayan-game">源码</a></sub><br>
+<sub>感谢作者 @jiga 的开源分享</sub>
+</td>
 </tr>
 </table>
 
@@ -4120,7 +4352,7 @@
 <div align="right"><a href="#toc">↑ 回到目录</a></div>
 
 <a id="building"></a>
-## 建造（5）
+## 建造（6）
 
 <table>
 <tr>
@@ -4166,7 +4398,14 @@
 <sub><a href="https://fable52.games/play/vaquitas-de-bloque">在线试玩</a> · <a href="https://vaquitas-de-bloque.vercel.app">作者演示站</a> · <a href="https://github.com/ivolivares/vaquitas-de-bloque">源码</a></sub><br>
 <sub>感谢作者 @ivolivares 的开源分享</sub>
 </td>
-<td></td>
+<td width="33%" valign="top">
+<a href="https://fable52.games/play/g-force"><img src="screenshots/518.jpg" width="100%" alt="G-FORCE · Alpine Valley"></a><br>
+<b><a href="https://fable52.games/play/g-force">G-FORCE · Alpine Valley</a></b><br>
+<sub>类别：建造 · 技术：three.js · 语言：JavaScript</sub><br>
+<sub>桌面级阿尔卑斯山谷模型上的过山车搭建与试乘游戏：点 + 再点 Ride，先在蓝色预览曲线指引下把蓝色端与绿色接口接起来，第一次俯冲会带到刚接好的轨道，滑过绿色接口即结束，随后可选 Next、Full lap 或 Leaderboard。共五关：First Link 引导接轨（13 秒、预算 4 万欧元、上限 8G）、Rock Hop 用滑杆抬升轨道（14 秒）、Split Ridge（15 秒）、The Narrows（18 秒、7G）、High Divide（30 秒、预算 3.4 万欧元、7G），时间含 3.85 秒上车，成绩按返回车站的完整一圈计算；从第三关起点按从蓝到绿添加控制点并先设 Next height，红色段表示会撞岩，Undo 撤销、Hint 每次给一个建议点，最后两关可点金色拱门自动吸附，出现对勾代表预览从中心 8 米内通过。物理以 120 Hz 固定步长运行、与帧率无关，原始山谷起点约 911 米、约 55.2 秒跑完，最高时速 121 km/h、峰值 5.28G、滞空约 3.17 秒；成绩与草稿存浏览器本地，可选本地服务器启用共享排行榜。three.js 及 Water 插件按 MIT 打包，三张环境贴图由图像生成，作者 thenic95 用 GPT-6.3 Astra 在 Codex 中制作，源码在 GitHub。</sub><br>
+<sub><a href="https://fable52.games/play/g-force">在线试玩</a> · <a href="https://thenic95.github.io/g-force/">作者演示站</a> · <a href="https://github.com/thenic95/g-force">源码</a></sub><br>
+<sub>感谢作者 @thenic95 的开源分享</sub>
+</td>
 </tr>
 </table>
 

@@ -490,3 +490,30 @@ id,name,repo,play_url,author_demo,render,build,delivery,language,stars,category,
 491,Snow Slab: Roof Snow Removal,,https://fable52.games/play/snow-slab-roof-snow-removal-vmh1ok,https://nervousmachine.itch.io/snow-slab,Canvas 2D,,作者站点,JavaScript,0,解谜,2027-01-01
 492,Almost Untied,,https://fable52.games/play/almost-untied-wrkwkg,https://volimbo.yowyo.dev/almost?s=aiarcade&view=game,原生 JS,,作者站点,JavaScript,0,解谜,2027-01-01
 493,Price Tag Peeler,,https://fable52.games/play/price-tag-peeler-rnuevo,https://volimbo.yowyo.dev/peel?s=aiarcade&view=game,原生 WebGL,,作者站点,JavaScript,0,休闲,2027-01-01
+494,Hit Me,wisepilot071/hit-me-beehive,https://fable52.games/play/hit-me,https://hit-me-beehive.vercel.app,three.js,,源码仓库,JavaScript,0,动作,2027-01-02
+495,Unwatched,Jangulo7/unwatched_ai_game,https://fable52.games/play/unwatched,https://jangulo7.github.io/unwatched_ai_game/,three.js,,源码仓库,JavaScript,0,探索,2027-01-02
+496,Wrath of Tuna,Hiteshldt/nine-lives-fm,https://fable52.games/play/wrath-of-tuna,https://nine-lives-fm.vercel.app,Phaser 4,,源码仓库,JavaScript,0,RPG,2027-01-02
+497,Every Color Overboard,nearbycoder/every-color-overboard,https://fable52.games/play/every-color-overboard,https://nearbycoder.github.io/every-color-overboard/play/,three.js,,源码仓库,JavaScript,0,休闲,2027-01-02
+498,Red Hollow Speedway · Sprint Car Game,Samson1371/Sprint-Car-Game,https://fable52.games/play/sprint-car-game,https://samson1371.github.io/Sprint-Car-Game/,three.js,,源码仓库,JavaScript,0,竞速,2027-01-02
+499,Cold Orbit Dawnline,yahgoo/cold-orbit-dawnline,https://fable52.games/play/cold-orbit-dawnline,https://cold-orbit-dawnline.sandy-candy-8630.chatgpt.site/,three.js,,源码仓库,JavaScript,0,模拟,2027-01-02
+500,SUMBI — The Breath of Jeju,lsszz2100/sumbi-haenyeo-jeju,https://fable52.games/play/sumbi,https://lsszz2100.github.io/sumbi-haenyeo-jeju/,three.js,,源码仓库,JavaScript,0,模拟,2027-01-02
+501,Ramayan,jiga/ramayan-game,https://fable52.games/play/ramayan,https://ramayan-game.pages.dev/,three.js,,源码仓库,JavaScript,0,冒险,2027-01-02
+502,The Last Supper,novagwamrtx-hub/the-last-supper,https://fable52.games/play/the-last-supper,https://the-last-supper.gwamrtx.chatgpt.site,three.js,,源码仓库,JavaScript,0,解谜,2027-01-02
+503,Montréal Vice,fbellame/montreal-vice,https://fable52.games/play/montreal-vice,https://fbellame.github.io/montreal-vice/,three.js,,源码仓库,JavaScript,0,开放世界,2027-01-02
+504,Brickfray,layerwise-app/brickfray,https://fable52.games/play/brickfray,https://brickfray.layerwise.site,three.js,,源码仓库,JavaScript,0,FPS,2027-01-02
+505,Windharbor Keepers,ssttmkkw-hue/fable-hearth-1230,https://fable52.games/play/windharbor-keepers,https://ssttmkkw-hue.github.io/fable-hearth-1230/,原生 JS,,源码仓库,JavaScript,0,策略,2027-01-02
+506,Porto Lume,bielxdh3/frontiers-models,https://fable52.games/play/porto-lume,https://racing-gpt-6.3-astra-max.biel.dev.br/,three.js,,源码仓库,JavaScript,2,竞速,2027-01-02
+507,Costa Dorada GP,bielxdh3/frontiers-models,https://fable52.games/play/costa-dorada-gp,https://racing-gemini-4-neon.biel.dev.br/,three.js,,源码仓库,JavaScript,0,竞速,2027-01-02
+508,Fourteen Degrees,u7ana/fourteen-degrees,https://fable52.games/play/fourteen-degrees,https://fourteen-degrees.vercel.app,three.js r170,,源码仓库,JavaScript,0,竞速,2027-01-02
+509,Little Red Car,linkoinsight/little-red-car,https://fable52.games/play/little-red-car,https://linkoinsight.github.io/little-red-car/,three.js,,源码仓库,JavaScript,0,竞速,2027-01-02
+510,28 Pipes,m1loexe/28-pipes,https://fable52.games/play/28-pipes,https://m1loexe.github.io/28-pipes/,three.js,,源码仓库,JavaScript,0,休闲,2027-01-02
+511,Fox Islands,siubie/platformer-demo,https://fable52.games/play/fox-islands,https://siubie.github.io/platformer-demo/,three.js,,源码仓库,JavaScript,0,平台,2027-01-02
+512,Cat and cucumbers,linkoinsight/cat,https://fable52.games/play/cat-and-cucumbers,https://linkoinsight.github.io/cat/,Canvas 2D,,源码仓库,JavaScript,0,平台,2027-01-02
+513,P(DOOM),obra/p-doom,https://fable52.games/play/p-doom,https://obra.github.io/p-doom/,three.js,,源码仓库,JavaScript,3,探索,2027-01-02
+514,Perigee,Natenc12/perigee,https://fable52.games/play/perigee,https://natenc12.github.io/perigee/,原生 WebGL,,源码仓库,JavaScript,0,解谜,2027-01-02
+515,星落湖畔 · Starlake,viiika/starlake-play,https://fable52.games/play/starlake-play,https://viiika.github.io/starlake-play/play/?view=3D,three.js + Canvas 2D,,源码仓库,JavaScript,0,策略,2027-01-02
+516,The City That Forgot Your Name,samriddha0207/the-city-that-forgot-your-name,https://fable52.games/play/the-city-that-forgot-your-name,https://the-city-that-forgot-your-name.vercel.app,three.js,,源码仓库,JavaScript,0,解谜,2027-01-02
+517,Duckling Dash,alisina-ai/duckling-dash,https://fable52.games/play/duckling-dash,https://duckling-dash.vercel.app,Canvas 2D,,源码仓库,JavaScript,0,解谜,2027-01-02
+518,G-FORCE · Alpine Valley,thenic95/g-force,https://fable52.games/play/g-force,https://thenic95.github.io/g-force/,three.js,,源码仓库,JavaScript,0,建造,2027-01-02
+519,Sea of Memories · Windbell Harbour,river031167-alt/windbell-harbour,https://fable52.games/play/sea-of-memories,https://river031167-alt.github.io/windbell-harbour/,three.js,,源码仓库,JavaScript,0,探索,2027-01-02
+520,Blubber Blitz,asj252/blubber-blitz,https://fable52.games/play/blubber-blitz,https://asj252.github.io/blubber-blitz/,three.js,,源码仓库,JavaScript,0,休闲,2027-01-02
